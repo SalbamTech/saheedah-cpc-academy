@@ -1,0 +1,4898 @@
+[
+  {
+    "id": "gl-0001",
+    "term": "How healthcare becomes a coded claim: foundation",
+    "plainDefinition": "A coder translates supported documentation into standardized codes; the code never replaces the record.",
+    "technicalDefinition": "Within Foundations, this term supports accurate application of provider documentation, code selection, claim submission, and payer response under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Foundations",
+    "relatedLessons": [
+      "lesson-01"
+    ],
+    "relatedFlashcards": [
+      "fc-0001"
+    ],
+    "relatedQuestions": [
+      "q-0001"
+    ]
+  },
+  {
+    "id": "gl-0002",
+    "term": "How healthcare becomes a coded claim: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes documented service.",
+    "technicalDefinition": "Within Foundations, this term supports accurate application of provider documentation, code selection, claim submission, and payer response under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Foundations",
+    "relatedLessons": [
+      "lesson-01"
+    ],
+    "relatedFlashcards": [
+      "fc-0002"
+    ],
+    "relatedQuestions": [
+      "q-0002"
+    ]
+  },
+  {
+    "id": "gl-0003",
+    "term": "How healthcare becomes a coded claim: navigation step",
+    "plainDefinition": "A deliberate step for locating documented service in All three codebooks.",
+    "technicalDefinition": "Within Foundations, this term supports accurate application of provider documentation, code selection, claim submission, and payer response under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Foundations",
+    "relatedLessons": [
+      "lesson-01"
+    ],
+    "relatedFlashcards": [
+      "fc-0003"
+    ],
+    "relatedQuestions": [
+      "q-0003"
+    ]
+  },
+  {
+    "id": "gl-0004",
+    "term": "How healthcare becomes a coded claim: verification rule",
+    "plainDefinition": "The instruction to check: documentation support.",
+    "technicalDefinition": "Within Foundations, this term supports accurate application of provider documentation, code selection, claim submission, and payer response under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Foundations",
+    "relatedLessons": [
+      "lesson-01"
+    ],
+    "relatedFlashcards": [
+      "fc-0004"
+    ],
+    "relatedQuestions": [
+      "q-0004"
+    ]
+  },
+  {
+    "id": "gl-0005",
+    "term": "How healthcare becomes a coded claim: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Foundations, this term supports accurate application of provider documentation, code selection, claim submission, and payer response under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Foundations",
+    "relatedLessons": [
+      "lesson-01"
+    ],
+    "relatedFlashcards": [
+      "fc-0005"
+    ],
+    "relatedQuestions": [
+      "q-0005"
+    ]
+  },
+  {
+    "id": "gl-0006",
+    "term": "How healthcare becomes a coded claim: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Foundations, this term supports accurate application of provider documentation, code selection, claim submission, and payer response under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Foundations",
+    "relatedLessons": [
+      "lesson-01"
+    ],
+    "relatedFlashcards": [
+      "fc-0006"
+    ],
+    "relatedQuestions": [
+      "q-0006"
+    ]
+  },
+  {
+    "id": "gl-0007",
+    "term": "Read a coding question without getting lost: foundation",
+    "plainDefinition": "First identify what the question asks, then mark only facts that can change the answer.",
+    "technicalDefinition": "Within Exam strategy, this term supports accurate application of the setting, task word, documented facts, and requested code type under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Exam strategy",
+    "relatedLessons": [
+      "lesson-02"
+    ],
+    "relatedFlashcards": [
+      "fc-0009"
+    ],
+    "relatedQuestions": [
+      "q-0034"
+    ]
+  },
+  {
+    "id": "gl-0008",
+    "term": "Read a coding question without getting lost: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes documented condition or service.",
+    "technicalDefinition": "Within Exam strategy, this term supports accurate application of the setting, task word, documented facts, and requested code type under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Exam strategy",
+    "relatedLessons": [
+      "lesson-02"
+    ],
+    "relatedFlashcards": [
+      "fc-0010"
+    ],
+    "relatedQuestions": [
+      "q-0035"
+    ]
+  },
+  {
+    "id": "gl-0009",
+    "term": "Read a coding question without getting lost: navigation step",
+    "plainDefinition": "A deliberate step for locating documented condition or service in All three codebooks.",
+    "technicalDefinition": "Within Exam strategy, this term supports accurate application of the setting, task word, documented facts, and requested code type under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Exam strategy",
+    "relatedLessons": [
+      "lesson-02"
+    ],
+    "relatedFlashcards": [
+      "fc-0011"
+    ],
+    "relatedQuestions": [
+      "q-0036"
+    ]
+  },
+  {
+    "id": "gl-0010",
+    "term": "Read a coding question without getting lost: verification rule",
+    "plainDefinition": "The instruction to check: question task and setting.",
+    "technicalDefinition": "Within Exam strategy, this term supports accurate application of the setting, task word, documented facts, and requested code type under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Exam strategy",
+    "relatedLessons": [
+      "lesson-02"
+    ],
+    "relatedFlashcards": [
+      "fc-0012"
+    ],
+    "relatedQuestions": [
+      "q-0037"
+    ]
+  },
+  {
+    "id": "gl-0011",
+    "term": "Read a coding question without getting lost: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Exam strategy, this term supports accurate application of the setting, task word, documented facts, and requested code type under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Exam strategy",
+    "relatedLessons": [
+      "lesson-02"
+    ],
+    "relatedFlashcards": [
+      "fc-0013"
+    ],
+    "relatedQuestions": [
+      "q-0038"
+    ]
+  },
+  {
+    "id": "gl-0012",
+    "term": "Read a coding question without getting lost: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Exam strategy, this term supports accurate application of the setting, task word, documented facts, and requested code type under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Exam strategy",
+    "relatedLessons": [
+      "lesson-02"
+    ],
+    "relatedFlashcards": [
+      "fc-0014"
+    ],
+    "relatedQuestions": [
+      "q-0039"
+    ]
+  },
+  {
+    "id": "gl-0013",
+    "term": "Documentation, ethics, and coder boundaries: foundation",
+    "plainDefinition": "Report only what the documentation and applicable rules support; query rather than assume.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of complete records, compliant queries, and supported reporting under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-03"
+    ],
+    "relatedFlashcards": [
+      "fc-0017"
+    ],
+    "relatedQuestions": [
+      "q-0067"
+    ]
+  },
+  {
+    "id": "gl-0014",
+    "term": "Documentation, ethics, and coder boundaries: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes documented condition.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of complete records, compliant queries, and supported reporting under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-03"
+    ],
+    "relatedFlashcards": [
+      "fc-0018"
+    ],
+    "relatedQuestions": [
+      "q-0068"
+    ]
+  },
+  {
+    "id": "gl-0015",
+    "term": "Documentation, ethics, and coder boundaries: navigation step",
+    "plainDefinition": "A deliberate step for locating documented condition in None.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of complete records, compliant queries, and supported reporting under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-03"
+    ],
+    "relatedFlashcards": [
+      "fc-0019"
+    ],
+    "relatedQuestions": [
+      "q-0069"
+    ]
+  },
+  {
+    "id": "gl-0016",
+    "term": "Documentation, ethics, and coder boundaries: verification rule",
+    "plainDefinition": "The instruction to check: medical necessity and query policy.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of complete records, compliant queries, and supported reporting under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-03"
+    ],
+    "relatedFlashcards": [
+      "fc-0020"
+    ],
+    "relatedQuestions": [
+      "q-0070"
+    ]
+  },
+  {
+    "id": "gl-0017",
+    "term": "Documentation, ethics, and coder boundaries: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of complete records, compliant queries, and supported reporting under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-03"
+    ],
+    "relatedFlashcards": [
+      "fc-0021"
+    ],
+    "relatedQuestions": [
+      "q-0071"
+    ]
+  },
+  {
+    "id": "gl-0018",
+    "term": "Documentation, ethics, and coder boundaries: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of complete records, compliant queries, and supported reporting under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-03"
+    ],
+    "relatedFlashcards": [
+      "fc-0022"
+    ],
+    "relatedQuestions": [
+      "q-0072"
+    ]
+  },
+  {
+    "id": "gl-0019",
+    "term": "Build medical words from roots and combining forms: foundation",
+    "plainDefinition": "A root carries the core meaning; a combining vowel helps join word parts and does not change that meaning.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of roots, combining vowels, and word construction under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-04"
+    ],
+    "relatedFlashcards": [
+      "fc-0025"
+    ],
+    "relatedQuestions": [
+      "q-0100"
+    ]
+  },
+  {
+    "id": "gl-0020",
+    "term": "Build medical words from roots and combining forms: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes word root.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of roots, combining vowels, and word construction under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-04"
+    ],
+    "relatedFlashcards": [
+      "fc-0026"
+    ],
+    "relatedQuestions": [
+      "q-0101"
+    ]
+  },
+  {
+    "id": "gl-0021",
+    "term": "Build medical words from roots and combining forms: navigation step",
+    "plainDefinition": "A deliberate step for locating word root in None.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of roots, combining vowels, and word construction under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-04"
+    ],
+    "relatedFlashcards": [
+      "fc-0027"
+    ],
+    "relatedQuestions": [
+      "q-0102"
+    ]
+  },
+  {
+    "id": "gl-0022",
+    "term": "Build medical words from roots and combining forms: verification rule",
+    "plainDefinition": "The instruction to check: word-part construction.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of roots, combining vowels, and word construction under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-04"
+    ],
+    "relatedFlashcards": [
+      "fc-0028"
+    ],
+    "relatedQuestions": [
+      "q-0103"
+    ]
+  },
+  {
+    "id": "gl-0023",
+    "term": "Build medical words from roots and combining forms: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of roots, combining vowels, and word construction under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-04"
+    ],
+    "relatedFlashcards": [
+      "fc-0029"
+    ],
+    "relatedQuestions": [
+      "q-0104"
+    ]
+  },
+  {
+    "id": "gl-0024",
+    "term": "Build medical words from roots and combining forms: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of roots, combining vowels, and word construction under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-04"
+    ],
+    "relatedFlashcards": [
+      "fc-0030"
+    ],
+    "relatedQuestions": [
+      "q-0105"
+    ]
+  },
+  {
+    "id": "gl-0025",
+    "term": "Prefixes, suffixes, and procedure language: foundation",
+    "plainDefinition": "Prefixes modify the beginning and suffixes commonly show the condition or procedure at the end.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of position, number, condition, removal, repair, viewing, and incision under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-05"
+    ],
+    "relatedFlashcards": [
+      "fc-0033"
+    ],
+    "relatedQuestions": [
+      "q-0133"
+    ]
+  },
+  {
+    "id": "gl-0026",
+    "term": "Prefixes, suffixes, and procedure language: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes procedure suffix.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of position, number, condition, removal, repair, viewing, and incision under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-05"
+    ],
+    "relatedFlashcards": [
+      "fc-0034"
+    ],
+    "relatedQuestions": [
+      "q-0134"
+    ]
+  },
+  {
+    "id": "gl-0027",
+    "term": "Prefixes, suffixes, and procedure language: navigation step",
+    "plainDefinition": "A deliberate step for locating procedure suffix in None.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of position, number, condition, removal, repair, viewing, and incision under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-05"
+    ],
+    "relatedFlashcards": [
+      "fc-0035"
+    ],
+    "relatedQuestions": [
+      "q-0135"
+    ]
+  },
+  {
+    "id": "gl-0028",
+    "term": "Prefixes, suffixes, and procedure language: verification rule",
+    "plainDefinition": "The instruction to check: meaning of each word part.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of position, number, condition, removal, repair, viewing, and incision under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-05"
+    ],
+    "relatedFlashcards": [
+      "fc-0036"
+    ],
+    "relatedQuestions": [
+      "q-0136"
+    ]
+  },
+  {
+    "id": "gl-0029",
+    "term": "Prefixes, suffixes, and procedure language: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of position, number, condition, removal, repair, viewing, and incision under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-05"
+    ],
+    "relatedFlashcards": [
+      "fc-0037"
+    ],
+    "relatedQuestions": [
+      "q-0137"
+    ]
+  },
+  {
+    "id": "gl-0030",
+    "term": "Prefixes, suffixes, and procedure language: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of position, number, condition, removal, repair, viewing, and incision under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-05"
+    ],
+    "relatedFlashcards": [
+      "fc-0038"
+    ],
+    "relatedQuestions": [
+      "q-0138"
+    ]
+  },
+  {
+    "id": "gl-0031",
+    "term": "Direction, planes, cavities, and abbreviations: foundation",
+    "plainDefinition": "Directional language is interpreted from the patient's anatomic position, not the viewer's perspective.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of anatomic position, laterality, body planes, cavities, and safe abbreviations under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-06"
+    ],
+    "relatedFlashcards": [
+      "fc-0041"
+    ],
+    "relatedQuestions": [
+      "q-0166"
+    ]
+  },
+  {
+    "id": "gl-0032",
+    "term": "Direction, planes, cavities, and abbreviations: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes anatomic direction.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of anatomic position, laterality, body planes, cavities, and safe abbreviations under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-06"
+    ],
+    "relatedFlashcards": [
+      "fc-0042"
+    ],
+    "relatedQuestions": [
+      "q-0167"
+    ]
+  },
+  {
+    "id": "gl-0033",
+    "term": "Direction, planes, cavities, and abbreviations: navigation step",
+    "plainDefinition": "A deliberate step for locating anatomic direction in None.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of anatomic position, laterality, body planes, cavities, and safe abbreviations under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-06"
+    ],
+    "relatedFlashcards": [
+      "fc-0043"
+    ],
+    "relatedQuestions": [
+      "q-0168"
+    ]
+  },
+  {
+    "id": "gl-0034",
+    "term": "Direction, planes, cavities, and abbreviations: verification rule",
+    "plainDefinition": "The instruction to check: laterality and abbreviation policy.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of anatomic position, laterality, body planes, cavities, and safe abbreviations under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-06"
+    ],
+    "relatedFlashcards": [
+      "fc-0044"
+    ],
+    "relatedQuestions": [
+      "q-0169"
+    ]
+  },
+  {
+    "id": "gl-0035",
+    "term": "Direction, planes, cavities, and abbreviations: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of anatomic position, laterality, body planes, cavities, and safe abbreviations under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-06"
+    ],
+    "relatedFlashcards": [
+      "fc-0045"
+    ],
+    "relatedQuestions": [
+      "q-0170"
+    ]
+  },
+  {
+    "id": "gl-0036",
+    "term": "Direction, planes, cavities, and abbreviations: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Medical terminology, this term supports accurate application of anatomic position, laterality, body planes, cavities, and safe abbreviations under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Medical terminology",
+    "relatedLessons": [
+      "lesson-06"
+    ],
+    "relatedFlashcards": [
+      "fc-0046"
+    ],
+    "relatedQuestions": [
+      "q-0171"
+    ]
+  },
+  {
+    "id": "gl-0037",
+    "term": "Integumentary anatomy for coders: foundation",
+    "plainDefinition": "Depth, size, site, number, and repair type can change integumentary procedure selection.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of epidermis, dermis, subcutaneous tissue, lesions, wounds, and repair under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-07"
+    ],
+    "relatedFlashcards": [
+      "fc-0049"
+    ],
+    "relatedQuestions": [
+      "q-0199"
+    ]
+  },
+  {
+    "id": "gl-0038",
+    "term": "Integumentary anatomy for coders: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes lesion or wound.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of epidermis, dermis, subcutaneous tissue, lesions, wounds, and repair under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-07"
+    ],
+    "relatedFlashcards": [
+      "fc-0050"
+    ],
+    "relatedQuestions": [
+      "q-0200"
+    ]
+  },
+  {
+    "id": "gl-0039",
+    "term": "Integumentary anatomy for coders: navigation step",
+    "plainDefinition": "A deliberate step for locating lesion or wound in CPT.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of epidermis, dermis, subcutaneous tissue, lesions, wounds, and repair under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-07"
+    ],
+    "relatedFlashcards": [
+      "fc-0051"
+    ],
+    "relatedQuestions": [
+      "q-0201"
+    ]
+  },
+  {
+    "id": "gl-0040",
+    "term": "Integumentary anatomy for coders: verification rule",
+    "plainDefinition": "The instruction to check: measurements and repair instructions.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of epidermis, dermis, subcutaneous tissue, lesions, wounds, and repair under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-07"
+    ],
+    "relatedFlashcards": [
+      "fc-0052"
+    ],
+    "relatedQuestions": [
+      "q-0202"
+    ]
+  },
+  {
+    "id": "gl-0041",
+    "term": "Integumentary anatomy for coders: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of epidermis, dermis, subcutaneous tissue, lesions, wounds, and repair under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-07"
+    ],
+    "relatedFlashcards": [
+      "fc-0053"
+    ],
+    "relatedQuestions": [
+      "q-0203"
+    ]
+  },
+  {
+    "id": "gl-0042",
+    "term": "Integumentary anatomy for coders: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of epidermis, dermis, subcutaneous tissue, lesions, wounds, and repair under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-07"
+    ],
+    "relatedFlashcards": [
+      "fc-0054"
+    ],
+    "relatedQuestions": [
+      "q-0204"
+    ]
+  },
+  {
+    "id": "gl-0043",
+    "term": "Musculoskeletal anatomy for coders: foundation",
+    "plainDefinition": "Musculoskeletal coding depends on the exact structure, location, approach, and extent documented.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of bone, joint, tendon, ligament, muscle, fracture, and laterality under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-08"
+    ],
+    "relatedFlashcards": [
+      "fc-0057"
+    ],
+    "relatedQuestions": [
+      "q-0232"
+    ]
+  },
+  {
+    "id": "gl-0044",
+    "term": "Musculoskeletal anatomy for coders: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes fracture or repair.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of bone, joint, tendon, ligament, muscle, fracture, and laterality under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-08"
+    ],
+    "relatedFlashcards": [
+      "fc-0058"
+    ],
+    "relatedQuestions": [
+      "q-0233"
+    ]
+  },
+  {
+    "id": "gl-0045",
+    "term": "Musculoskeletal anatomy for coders: navigation step",
+    "plainDefinition": "A deliberate step for locating fracture or repair in CPT.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of bone, joint, tendon, ligament, muscle, fracture, and laterality under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-08"
+    ],
+    "relatedFlashcards": [
+      "fc-0059"
+    ],
+    "relatedQuestions": [
+      "q-0234"
+    ]
+  },
+  {
+    "id": "gl-0046",
+    "term": "Musculoskeletal anatomy for coders: verification rule",
+    "plainDefinition": "The instruction to check: anatomic site and approach.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of bone, joint, tendon, ligament, muscle, fracture, and laterality under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-08"
+    ],
+    "relatedFlashcards": [
+      "fc-0060"
+    ],
+    "relatedQuestions": [
+      "q-0235"
+    ]
+  },
+  {
+    "id": "gl-0047",
+    "term": "Musculoskeletal anatomy for coders: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of bone, joint, tendon, ligament, muscle, fracture, and laterality under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-08"
+    ],
+    "relatedFlashcards": [
+      "fc-0061"
+    ],
+    "relatedQuestions": [
+      "q-0236"
+    ]
+  },
+  {
+    "id": "gl-0048",
+    "term": "Musculoskeletal anatomy for coders: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of bone, joint, tendon, ligament, muscle, fracture, and laterality under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-08"
+    ],
+    "relatedFlashcards": [
+      "fc-0062"
+    ],
+    "relatedQuestions": [
+      "q-0237"
+    ]
+  },
+  {
+    "id": "gl-0049",
+    "term": "Cardiovascular and respiratory anatomy: foundation",
+    "plainDefinition": "Trace the documented structure and route before choosing a cardiovascular or respiratory code family.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of heart chambers, vessels, airway, lungs, lobes, and circulation under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-09"
+    ],
+    "relatedFlashcards": [
+      "fc-0065"
+    ],
+    "relatedQuestions": [
+      "q-0265"
+    ]
+  },
+  {
+    "id": "gl-0050",
+    "term": "Cardiovascular and respiratory anatomy: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes vessel or airway procedure.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of heart chambers, vessels, airway, lungs, lobes, and circulation under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-09"
+    ],
+    "relatedFlashcards": [
+      "fc-0066"
+    ],
+    "relatedQuestions": [
+      "q-0266"
+    ]
+  },
+  {
+    "id": "gl-0051",
+    "term": "Cardiovascular and respiratory anatomy: navigation step",
+    "plainDefinition": "A deliberate step for locating vessel or airway procedure in CPT.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of heart chambers, vessels, airway, lungs, lobes, and circulation under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-09"
+    ],
+    "relatedFlashcards": [
+      "fc-0067"
+    ],
+    "relatedQuestions": [
+      "q-0267"
+    ]
+  },
+  {
+    "id": "gl-0052",
+    "term": "Cardiovascular and respiratory anatomy: verification rule",
+    "plainDefinition": "The instruction to check: site, route, and diagnostic-versus-therapeutic notes.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of heart chambers, vessels, airway, lungs, lobes, and circulation under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-09"
+    ],
+    "relatedFlashcards": [
+      "fc-0068"
+    ],
+    "relatedQuestions": [
+      "q-0268"
+    ]
+  },
+  {
+    "id": "gl-0053",
+    "term": "Cardiovascular and respiratory anatomy: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of heart chambers, vessels, airway, lungs, lobes, and circulation under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-09"
+    ],
+    "relatedFlashcards": [
+      "fc-0069"
+    ],
+    "relatedQuestions": [
+      "q-0269"
+    ]
+  },
+  {
+    "id": "gl-0054",
+    "term": "Cardiovascular and respiratory anatomy: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of heart chambers, vessels, airway, lungs, lobes, and circulation under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-09"
+    ],
+    "relatedFlashcards": [
+      "fc-0070"
+    ],
+    "relatedQuestions": [
+      "q-0270"
+    ]
+  },
+  {
+    "id": "gl-0055",
+    "term": "Digestive, urinary, and reproductive anatomy: foundation",
+    "plainDefinition": "Organ segment, approach, laterality, and extent distinguish many digestive and genitourinary procedures.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of organs, ducts, segments, paired structures, and reproductive anatomy under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-10"
+    ],
+    "relatedFlashcards": [
+      "fc-0073"
+    ],
+    "relatedQuestions": [
+      "q-0298"
+    ]
+  },
+  {
+    "id": "gl-0056",
+    "term": "Digestive, urinary, and reproductive anatomy: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes organ procedure.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of organs, ducts, segments, paired structures, and reproductive anatomy under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-10"
+    ],
+    "relatedFlashcards": [
+      "fc-0074"
+    ],
+    "relatedQuestions": [
+      "q-0299"
+    ]
+  },
+  {
+    "id": "gl-0057",
+    "term": "Digestive, urinary, and reproductive anatomy: navigation step",
+    "plainDefinition": "A deliberate step for locating organ procedure in CPT.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of organs, ducts, segments, paired structures, and reproductive anatomy under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-10"
+    ],
+    "relatedFlashcards": [
+      "fc-0075"
+    ],
+    "relatedQuestions": [
+      "q-0300"
+    ]
+  },
+  {
+    "id": "gl-0058",
+    "term": "Digestive, urinary, and reproductive anatomy: verification rule",
+    "plainDefinition": "The instruction to check: site, approach, and extent.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of organs, ducts, segments, paired structures, and reproductive anatomy under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-10"
+    ],
+    "relatedFlashcards": [
+      "fc-0076"
+    ],
+    "relatedQuestions": [
+      "q-0301"
+    ]
+  },
+  {
+    "id": "gl-0059",
+    "term": "Digestive, urinary, and reproductive anatomy: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of organs, ducts, segments, paired structures, and reproductive anatomy under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-10"
+    ],
+    "relatedFlashcards": [
+      "fc-0077"
+    ],
+    "relatedQuestions": [
+      "q-0302"
+    ]
+  },
+  {
+    "id": "gl-0060",
+    "term": "Digestive, urinary, and reproductive anatomy: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of organs, ducts, segments, paired structures, and reproductive anatomy under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-10"
+    ],
+    "relatedFlashcards": [
+      "fc-0078"
+    ],
+    "relatedQuestions": [
+      "q-0303"
+    ]
+  },
+  {
+    "id": "gl-0061",
+    "term": "Nervous, endocrine, eye, and ear anatomy: foundation",
+    "plainDefinition": "Small anatomic distinctions can place a service in a different procedure family.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of central and peripheral nerves, glands, ocular structures, and auditory structures under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-11"
+    ],
+    "relatedFlashcards": [
+      "fc-0081"
+    ],
+    "relatedQuestions": [
+      "q-0331"
+    ]
+  },
+  {
+    "id": "gl-0062",
+    "term": "Nervous, endocrine, eye, and ear anatomy: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes nerve, gland, eye, or ear structure.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of central and peripheral nerves, glands, ocular structures, and auditory structures under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-11"
+    ],
+    "relatedFlashcards": [
+      "fc-0082"
+    ],
+    "relatedQuestions": [
+      "q-0332"
+    ]
+  },
+  {
+    "id": "gl-0063",
+    "term": "Nervous, endocrine, eye, and ear anatomy: navigation step",
+    "plainDefinition": "A deliberate step for locating nerve, gland, eye, or ear structure in CPT.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of central and peripheral nerves, glands, ocular structures, and auditory structures under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-11"
+    ],
+    "relatedFlashcards": [
+      "fc-0083"
+    ],
+    "relatedQuestions": [
+      "q-0333"
+    ]
+  },
+  {
+    "id": "gl-0064",
+    "term": "Nervous, endocrine, eye, and ear anatomy: verification rule",
+    "plainDefinition": "The instruction to check: specific structure and laterality.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of central and peripheral nerves, glands, ocular structures, and auditory structures under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-11"
+    ],
+    "relatedFlashcards": [
+      "fc-0084"
+    ],
+    "relatedQuestions": [
+      "q-0334"
+    ]
+  },
+  {
+    "id": "gl-0065",
+    "term": "Nervous, endocrine, eye, and ear anatomy: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of central and peripheral nerves, glands, ocular structures, and auditory structures under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-11"
+    ],
+    "relatedFlashcards": [
+      "fc-0085"
+    ],
+    "relatedQuestions": [
+      "q-0335"
+    ]
+  },
+  {
+    "id": "gl-0066",
+    "term": "Nervous, endocrine, eye, and ear anatomy: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of central and peripheral nerves, glands, ocular structures, and auditory structures under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-11"
+    ],
+    "relatedFlashcards": [
+      "fc-0086"
+    ],
+    "relatedQuestions": [
+      "q-0336"
+    ]
+  },
+  {
+    "id": "gl-0067",
+    "term": "Blood, lymphatic, and immune foundations: foundation",
+    "plainDefinition": "Identify the documented tissue, specimen, or lymphatic structure before selecting a procedure family.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of blood cells, lymph nodes, spleen, immune response, and specimens under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-12"
+    ],
+    "relatedFlashcards": [
+      "fc-0089"
+    ],
+    "relatedQuestions": [
+      "q-0364"
+    ]
+  },
+  {
+    "id": "gl-0068",
+    "term": "Blood, lymphatic, and immune foundations: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes specimen or lymphatic procedure.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of blood cells, lymph nodes, spleen, immune response, and specimens under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-12"
+    ],
+    "relatedFlashcards": [
+      "fc-0090"
+    ],
+    "relatedQuestions": [
+      "q-0365"
+    ]
+  },
+  {
+    "id": "gl-0069",
+    "term": "Blood, lymphatic, and immune foundations: navigation step",
+    "plainDefinition": "A deliberate step for locating specimen or lymphatic procedure in CPT.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of blood cells, lymph nodes, spleen, immune response, and specimens under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-12"
+    ],
+    "relatedFlashcards": [
+      "fc-0091"
+    ],
+    "relatedQuestions": [
+      "q-0366"
+    ]
+  },
+  {
+    "id": "gl-0070",
+    "term": "Blood, lymphatic, and immune foundations: verification rule",
+    "plainDefinition": "The instruction to check: specimen type and site.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of blood cells, lymph nodes, spleen, immune response, and specimens under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-12"
+    ],
+    "relatedFlashcards": [
+      "fc-0092"
+    ],
+    "relatedQuestions": [
+      "q-0367"
+    ]
+  },
+  {
+    "id": "gl-0071",
+    "term": "Blood, lymphatic, and immune foundations: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of blood cells, lymph nodes, spleen, immune response, and specimens under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-12"
+    ],
+    "relatedFlashcards": [
+      "fc-0093"
+    ],
+    "relatedQuestions": [
+      "q-0368"
+    ]
+  },
+  {
+    "id": "gl-0072",
+    "term": "Blood, lymphatic, and immune foundations: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Anatomy, this term supports accurate application of blood cells, lymph nodes, spleen, immune response, and specimens under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Anatomy",
+    "relatedLessons": [
+      "lesson-12"
+    ],
+    "relatedFlashcards": [
+      "fc-0094"
+    ],
+    "relatedQuestions": [
+      "q-0369"
+    ]
+  },
+  {
+    "id": "gl-0073",
+    "term": "ICD-10-CM structure: Index to Tabular: foundation",
+    "plainDefinition": "The Alphabetic Index suggests a code; the Tabular List confirms whether it is reportable and complete.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of main terms, subterms, cross-references, and tabular verification under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-13"
+    ],
+    "relatedFlashcards": [
+      "fc-0097"
+    ],
+    "relatedQuestions": [
+      "q-0397"
+    ]
+  },
+  {
+    "id": "gl-0074",
+    "term": "ICD-10-CM structure: Index to Tabular: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes diagnosis main term.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of main terms, subterms, cross-references, and tabular verification under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-13"
+    ],
+    "relatedFlashcards": [
+      "fc-0098"
+    ],
+    "relatedQuestions": [
+      "q-0398"
+    ]
+  },
+  {
+    "id": "gl-0075",
+    "term": "ICD-10-CM structure: Index to Tabular: navigation step",
+    "plainDefinition": "A deliberate step for locating diagnosis main term in ICD-10-CM.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of main terms, subterms, cross-references, and tabular verification under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-13"
+    ],
+    "relatedFlashcards": [
+      "fc-0099"
+    ],
+    "relatedQuestions": [
+      "q-0399"
+    ]
+  },
+  {
+    "id": "gl-0076",
+    "term": "ICD-10-CM structure: Index to Tabular: verification rule",
+    "plainDefinition": "The instruction to check: Tabular instructions.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of main terms, subterms, cross-references, and tabular verification under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-13"
+    ],
+    "relatedFlashcards": [
+      "fc-0100"
+    ],
+    "relatedQuestions": [
+      "q-0400"
+    ]
+  },
+  {
+    "id": "gl-0077",
+    "term": "ICD-10-CM structure: Index to Tabular: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of main terms, subterms, cross-references, and tabular verification under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-13"
+    ],
+    "relatedFlashcards": [
+      "fc-0101"
+    ],
+    "relatedQuestions": [
+      "q-0401"
+    ]
+  },
+  {
+    "id": "gl-0078",
+    "term": "ICD-10-CM structure: Index to Tabular: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of main terms, subterms, cross-references, and tabular verification under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-13"
+    ],
+    "relatedFlashcards": [
+      "fc-0102"
+    ],
+    "relatedQuestions": [
+      "q-0402"
+    ]
+  },
+  {
+    "id": "gl-0079",
+    "term": "ICD-10-CM conventions and instructional notes: foundation",
+    "plainDefinition": "Instructional notes can change sequencing, eligibility, or the need for another code.",
+    "technicalDefinition": "Within Coding guidelines, this term supports accurate application of Includes, Excludes1, Excludes2, code first, and use additional code under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Coding guidelines",
+    "relatedLessons": [
+      "lesson-14"
+    ],
+    "relatedFlashcards": [
+      "fc-0105"
+    ],
+    "relatedQuestions": [
+      "q-0430"
+    ]
+  },
+  {
+    "id": "gl-0080",
+    "term": "ICD-10-CM conventions and instructional notes: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes diagnosis main term.",
+    "technicalDefinition": "Within Coding guidelines, this term supports accurate application of Includes, Excludes1, Excludes2, code first, and use additional code under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Coding guidelines",
+    "relatedLessons": [
+      "lesson-14"
+    ],
+    "relatedFlashcards": [
+      "fc-0106"
+    ],
+    "relatedQuestions": [
+      "q-0431"
+    ]
+  },
+  {
+    "id": "gl-0081",
+    "term": "ICD-10-CM conventions and instructional notes: navigation step",
+    "plainDefinition": "A deliberate step for locating diagnosis main term in ICD-10-CM.",
+    "technicalDefinition": "Within Coding guidelines, this term supports accurate application of Includes, Excludes1, Excludes2, code first, and use additional code under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Coding guidelines",
+    "relatedLessons": [
+      "lesson-14"
+    ],
+    "relatedFlashcards": [
+      "fc-0107"
+    ],
+    "relatedQuestions": [
+      "q-0432"
+    ]
+  },
+  {
+    "id": "gl-0082",
+    "term": "ICD-10-CM conventions and instructional notes: verification rule",
+    "plainDefinition": "The instruction to check: Includes, Excludes, code-first, and additional-code notes.",
+    "technicalDefinition": "Within Coding guidelines, this term supports accurate application of Includes, Excludes1, Excludes2, code first, and use additional code under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Coding guidelines",
+    "relatedLessons": [
+      "lesson-14"
+    ],
+    "relatedFlashcards": [
+      "fc-0108"
+    ],
+    "relatedQuestions": [
+      "q-0433"
+    ]
+  },
+  {
+    "id": "gl-0083",
+    "term": "ICD-10-CM conventions and instructional notes: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Coding guidelines, this term supports accurate application of Includes, Excludes1, Excludes2, code first, and use additional code under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Coding guidelines",
+    "relatedLessons": [
+      "lesson-14"
+    ],
+    "relatedFlashcards": [
+      "fc-0109"
+    ],
+    "relatedQuestions": [
+      "q-0434"
+    ]
+  },
+  {
+    "id": "gl-0084",
+    "term": "ICD-10-CM conventions and instructional notes: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Coding guidelines, this term supports accurate application of Includes, Excludes1, Excludes2, code first, and use additional code under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Coding guidelines",
+    "relatedLessons": [
+      "lesson-14"
+    ],
+    "relatedFlashcards": [
+      "fc-0110"
+    ],
+    "relatedQuestions": [
+      "q-0435"
+    ]
+  },
+  {
+    "id": "gl-0085",
+    "term": "Outpatient diagnosis rules: foundation",
+    "plainDefinition": "In outpatient coding, do not code a diagnosis documented as probable, suspected, questionable, or rule out; code the highest degree of certainty for that encounter.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of confirmed diagnoses, signs, symptoms, uncertainty, and highest certainty under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-15"
+    ],
+    "relatedFlashcards": [
+      "fc-0113"
+    ],
+    "relatedQuestions": [
+      "q-0463"
+    ]
+  },
+  {
+    "id": "gl-0086",
+    "term": "Outpatient diagnosis rules: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes documented symptom or confirmed diagnosis.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of confirmed diagnoses, signs, symptoms, uncertainty, and highest certainty under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-15"
+    ],
+    "relatedFlashcards": [
+      "fc-0114"
+    ],
+    "relatedQuestions": [
+      "q-0464"
+    ]
+  },
+  {
+    "id": "gl-0087",
+    "term": "Outpatient diagnosis rules: navigation step",
+    "plainDefinition": "A deliberate step for locating documented symptom or confirmed diagnosis in ICD-10-CM.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of confirmed diagnoses, signs, symptoms, uncertainty, and highest certainty under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-15"
+    ],
+    "relatedFlashcards": [
+      "fc-0115"
+    ],
+    "relatedQuestions": [
+      "q-0465"
+    ]
+  },
+  {
+    "id": "gl-0088",
+    "term": "Outpatient diagnosis rules: verification rule",
+    "plainDefinition": "The instruction to check: outpatient guideline and encounter setting.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of confirmed diagnoses, signs, symptoms, uncertainty, and highest certainty under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-15"
+    ],
+    "relatedFlashcards": [
+      "fc-0116"
+    ],
+    "relatedQuestions": [
+      "q-0466"
+    ]
+  },
+  {
+    "id": "gl-0089",
+    "term": "Outpatient diagnosis rules: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of confirmed diagnoses, signs, symptoms, uncertainty, and highest certainty under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-15"
+    ],
+    "relatedFlashcards": [
+      "fc-0117"
+    ],
+    "relatedQuestions": [
+      "q-0467"
+    ]
+  },
+  {
+    "id": "gl-0090",
+    "term": "Outpatient diagnosis rules: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of confirmed diagnoses, signs, symptoms, uncertainty, and highest certainty under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-15"
+    ],
+    "relatedFlashcards": [
+      "fc-0118"
+    ],
+    "relatedQuestions": [
+      "q-0468"
+    ]
+  },
+  {
+    "id": "gl-0091",
+    "term": "Injuries, poisonings, adverse effects, and encounters: foundation",
+    "plainDefinition": "Distinguish poisoning, adverse effect, and underdosing before sequencing and verify the required seventh character.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of intent, substance, injury site, encounter character, and external causes under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-16"
+    ],
+    "relatedFlashcards": [
+      "fc-0121"
+    ],
+    "relatedQuestions": [
+      "q-0496"
+    ]
+  },
+  {
+    "id": "gl-0092",
+    "term": "Injuries, poisonings, adverse effects, and encounters: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes injury or substance.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of intent, substance, injury site, encounter character, and external causes under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-16"
+    ],
+    "relatedFlashcards": [
+      "fc-0122"
+    ],
+    "relatedQuestions": [
+      "q-0497"
+    ]
+  },
+  {
+    "id": "gl-0093",
+    "term": "Injuries, poisonings, adverse effects, and encounters: navigation step",
+    "plainDefinition": "A deliberate step for locating injury or substance in ICD-10-CM.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of intent, substance, injury site, encounter character, and external causes under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-16"
+    ],
+    "relatedFlashcards": [
+      "fc-0123"
+    ],
+    "relatedQuestions": [
+      "q-0498"
+    ]
+  },
+  {
+    "id": "gl-0094",
+    "term": "Injuries, poisonings, adverse effects, and encounters: verification rule",
+    "plainDefinition": "The instruction to check: intent, encounter, and seventh-character instructions.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of intent, substance, injury site, encounter character, and external causes under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-16"
+    ],
+    "relatedFlashcards": [
+      "fc-0124"
+    ],
+    "relatedQuestions": [
+      "q-0499"
+    ]
+  },
+  {
+    "id": "gl-0095",
+    "term": "Injuries, poisonings, adverse effects, and encounters: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of intent, substance, injury site, encounter character, and external causes under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-16"
+    ],
+    "relatedFlashcards": [
+      "fc-0125"
+    ],
+    "relatedQuestions": [
+      "q-0500"
+    ]
+  },
+  {
+    "id": "gl-0096",
+    "term": "Injuries, poisonings, adverse effects, and encounters: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of intent, substance, injury site, encounter character, and external causes under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-16"
+    ],
+    "relatedFlashcards": [
+      "fc-0126"
+    ],
+    "relatedQuestions": [
+      "q-0501"
+    ]
+  },
+  {
+    "id": "gl-0097",
+    "term": "Neoplasms, diabetes, and hypertension: foundation",
+    "plainDefinition": "Use the Index and chapter guidance to identify combination-code and manifestation relationships before adding separate codes.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of site, behavior, manifestations, combination codes, and causal links under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-17"
+    ],
+    "relatedFlashcards": [
+      "fc-0129"
+    ],
+    "relatedQuestions": [
+      "q-0529"
+    ]
+  },
+  {
+    "id": "gl-0098",
+    "term": "Neoplasms, diabetes, and hypertension: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes neoplasm, diabetes, or hypertension.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of site, behavior, manifestations, combination codes, and causal links under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-17"
+    ],
+    "relatedFlashcards": [
+      "fc-0130"
+    ],
+    "relatedQuestions": [
+      "q-0530"
+    ]
+  },
+  {
+    "id": "gl-0099",
+    "term": "Neoplasms, diabetes, and hypertension: navigation step",
+    "plainDefinition": "A deliberate step for locating neoplasm, diabetes, or hypertension in ICD-10-CM.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of site, behavior, manifestations, combination codes, and causal links under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-17"
+    ],
+    "relatedFlashcards": [
+      "fc-0131"
+    ],
+    "relatedQuestions": [
+      "q-0531"
+    ]
+  },
+  {
+    "id": "gl-0100",
+    "term": "Neoplasms, diabetes, and hypertension: verification rule",
+    "plainDefinition": "The instruction to check: chapter-specific guidelines and combination-code notes.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of site, behavior, manifestations, combination codes, and causal links under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-17"
+    ],
+    "relatedFlashcards": [
+      "fc-0132"
+    ],
+    "relatedQuestions": [
+      "q-0532"
+    ]
+  },
+  {
+    "id": "gl-0101",
+    "term": "Neoplasms, diabetes, and hypertension: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of site, behavior, manifestations, combination codes, and causal links under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-17"
+    ],
+    "relatedFlashcards": [
+      "fc-0133"
+    ],
+    "relatedQuestions": [
+      "q-0533"
+    ]
+  },
+  {
+    "id": "gl-0102",
+    "term": "Neoplasms, diabetes, and hypertension: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of site, behavior, manifestations, combination codes, and causal links under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-17"
+    ],
+    "relatedFlashcards": [
+      "fc-0134"
+    ],
+    "relatedQuestions": [
+      "q-0534"
+    ]
+  },
+  {
+    "id": "gl-0103",
+    "term": "Pregnancy, infections, and Z codes: foundation",
+    "plainDefinition": "Pregnancy chapter priority and Z-code purpose require close attention to encounter context and documentation.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of trimester, weeks, organism, resistance, status, history, and screening under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-18"
+    ],
+    "relatedFlashcards": [
+      "fc-0137"
+    ],
+    "relatedQuestions": [
+      "q-0562"
+    ]
+  },
+  {
+    "id": "gl-0104",
+    "term": "Pregnancy, infections, and Z codes: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes pregnancy condition, infection, or reason for encounter.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of trimester, weeks, organism, resistance, status, history, and screening under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-18"
+    ],
+    "relatedFlashcards": [
+      "fc-0138"
+    ],
+    "relatedQuestions": [
+      "q-0563"
+    ]
+  },
+  {
+    "id": "gl-0105",
+    "term": "Pregnancy, infections, and Z codes: navigation step",
+    "plainDefinition": "A deliberate step for locating pregnancy condition, infection, or reason for encounter in ICD-10-CM.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of trimester, weeks, organism, resistance, status, history, and screening under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-18"
+    ],
+    "relatedFlashcards": [
+      "fc-0139"
+    ],
+    "relatedQuestions": [
+      "q-0564"
+    ]
+  },
+  {
+    "id": "gl-0106",
+    "term": "Pregnancy, infections, and Z codes: verification rule",
+    "plainDefinition": "The instruction to check: chapter-specific sequencing and additional-code notes.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of trimester, weeks, organism, resistance, status, history, and screening under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-18"
+    ],
+    "relatedFlashcards": [
+      "fc-0140"
+    ],
+    "relatedQuestions": [
+      "q-0565"
+    ]
+  },
+  {
+    "id": "gl-0107",
+    "term": "Pregnancy, infections, and Z codes: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of trimester, weeks, organism, resistance, status, history, and screening under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-18"
+    ],
+    "relatedFlashcards": [
+      "fc-0141"
+    ],
+    "relatedQuestions": [
+      "q-0566"
+    ]
+  },
+  {
+    "id": "gl-0108",
+    "term": "Pregnancy, infections, and Z codes: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within ICD-10-CM, this term supports accurate application of trimester, weeks, organism, resistance, status, history, and screening under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "ICD-10-CM",
+    "relatedLessons": [
+      "lesson-18"
+    ],
+    "relatedFlashcards": [
+      "fc-0142"
+    ],
+    "relatedQuestions": [
+      "q-0567"
+    ]
+  },
+  {
+    "id": "gl-0109",
+    "term": "CPT organization and Index navigation: foundation",
+    "plainDefinition": "Use the CPT Index to find a range, then verify the complete descriptor and nearby instructions in the main section.",
+    "technicalDefinition": "Within CPT, this term supports accurate application of sections, subsections, code ranges, main terms, and parenthetical instructions under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "CPT",
+    "relatedLessons": [
+      "lesson-19"
+    ],
+    "relatedFlashcards": [
+      "fc-0145"
+    ],
+    "relatedQuestions": [
+      "q-0595"
+    ]
+  },
+  {
+    "id": "gl-0110",
+    "term": "CPT organization and Index navigation: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes procedure main term.",
+    "technicalDefinition": "Within CPT, this term supports accurate application of sections, subsections, code ranges, main terms, and parenthetical instructions under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "CPT",
+    "relatedLessons": [
+      "lesson-19"
+    ],
+    "relatedFlashcards": [
+      "fc-0146"
+    ],
+    "relatedQuestions": [
+      "q-0596"
+    ]
+  },
+  {
+    "id": "gl-0111",
+    "term": "CPT organization and Index navigation: navigation step",
+    "plainDefinition": "A deliberate step for locating procedure main term in CPT.",
+    "technicalDefinition": "Within CPT, this term supports accurate application of sections, subsections, code ranges, main terms, and parenthetical instructions under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "CPT",
+    "relatedLessons": [
+      "lesson-19"
+    ],
+    "relatedFlashcards": [
+      "fc-0147"
+    ],
+    "relatedQuestions": [
+      "q-0597"
+    ]
+  },
+  {
+    "id": "gl-0112",
+    "term": "CPT organization and Index navigation: verification rule",
+    "plainDefinition": "The instruction to check: section guidelines and parenthetical notes.",
+    "technicalDefinition": "Within CPT, this term supports accurate application of sections, subsections, code ranges, main terms, and parenthetical instructions under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "CPT",
+    "relatedLessons": [
+      "lesson-19"
+    ],
+    "relatedFlashcards": [
+      "fc-0148"
+    ],
+    "relatedQuestions": [
+      "q-0598"
+    ]
+  },
+  {
+    "id": "gl-0113",
+    "term": "CPT organization and Index navigation: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within CPT, this term supports accurate application of sections, subsections, code ranges, main terms, and parenthetical instructions under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "CPT",
+    "relatedLessons": [
+      "lesson-19"
+    ],
+    "relatedFlashcards": [
+      "fc-0149"
+    ],
+    "relatedQuestions": [
+      "q-0599"
+    ]
+  },
+  {
+    "id": "gl-0114",
+    "term": "CPT organization and Index navigation: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within CPT, this term supports accurate application of sections, subsections, code ranges, main terms, and parenthetical instructions under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "CPT",
+    "relatedLessons": [
+      "lesson-19"
+    ],
+    "relatedFlashcards": [
+      "fc-0150"
+    ],
+    "relatedQuestions": [
+      "q-0600"
+    ]
+  },
+  {
+    "id": "gl-0115",
+    "term": "Surgery guidelines, packages, and bundling: foundation",
+    "plainDefinition": "A service is separately reported only when documentation and coding rules support separate reporting.",
+    "technicalDefinition": "Within CPT, this term supports accurate application of global package, separate procedure, add-on codes, and bundled components under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "CPT",
+    "relatedLessons": [
+      "lesson-20"
+    ],
+    "relatedFlashcards": [
+      "fc-0153"
+    ],
+    "relatedQuestions": [
+      "q-0628"
+    ]
+  },
+  {
+    "id": "gl-0116",
+    "term": "Surgery guidelines, packages, and bundling: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes surgical procedure.",
+    "technicalDefinition": "Within CPT, this term supports accurate application of global package, separate procedure, add-on codes, and bundled components under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "CPT",
+    "relatedLessons": [
+      "lesson-20"
+    ],
+    "relatedFlashcards": [
+      "fc-0154"
+    ],
+    "relatedQuestions": [
+      "q-0629"
+    ]
+  },
+  {
+    "id": "gl-0117",
+    "term": "Surgery guidelines, packages, and bundling: navigation step",
+    "plainDefinition": "A deliberate step for locating surgical procedure in CPT.",
+    "technicalDefinition": "Within CPT, this term supports accurate application of global package, separate procedure, add-on codes, and bundled components under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "CPT",
+    "relatedLessons": [
+      "lesson-20"
+    ],
+    "relatedFlashcards": [
+      "fc-0155"
+    ],
+    "relatedQuestions": [
+      "q-0630"
+    ]
+  },
+  {
+    "id": "gl-0118",
+    "term": "Surgery guidelines, packages, and bundling: verification rule",
+    "plainDefinition": "The instruction to check: section guidelines, parentheticals, and NCCI policy.",
+    "technicalDefinition": "Within CPT, this term supports accurate application of global package, separate procedure, add-on codes, and bundled components under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "CPT",
+    "relatedLessons": [
+      "lesson-20"
+    ],
+    "relatedFlashcards": [
+      "fc-0156"
+    ],
+    "relatedQuestions": [
+      "q-0631"
+    ]
+  },
+  {
+    "id": "gl-0119",
+    "term": "Surgery guidelines, packages, and bundling: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within CPT, this term supports accurate application of global package, separate procedure, add-on codes, and bundled components under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "CPT",
+    "relatedLessons": [
+      "lesson-20"
+    ],
+    "relatedFlashcards": [
+      "fc-0157"
+    ],
+    "relatedQuestions": [
+      "q-0632"
+    ]
+  },
+  {
+    "id": "gl-0120",
+    "term": "Surgery guidelines, packages, and bundling: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within CPT, this term supports accurate application of global package, separate procedure, add-on codes, and bundled components under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "CPT",
+    "relatedLessons": [
+      "lesson-20"
+    ],
+    "relatedFlashcards": [
+      "fc-0158"
+    ],
+    "relatedQuestions": [
+      "q-0633"
+    ]
+  },
+  {
+    "id": "gl-0121",
+    "term": "Modifiers 25 and 59: different questions: foundation",
+    "plainDefinition": "Modifier 25 describes a significant, separately identifiable E/M service; modifier 59 addresses a distinct procedural service when supported.",
+    "technicalDefinition": "Within Modifiers, this term supports accurate application of separate E/M work and distinct procedural service under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Modifiers",
+    "relatedLessons": [
+      "lesson-21"
+    ],
+    "relatedFlashcards": [
+      "fc-0161"
+    ],
+    "relatedQuestions": [
+      "q-0661"
+    ]
+  },
+  {
+    "id": "gl-0122",
+    "term": "Modifiers 25 and 59: different questions: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes E/M service or distinct procedure.",
+    "technicalDefinition": "Within Modifiers, this term supports accurate application of separate E/M work and distinct procedural service under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Modifiers",
+    "relatedLessons": [
+      "lesson-21"
+    ],
+    "relatedFlashcards": [
+      "fc-0162"
+    ],
+    "relatedQuestions": [
+      "q-0662"
+    ]
+  },
+  {
+    "id": "gl-0123",
+    "term": "Modifiers 25 and 59: different questions: navigation step",
+    "plainDefinition": "A deliberate step for locating E/M service or distinct procedure in CPT.",
+    "technicalDefinition": "Within Modifiers, this term supports accurate application of separate E/M work and distinct procedural service under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Modifiers",
+    "relatedLessons": [
+      "lesson-21"
+    ],
+    "relatedFlashcards": [
+      "fc-0163"
+    ],
+    "relatedQuestions": [
+      "q-0663"
+    ]
+  },
+  {
+    "id": "gl-0124",
+    "term": "Modifiers 25 and 59: different questions: verification rule",
+    "plainDefinition": "The instruction to check: modifier definition, documentation, and edit context.",
+    "technicalDefinition": "Within Modifiers, this term supports accurate application of separate E/M work and distinct procedural service under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Modifiers",
+    "relatedLessons": [
+      "lesson-21"
+    ],
+    "relatedFlashcards": [
+      "fc-0164"
+    ],
+    "relatedQuestions": [
+      "q-0664"
+    ]
+  },
+  {
+    "id": "gl-0125",
+    "term": "Modifiers 25 and 59: different questions: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Modifiers, this term supports accurate application of separate E/M work and distinct procedural service under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Modifiers",
+    "relatedLessons": [
+      "lesson-21"
+    ],
+    "relatedFlashcards": [
+      "fc-0165"
+    ],
+    "relatedQuestions": [
+      "q-0665"
+    ]
+  },
+  {
+    "id": "gl-0126",
+    "term": "Modifiers 25 and 59: different questions: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Modifiers, this term supports accurate application of separate E/M work and distinct procedural service under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Modifiers",
+    "relatedLessons": [
+      "lesson-21"
+    ],
+    "relatedFlashcards": [
+      "fc-0166"
+    ],
+    "relatedQuestions": [
+      "q-0666"
+    ]
+  },
+  {
+    "id": "gl-0127",
+    "term": "Procedure and component modifiers: foundation",
+    "plainDefinition": "Choose a modifier only after confirming the base code and the documented circumstance it communicates.",
+    "technicalDefinition": "Within Modifiers, this term supports accurate application of bilateral, multiple, reduced, discontinued, repeat, professional, and technical services under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Modifiers",
+    "relatedLessons": [
+      "lesson-22"
+    ],
+    "relatedFlashcards": [
+      "fc-0169"
+    ],
+    "relatedQuestions": [
+      "q-0694"
+    ]
+  },
+  {
+    "id": "gl-0128",
+    "term": "Procedure and component modifiers: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes procedure.",
+    "technicalDefinition": "Within Modifiers, this term supports accurate application of bilateral, multiple, reduced, discontinued, repeat, professional, and technical services under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Modifiers",
+    "relatedLessons": [
+      "lesson-22"
+    ],
+    "relatedFlashcards": [
+      "fc-0170"
+    ],
+    "relatedQuestions": [
+      "q-0695"
+    ]
+  },
+  {
+    "id": "gl-0129",
+    "term": "Procedure and component modifiers: navigation step",
+    "plainDefinition": "A deliberate step for locating procedure in CPT.",
+    "technicalDefinition": "Within Modifiers, this term supports accurate application of bilateral, multiple, reduced, discontinued, repeat, professional, and technical services under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Modifiers",
+    "relatedLessons": [
+      "lesson-22"
+    ],
+    "relatedFlashcards": [
+      "fc-0171"
+    ],
+    "relatedQuestions": [
+      "q-0696"
+    ]
+  },
+  {
+    "id": "gl-0130",
+    "term": "Procedure and component modifiers: verification rule",
+    "plainDefinition": "The instruction to check: modifier appendix and payer edit context.",
+    "technicalDefinition": "Within Modifiers, this term supports accurate application of bilateral, multiple, reduced, discontinued, repeat, professional, and technical services under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Modifiers",
+    "relatedLessons": [
+      "lesson-22"
+    ],
+    "relatedFlashcards": [
+      "fc-0172"
+    ],
+    "relatedQuestions": [
+      "q-0697"
+    ]
+  },
+  {
+    "id": "gl-0131",
+    "term": "Procedure and component modifiers: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Modifiers, this term supports accurate application of bilateral, multiple, reduced, discontinued, repeat, professional, and technical services under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Modifiers",
+    "relatedLessons": [
+      "lesson-22"
+    ],
+    "relatedFlashcards": [
+      "fc-0173"
+    ],
+    "relatedQuestions": [
+      "q-0698"
+    ]
+  },
+  {
+    "id": "gl-0132",
+    "term": "Procedure and component modifiers: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Modifiers, this term supports accurate application of bilateral, multiple, reduced, discontinued, repeat, professional, and technical services under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Modifiers",
+    "relatedLessons": [
+      "lesson-22"
+    ],
+    "relatedFlashcards": [
+      "fc-0174"
+    ],
+    "relatedQuestions": [
+      "q-0699"
+    ]
+  },
+  {
+    "id": "gl-0133",
+    "term": "HCPCS Level II map: foundation",
+    "plainDefinition": "HCPCS Level II reports many products and services not described by CPT, often with units and modifiers.",
+    "technicalDefinition": "Within HCPCS Level II, this term supports accurate application of supplies, drugs, DME, orthotics, prosthetics, ambulance, and temporary codes under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "HCPCS Level II",
+    "relatedLessons": [
+      "lesson-23"
+    ],
+    "relatedFlashcards": [
+      "fc-0177"
+    ],
+    "relatedQuestions": [
+      "q-0727"
+    ]
+  },
+  {
+    "id": "gl-0134",
+    "term": "HCPCS Level II map: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes supply, drug, equipment, or ambulance service.",
+    "technicalDefinition": "Within HCPCS Level II, this term supports accurate application of supplies, drugs, DME, orthotics, prosthetics, ambulance, and temporary codes under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "HCPCS Level II",
+    "relatedLessons": [
+      "lesson-23"
+    ],
+    "relatedFlashcards": [
+      "fc-0178"
+    ],
+    "relatedQuestions": [
+      "q-0728"
+    ]
+  },
+  {
+    "id": "gl-0135",
+    "term": "HCPCS Level II map: navigation step",
+    "plainDefinition": "A deliberate step for locating supply, drug, equipment, or ambulance service in HCPCS Level II.",
+    "technicalDefinition": "Within HCPCS Level II, this term supports accurate application of supplies, drugs, DME, orthotics, prosthetics, ambulance, and temporary codes under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "HCPCS Level II",
+    "relatedLessons": [
+      "lesson-23"
+    ],
+    "relatedFlashcards": [
+      "fc-0179"
+    ],
+    "relatedQuestions": [
+      "q-0729"
+    ]
+  },
+  {
+    "id": "gl-0136",
+    "term": "HCPCS Level II map: verification rule",
+    "plainDefinition": "The instruction to check: descriptor, units, modifiers, and payer policy.",
+    "technicalDefinition": "Within HCPCS Level II, this term supports accurate application of supplies, drugs, DME, orthotics, prosthetics, ambulance, and temporary codes under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "HCPCS Level II",
+    "relatedLessons": [
+      "lesson-23"
+    ],
+    "relatedFlashcards": [
+      "fc-0180"
+    ],
+    "relatedQuestions": [
+      "q-0730"
+    ]
+  },
+  {
+    "id": "gl-0137",
+    "term": "HCPCS Level II map: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within HCPCS Level II, this term supports accurate application of supplies, drugs, DME, orthotics, prosthetics, ambulance, and temporary codes under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "HCPCS Level II",
+    "relatedLessons": [
+      "lesson-23"
+    ],
+    "relatedFlashcards": [
+      "fc-0181"
+    ],
+    "relatedQuestions": [
+      "q-0731"
+    ]
+  },
+  {
+    "id": "gl-0138",
+    "term": "HCPCS Level II map: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within HCPCS Level II, this term supports accurate application of supplies, drugs, DME, orthotics, prosthetics, ambulance, and temporary codes under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "HCPCS Level II",
+    "relatedLessons": [
+      "lesson-23"
+    ],
+    "relatedFlashcards": [
+      "fc-0182"
+    ],
+    "relatedQuestions": [
+      "q-0732"
+    ]
+  },
+  {
+    "id": "gl-0139",
+    "term": "Drug dosage, units, route, and waste: foundation",
+    "plainDefinition": "Convert the documented dose into the code descriptor's unit and verify payer instructions for discarded drug reporting.",
+    "technicalDefinition": "Within HCPCS Level II, this term supports accurate application of drug descriptor units, administered amount, route, discarded amount, and documentation under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "HCPCS Level II",
+    "relatedLessons": [
+      "lesson-24"
+    ],
+    "relatedFlashcards": [
+      "fc-0185"
+    ],
+    "relatedQuestions": [
+      "q-0760"
+    ]
+  },
+  {
+    "id": "gl-0140",
+    "term": "Drug dosage, units, route, and waste: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes drug name.",
+    "technicalDefinition": "Within HCPCS Level II, this term supports accurate application of drug descriptor units, administered amount, route, discarded amount, and documentation under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "HCPCS Level II",
+    "relatedLessons": [
+      "lesson-24"
+    ],
+    "relatedFlashcards": [
+      "fc-0186"
+    ],
+    "relatedQuestions": [
+      "q-0761"
+    ]
+  },
+  {
+    "id": "gl-0141",
+    "term": "Drug dosage, units, route, and waste: navigation step",
+    "plainDefinition": "A deliberate step for locating drug name in HCPCS Level II.",
+    "technicalDefinition": "Within HCPCS Level II, this term supports accurate application of drug descriptor units, administered amount, route, discarded amount, and documentation under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "HCPCS Level II",
+    "relatedLessons": [
+      "lesson-24"
+    ],
+    "relatedFlashcards": [
+      "fc-0187"
+    ],
+    "relatedQuestions": [
+      "q-0762"
+    ]
+  },
+  {
+    "id": "gl-0142",
+    "term": "Drug dosage, units, route, and waste: verification rule",
+    "plainDefinition": "The instruction to check: descriptor unit, route, and waste policy.",
+    "technicalDefinition": "Within HCPCS Level II, this term supports accurate application of drug descriptor units, administered amount, route, discarded amount, and documentation under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "HCPCS Level II",
+    "relatedLessons": [
+      "lesson-24"
+    ],
+    "relatedFlashcards": [
+      "fc-0188"
+    ],
+    "relatedQuestions": [
+      "q-0763"
+    ]
+  },
+  {
+    "id": "gl-0143",
+    "term": "Drug dosage, units, route, and waste: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within HCPCS Level II, this term supports accurate application of drug descriptor units, administered amount, route, discarded amount, and documentation under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "HCPCS Level II",
+    "relatedLessons": [
+      "lesson-24"
+    ],
+    "relatedFlashcards": [
+      "fc-0189"
+    ],
+    "relatedQuestions": [
+      "q-0764"
+    ]
+  },
+  {
+    "id": "gl-0144",
+    "term": "Drug dosage, units, route, and waste: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within HCPCS Level II, this term supports accurate application of drug descriptor units, administered amount, route, discarded amount, and documentation under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "HCPCS Level II",
+    "relatedLessons": [
+      "lesson-24"
+    ],
+    "relatedFlashcards": [
+      "fc-0190"
+    ],
+    "relatedQuestions": [
+      "q-0765"
+    ]
+  },
+  {
+    "id": "gl-0145",
+    "term": "E/M categories and patient status: foundation",
+    "plainDefinition": "Select the correct E/M category before evaluating level, MDM, or time.",
+    "technicalDefinition": "Within Evaluation and Management, this term supports accurate application of place of service, service type, new versus established, and preventive versus problem-oriented care under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Evaluation and Management",
+    "relatedLessons": [
+      "lesson-25"
+    ],
+    "relatedFlashcards": [
+      "fc-0193"
+    ],
+    "relatedQuestions": [
+      "q-0793"
+    ]
+  },
+  {
+    "id": "gl-0146",
+    "term": "E/M categories and patient status: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes E/M service.",
+    "technicalDefinition": "Within Evaluation and Management, this term supports accurate application of place of service, service type, new versus established, and preventive versus problem-oriented care under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Evaluation and Management",
+    "relatedLessons": [
+      "lesson-25"
+    ],
+    "relatedFlashcards": [
+      "fc-0194"
+    ],
+    "relatedQuestions": [
+      "q-0794"
+    ]
+  },
+  {
+    "id": "gl-0147",
+    "term": "E/M categories and patient status: navigation step",
+    "plainDefinition": "A deliberate step for locating E/M service in CPT.",
+    "technicalDefinition": "Within Evaluation and Management, this term supports accurate application of place of service, service type, new versus established, and preventive versus problem-oriented care under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Evaluation and Management",
+    "relatedLessons": [
+      "lesson-25"
+    ],
+    "relatedFlashcards": [
+      "fc-0195"
+    ],
+    "relatedQuestions": [
+      "q-0795"
+    ]
+  },
+  {
+    "id": "gl-0148",
+    "term": "E/M categories and patient status: verification rule",
+    "plainDefinition": "The instruction to check: category guidelines and patient-status definition.",
+    "technicalDefinition": "Within Evaluation and Management, this term supports accurate application of place of service, service type, new versus established, and preventive versus problem-oriented care under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Evaluation and Management",
+    "relatedLessons": [
+      "lesson-25"
+    ],
+    "relatedFlashcards": [
+      "fc-0196"
+    ],
+    "relatedQuestions": [
+      "q-0796"
+    ]
+  },
+  {
+    "id": "gl-0149",
+    "term": "E/M categories and patient status: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Evaluation and Management, this term supports accurate application of place of service, service type, new versus established, and preventive versus problem-oriented care under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Evaluation and Management",
+    "relatedLessons": [
+      "lesson-25"
+    ],
+    "relatedFlashcards": [
+      "fc-0197"
+    ],
+    "relatedQuestions": [
+      "q-0797"
+    ]
+  },
+  {
+    "id": "gl-0150",
+    "term": "E/M categories and patient status: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Evaluation and Management, this term supports accurate application of place of service, service type, new versus established, and preventive versus problem-oriented care under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Evaluation and Management",
+    "relatedLessons": [
+      "lesson-25"
+    ],
+    "relatedFlashcards": [
+      "fc-0198"
+    ],
+    "relatedQuestions": [
+      "q-0798"
+    ]
+  },
+  {
+    "id": "gl-0151",
+    "term": "E/M MDM and time: foundation",
+    "plainDefinition": "Use the current-year E/M guidelines for the selected category and do not mix MDM and time requirements.",
+    "technicalDefinition": "Within Evaluation and Management, this term supports accurate application of problems, data, risk, total time, and documentation under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Evaluation and Management",
+    "relatedLessons": [
+      "lesson-26"
+    ],
+    "relatedFlashcards": [
+      "fc-0201"
+    ],
+    "relatedQuestions": [
+      "q-0826"
+    ]
+  },
+  {
+    "id": "gl-0152",
+    "term": "E/M MDM and time: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes E/M service.",
+    "technicalDefinition": "Within Evaluation and Management, this term supports accurate application of problems, data, risk, total time, and documentation under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Evaluation and Management",
+    "relatedLessons": [
+      "lesson-26"
+    ],
+    "relatedFlashcards": [
+      "fc-0202"
+    ],
+    "relatedQuestions": [
+      "q-0827"
+    ]
+  },
+  {
+    "id": "gl-0153",
+    "term": "E/M MDM and time: navigation step",
+    "plainDefinition": "A deliberate step for locating E/M service in CPT.",
+    "technicalDefinition": "Within Evaluation and Management, this term supports accurate application of problems, data, risk, total time, and documentation under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Evaluation and Management",
+    "relatedLessons": [
+      "lesson-26"
+    ],
+    "relatedFlashcards": [
+      "fc-0203"
+    ],
+    "relatedQuestions": [
+      "q-0828"
+    ]
+  },
+  {
+    "id": "gl-0154",
+    "term": "E/M MDM and time: verification rule",
+    "plainDefinition": "The instruction to check: current-year MDM table or time instruction.",
+    "technicalDefinition": "Within Evaluation and Management, this term supports accurate application of problems, data, risk, total time, and documentation under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Evaluation and Management",
+    "relatedLessons": [
+      "lesson-26"
+    ],
+    "relatedFlashcards": [
+      "fc-0204"
+    ],
+    "relatedQuestions": [
+      "q-0829"
+    ]
+  },
+  {
+    "id": "gl-0155",
+    "term": "E/M MDM and time: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Evaluation and Management, this term supports accurate application of problems, data, risk, total time, and documentation under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Evaluation and Management",
+    "relatedLessons": [
+      "lesson-26"
+    ],
+    "relatedFlashcards": [
+      "fc-0205"
+    ],
+    "relatedQuestions": [
+      "q-0830"
+    ]
+  },
+  {
+    "id": "gl-0156",
+    "term": "E/M MDM and time: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Evaluation and Management, this term supports accurate application of problems, data, risk, total time, and documentation under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Evaluation and Management",
+    "relatedLessons": [
+      "lesson-26"
+    ],
+    "relatedFlashcards": [
+      "fc-0206"
+    ],
+    "relatedQuestions": [
+      "q-0831"
+    ]
+  },
+  {
+    "id": "gl-0157",
+    "term": "Anesthesia navigation and time: foundation",
+    "plainDefinition": "Locate anesthesia by procedure and site, then evaluate time and any separately supported status or circumstance reporting.",
+    "technicalDefinition": "Within Anesthesia, this term supports accurate application of anatomic site, procedure, anesthesia time, physical status, and qualifying circumstances under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Anesthesia",
+    "relatedLessons": [
+      "lesson-27"
+    ],
+    "relatedFlashcards": [
+      "fc-0209"
+    ],
+    "relatedQuestions": [
+      "q-0859"
+    ]
+  },
+  {
+    "id": "gl-0158",
+    "term": "Anesthesia navigation and time: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes anesthesia for procedure.",
+    "technicalDefinition": "Within Anesthesia, this term supports accurate application of anatomic site, procedure, anesthesia time, physical status, and qualifying circumstances under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Anesthesia",
+    "relatedLessons": [
+      "lesson-27"
+    ],
+    "relatedFlashcards": [
+      "fc-0210"
+    ],
+    "relatedQuestions": [
+      "q-0860"
+    ]
+  },
+  {
+    "id": "gl-0159",
+    "term": "Anesthesia navigation and time: navigation step",
+    "plainDefinition": "A deliberate step for locating anesthesia for procedure in CPT.",
+    "technicalDefinition": "Within Anesthesia, this term supports accurate application of anatomic site, procedure, anesthesia time, physical status, and qualifying circumstances under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Anesthesia",
+    "relatedLessons": [
+      "lesson-27"
+    ],
+    "relatedFlashcards": [
+      "fc-0211"
+    ],
+    "relatedQuestions": [
+      "q-0861"
+    ]
+  },
+  {
+    "id": "gl-0160",
+    "term": "Anesthesia navigation and time: verification rule",
+    "plainDefinition": "The instruction to check: anesthesia guidelines and payer unit rules.",
+    "technicalDefinition": "Within Anesthesia, this term supports accurate application of anatomic site, procedure, anesthesia time, physical status, and qualifying circumstances under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Anesthesia",
+    "relatedLessons": [
+      "lesson-27"
+    ],
+    "relatedFlashcards": [
+      "fc-0212"
+    ],
+    "relatedQuestions": [
+      "q-0862"
+    ]
+  },
+  {
+    "id": "gl-0161",
+    "term": "Anesthesia navigation and time: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Anesthesia, this term supports accurate application of anatomic site, procedure, anesthesia time, physical status, and qualifying circumstances under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Anesthesia",
+    "relatedLessons": [
+      "lesson-27"
+    ],
+    "relatedFlashcards": [
+      "fc-0213"
+    ],
+    "relatedQuestions": [
+      "q-0863"
+    ]
+  },
+  {
+    "id": "gl-0162",
+    "term": "Anesthesia navigation and time: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Anesthesia, this term supports accurate application of anatomic site, procedure, anesthesia time, physical status, and qualifying circumstances under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Anesthesia",
+    "relatedLessons": [
+      "lesson-27"
+    ],
+    "relatedFlashcards": [
+      "fc-0214"
+    ],
+    "relatedQuestions": [
+      "q-0864"
+    ]
+  },
+  {
+    "id": "gl-0163",
+    "term": "Integumentary surgery decisions: foundation",
+    "plainDefinition": "Use documented measurements and the exact service performed; excision size and repair length answer different questions.",
+    "technicalDefinition": "Within CPT 10000 series, this term supports accurate application of lesion type, size, margins, wound depth, repair length, and repair complexity under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "CPT 10000 series",
+    "relatedLessons": [
+      "lesson-28"
+    ],
+    "relatedFlashcards": [
+      "fc-0217"
+    ],
+    "relatedQuestions": [
+      "q-0892"
+    ]
+  },
+  {
+    "id": "gl-0164",
+    "term": "Integumentary surgery decisions: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes excision, destruction, or repair.",
+    "technicalDefinition": "Within CPT 10000 series, this term supports accurate application of lesion type, size, margins, wound depth, repair length, and repair complexity under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "CPT 10000 series",
+    "relatedLessons": [
+      "lesson-28"
+    ],
+    "relatedFlashcards": [
+      "fc-0218"
+    ],
+    "relatedQuestions": [
+      "q-0893"
+    ]
+  },
+  {
+    "id": "gl-0165",
+    "term": "Integumentary surgery decisions: navigation step",
+    "plainDefinition": "A deliberate step for locating excision, destruction, or repair in CPT.",
+    "technicalDefinition": "Within CPT 10000 series, this term supports accurate application of lesion type, size, margins, wound depth, repair length, and repair complexity under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "CPT 10000 series",
+    "relatedLessons": [
+      "lesson-28"
+    ],
+    "relatedFlashcards": [
+      "fc-0219"
+    ],
+    "relatedQuestions": [
+      "q-0894"
+    ]
+  },
+  {
+    "id": "gl-0166",
+    "term": "Integumentary surgery decisions: verification rule",
+    "plainDefinition": "The instruction to check: measurement, bundling, and add-on instructions.",
+    "technicalDefinition": "Within CPT 10000 series, this term supports accurate application of lesion type, size, margins, wound depth, repair length, and repair complexity under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "CPT 10000 series",
+    "relatedLessons": [
+      "lesson-28"
+    ],
+    "relatedFlashcards": [
+      "fc-0220"
+    ],
+    "relatedQuestions": [
+      "q-0895"
+    ]
+  },
+  {
+    "id": "gl-0167",
+    "term": "Integumentary surgery decisions: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within CPT 10000 series, this term supports accurate application of lesion type, size, margins, wound depth, repair length, and repair complexity under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "CPT 10000 series",
+    "relatedLessons": [
+      "lesson-28"
+    ],
+    "relatedFlashcards": [
+      "fc-0221"
+    ],
+    "relatedQuestions": [
+      "q-0896"
+    ]
+  },
+  {
+    "id": "gl-0168",
+    "term": "Integumentary surgery decisions: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within CPT 10000 series, this term supports accurate application of lesion type, size, margins, wound depth, repair length, and repair complexity under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "CPT 10000 series",
+    "relatedLessons": [
+      "lesson-28"
+    ],
+    "relatedFlashcards": [
+      "fc-0222"
+    ],
+    "relatedQuestions": [
+      "q-0897"
+    ]
+  },
+  {
+    "id": "gl-0169",
+    "term": "Musculoskeletal surgery decisions: foundation",
+    "plainDefinition": "Match the exact bone or joint, treatment method, approach, and manipulation documented.",
+    "technicalDefinition": "Within CPT 20000 series, this term supports accurate application of fracture treatment, open versus closed, manipulation, graft, implant, and laterality under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "CPT 20000 series",
+    "relatedLessons": [
+      "lesson-29"
+    ],
+    "relatedFlashcards": [
+      "fc-0225"
+    ],
+    "relatedQuestions": [
+      "q-0925"
+    ]
+  },
+  {
+    "id": "gl-0170",
+    "term": "Musculoskeletal surgery decisions: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes fracture treatment or joint procedure.",
+    "technicalDefinition": "Within CPT 20000 series, this term supports accurate application of fracture treatment, open versus closed, manipulation, graft, implant, and laterality under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "CPT 20000 series",
+    "relatedLessons": [
+      "lesson-29"
+    ],
+    "relatedFlashcards": [
+      "fc-0226"
+    ],
+    "relatedQuestions": [
+      "q-0926"
+    ]
+  },
+  {
+    "id": "gl-0171",
+    "term": "Musculoskeletal surgery decisions: navigation step",
+    "plainDefinition": "A deliberate step for locating fracture treatment or joint procedure in CPT.",
+    "technicalDefinition": "Within CPT 20000 series, this term supports accurate application of fracture treatment, open versus closed, manipulation, graft, implant, and laterality under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "CPT 20000 series",
+    "relatedLessons": [
+      "lesson-29"
+    ],
+    "relatedFlashcards": [
+      "fc-0227"
+    ],
+    "relatedQuestions": [
+      "q-0927"
+    ]
+  },
+  {
+    "id": "gl-0172",
+    "term": "Musculoskeletal surgery decisions: verification rule",
+    "plainDefinition": "The instruction to check: site, approach, manipulation, and add-on notes.",
+    "technicalDefinition": "Within CPT 20000 series, this term supports accurate application of fracture treatment, open versus closed, manipulation, graft, implant, and laterality under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "CPT 20000 series",
+    "relatedLessons": [
+      "lesson-29"
+    ],
+    "relatedFlashcards": [
+      "fc-0228"
+    ],
+    "relatedQuestions": [
+      "q-0928"
+    ]
+  },
+  {
+    "id": "gl-0173",
+    "term": "Musculoskeletal surgery decisions: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within CPT 20000 series, this term supports accurate application of fracture treatment, open versus closed, manipulation, graft, implant, and laterality under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "CPT 20000 series",
+    "relatedLessons": [
+      "lesson-29"
+    ],
+    "relatedFlashcards": [
+      "fc-0229"
+    ],
+    "relatedQuestions": [
+      "q-0929"
+    ]
+  },
+  {
+    "id": "gl-0174",
+    "term": "Musculoskeletal surgery decisions: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within CPT 20000 series, this term supports accurate application of fracture treatment, open versus closed, manipulation, graft, implant, and laterality under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "CPT 20000 series",
+    "relatedLessons": [
+      "lesson-29"
+    ],
+    "relatedFlashcards": [
+      "fc-0230"
+    ],
+    "relatedQuestions": [
+      "q-0930"
+    ]
+  },
+  {
+    "id": "gl-0175",
+    "term": "Respiratory surgery decisions: foundation",
+    "plainDefinition": "Identify the respiratory structure, approach, extent, and whether a diagnostic service is included in a therapeutic service.",
+    "technicalDefinition": "Within CPT 30000 series, this term supports accurate application of endoscopy, biopsy, excision, lobe, side, and diagnostic versus therapeutic work under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "CPT 30000 series",
+    "relatedLessons": [
+      "lesson-30"
+    ],
+    "relatedFlashcards": [
+      "fc-0233"
+    ],
+    "relatedQuestions": [
+      "q-0958"
+    ]
+  },
+  {
+    "id": "gl-0176",
+    "term": "Respiratory surgery decisions: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes airway or lung procedure.",
+    "technicalDefinition": "Within CPT 30000 series, this term supports accurate application of endoscopy, biopsy, excision, lobe, side, and diagnostic versus therapeutic work under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "CPT 30000 series",
+    "relatedLessons": [
+      "lesson-30"
+    ],
+    "relatedFlashcards": [
+      "fc-0234"
+    ],
+    "relatedQuestions": [
+      "q-0959"
+    ]
+  },
+  {
+    "id": "gl-0177",
+    "term": "Respiratory surgery decisions: navigation step",
+    "plainDefinition": "A deliberate step for locating airway or lung procedure in CPT.",
+    "technicalDefinition": "Within CPT 30000 series, this term supports accurate application of endoscopy, biopsy, excision, lobe, side, and diagnostic versus therapeutic work under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "CPT 30000 series",
+    "relatedLessons": [
+      "lesson-30"
+    ],
+    "relatedFlashcards": [
+      "fc-0235"
+    ],
+    "relatedQuestions": [
+      "q-0960"
+    ]
+  },
+  {
+    "id": "gl-0178",
+    "term": "Respiratory surgery decisions: verification rule",
+    "plainDefinition": "The instruction to check: endoscopy family and bundling notes.",
+    "technicalDefinition": "Within CPT 30000 series, this term supports accurate application of endoscopy, biopsy, excision, lobe, side, and diagnostic versus therapeutic work under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "CPT 30000 series",
+    "relatedLessons": [
+      "lesson-30"
+    ],
+    "relatedFlashcards": [
+      "fc-0236"
+    ],
+    "relatedQuestions": [
+      "q-0961"
+    ]
+  },
+  {
+    "id": "gl-0179",
+    "term": "Respiratory surgery decisions: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within CPT 30000 series, this term supports accurate application of endoscopy, biopsy, excision, lobe, side, and diagnostic versus therapeutic work under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "CPT 30000 series",
+    "relatedLessons": [
+      "lesson-30"
+    ],
+    "relatedFlashcards": [
+      "fc-0237"
+    ],
+    "relatedQuestions": [
+      "q-0962"
+    ]
+  },
+  {
+    "id": "gl-0180",
+    "term": "Respiratory surgery decisions: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within CPT 30000 series, this term supports accurate application of endoscopy, biopsy, excision, lobe, side, and diagnostic versus therapeutic work under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "CPT 30000 series",
+    "relatedLessons": [
+      "lesson-30"
+    ],
+    "relatedFlashcards": [
+      "fc-0238"
+    ],
+    "relatedQuestions": [
+      "q-0963"
+    ]
+  },
+  {
+    "id": "gl-0181",
+    "term": "Cardiovascular and hemic surgery decisions: foundation",
+    "plainDefinition": "Trace access, route, destination, intervention, and separately reportable imaging before code selection.",
+    "technicalDefinition": "Within CPT 30000 series, this term supports accurate application of vessel, access, catheter path, intervention, imaging, graft, and lymphatic service under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "CPT 30000 series",
+    "relatedLessons": [
+      "lesson-31"
+    ],
+    "relatedFlashcards": [
+      "fc-0241"
+    ],
+    "relatedQuestions": [
+      "q-0991"
+    ]
+  },
+  {
+    "id": "gl-0182",
+    "term": "Cardiovascular and hemic surgery decisions: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes vascular intervention or lymphatic procedure.",
+    "technicalDefinition": "Within CPT 30000 series, this term supports accurate application of vessel, access, catheter path, intervention, imaging, graft, and lymphatic service under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "CPT 30000 series",
+    "relatedLessons": [
+      "lesson-31"
+    ],
+    "relatedFlashcards": [
+      "fc-0242"
+    ],
+    "relatedQuestions": [
+      "q-0992"
+    ]
+  },
+  {
+    "id": "gl-0183",
+    "term": "Cardiovascular and hemic surgery decisions: navigation step",
+    "plainDefinition": "A deliberate step for locating vascular intervention or lymphatic procedure in CPT.",
+    "technicalDefinition": "Within CPT 30000 series, this term supports accurate application of vessel, access, catheter path, intervention, imaging, graft, and lymphatic service under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "CPT 30000 series",
+    "relatedLessons": [
+      "lesson-31"
+    ],
+    "relatedFlashcards": [
+      "fc-0243"
+    ],
+    "relatedQuestions": [
+      "q-0993"
+    ]
+  },
+  {
+    "id": "gl-0184",
+    "term": "Cardiovascular and hemic surgery decisions: verification rule",
+    "plainDefinition": "The instruction to check: catheter, imaging, hierarchy, and bundling instructions.",
+    "technicalDefinition": "Within CPT 30000 series, this term supports accurate application of vessel, access, catheter path, intervention, imaging, graft, and lymphatic service under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "CPT 30000 series",
+    "relatedLessons": [
+      "lesson-31"
+    ],
+    "relatedFlashcards": [
+      "fc-0244"
+    ],
+    "relatedQuestions": [
+      "q-0994"
+    ]
+  },
+  {
+    "id": "gl-0185",
+    "term": "Cardiovascular and hemic surgery decisions: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within CPT 30000 series, this term supports accurate application of vessel, access, catheter path, intervention, imaging, graft, and lymphatic service under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "CPT 30000 series",
+    "relatedLessons": [
+      "lesson-31"
+    ],
+    "relatedFlashcards": [
+      "fc-0245"
+    ],
+    "relatedQuestions": [
+      "q-0995"
+    ]
+  },
+  {
+    "id": "gl-0186",
+    "term": "Cardiovascular and hemic surgery decisions: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within CPT 30000 series, this term supports accurate application of vessel, access, catheter path, intervention, imaging, graft, and lymphatic service under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "CPT 30000 series",
+    "relatedLessons": [
+      "lesson-31"
+    ],
+    "relatedFlashcards": [
+      "fc-0246"
+    ],
+    "relatedQuestions": [
+      "q-0996"
+    ]
+  },
+  {
+    "id": "gl-0187",
+    "term": "Digestive surgery decisions: foundation",
+    "plainDefinition": "Identify the furthest extent, exact organ segment, method, and bundled diagnostic work.",
+    "technicalDefinition": "Within CPT 40000 series, this term supports accurate application of endoscopy extent, organ segment, biopsy, removal, approach, and multiple procedures under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "CPT 40000 series",
+    "relatedLessons": [
+      "lesson-32"
+    ],
+    "relatedFlashcards": [
+      "fc-0249"
+    ],
+    "relatedQuestions": [
+      "q-1024"
+    ]
+  },
+  {
+    "id": "gl-0188",
+    "term": "Digestive surgery decisions: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes digestive endoscopy or organ procedure.",
+    "technicalDefinition": "Within CPT 40000 series, this term supports accurate application of endoscopy extent, organ segment, biopsy, removal, approach, and multiple procedures under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "CPT 40000 series",
+    "relatedLessons": [
+      "lesson-32"
+    ],
+    "relatedFlashcards": [
+      "fc-0250"
+    ],
+    "relatedQuestions": [
+      "q-1025"
+    ]
+  },
+  {
+    "id": "gl-0189",
+    "term": "Digestive surgery decisions: navigation step",
+    "plainDefinition": "A deliberate step for locating digestive endoscopy or organ procedure in CPT.",
+    "technicalDefinition": "Within CPT 40000 series, this term supports accurate application of endoscopy extent, organ segment, biopsy, removal, approach, and multiple procedures under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "CPT 40000 series",
+    "relatedLessons": [
+      "lesson-32"
+    ],
+    "relatedFlashcards": [
+      "fc-0251"
+    ],
+    "relatedQuestions": [
+      "q-1026"
+    ]
+  },
+  {
+    "id": "gl-0190",
+    "term": "Digestive surgery decisions: verification rule",
+    "plainDefinition": "The instruction to check: endoscopy hierarchy and parenthetical notes.",
+    "technicalDefinition": "Within CPT 40000 series, this term supports accurate application of endoscopy extent, organ segment, biopsy, removal, approach, and multiple procedures under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "CPT 40000 series",
+    "relatedLessons": [
+      "lesson-32"
+    ],
+    "relatedFlashcards": [
+      "fc-0252"
+    ],
+    "relatedQuestions": [
+      "q-1027"
+    ]
+  },
+  {
+    "id": "gl-0191",
+    "term": "Digestive surgery decisions: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within CPT 40000 series, this term supports accurate application of endoscopy extent, organ segment, biopsy, removal, approach, and multiple procedures under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "CPT 40000 series",
+    "relatedLessons": [
+      "lesson-32"
+    ],
+    "relatedFlashcards": [
+      "fc-0253"
+    ],
+    "relatedQuestions": [
+      "q-1028"
+    ]
+  },
+  {
+    "id": "gl-0192",
+    "term": "Digestive surgery decisions: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within CPT 40000 series, this term supports accurate application of endoscopy extent, organ segment, biopsy, removal, approach, and multiple procedures under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "CPT 40000 series",
+    "relatedLessons": [
+      "lesson-32"
+    ],
+    "relatedFlashcards": [
+      "fc-0254"
+    ],
+    "relatedQuestions": [
+      "q-1029"
+    ]
+  },
+  {
+    "id": "gl-0193",
+    "term": "Urinary and male genital surgery: foundation",
+    "plainDefinition": "Match the exact urinary or reproductive structure with the approach and service extent.",
+    "technicalDefinition": "Within CPT 50000 series, this term supports accurate application of kidney, ureter, bladder, prostate, approach, laterality, and device under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "CPT 50000 series",
+    "relatedLessons": [
+      "lesson-33"
+    ],
+    "relatedFlashcards": [
+      "fc-0257"
+    ],
+    "relatedQuestions": [
+      "q-1057"
+    ]
+  },
+  {
+    "id": "gl-0194",
+    "term": "Urinary and male genital surgery: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes urinary or male genital procedure.",
+    "technicalDefinition": "Within CPT 50000 series, this term supports accurate application of kidney, ureter, bladder, prostate, approach, laterality, and device under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "CPT 50000 series",
+    "relatedLessons": [
+      "lesson-33"
+    ],
+    "relatedFlashcards": [
+      "fc-0258"
+    ],
+    "relatedQuestions": [
+      "q-1058"
+    ]
+  },
+  {
+    "id": "gl-0195",
+    "term": "Urinary and male genital surgery: navigation step",
+    "plainDefinition": "A deliberate step for locating urinary or male genital procedure in CPT.",
+    "technicalDefinition": "Within CPT 50000 series, this term supports accurate application of kidney, ureter, bladder, prostate, approach, laterality, and device under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "CPT 50000 series",
+    "relatedLessons": [
+      "lesson-33"
+    ],
+    "relatedFlashcards": [
+      "fc-0259"
+    ],
+    "relatedQuestions": [
+      "q-1059"
+    ]
+  },
+  {
+    "id": "gl-0196",
+    "term": "Urinary and male genital surgery: verification rule",
+    "plainDefinition": "The instruction to check: site, approach, device, and bundled imaging.",
+    "technicalDefinition": "Within CPT 50000 series, this term supports accurate application of kidney, ureter, bladder, prostate, approach, laterality, and device under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "CPT 50000 series",
+    "relatedLessons": [
+      "lesson-33"
+    ],
+    "relatedFlashcards": [
+      "fc-0260"
+    ],
+    "relatedQuestions": [
+      "q-1060"
+    ]
+  },
+  {
+    "id": "gl-0197",
+    "term": "Urinary and male genital surgery: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within CPT 50000 series, this term supports accurate application of kidney, ureter, bladder, prostate, approach, laterality, and device under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "CPT 50000 series",
+    "relatedLessons": [
+      "lesson-33"
+    ],
+    "relatedFlashcards": [
+      "fc-0261"
+    ],
+    "relatedQuestions": [
+      "q-1061"
+    ]
+  },
+  {
+    "id": "gl-0198",
+    "term": "Urinary and male genital surgery: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within CPT 50000 series, this term supports accurate application of kidney, ureter, bladder, prostate, approach, laterality, and device under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "CPT 50000 series",
+    "relatedLessons": [
+      "lesson-33"
+    ],
+    "relatedFlashcards": [
+      "fc-0262"
+    ],
+    "relatedQuestions": [
+      "q-1062"
+    ]
+  },
+  {
+    "id": "gl-0199",
+    "term": "Female genital and maternity procedures: foundation",
+    "plainDefinition": "Separate gynecologic anatomy from maternity-service rules and identify global versus component reporting.",
+    "technicalDefinition": "Within CPT 50000 series, this term supports accurate application of uterus, cervix, adnexa, pregnancy care, delivery, and global maternity under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "CPT 50000 series",
+    "relatedLessons": [
+      "lesson-34"
+    ],
+    "relatedFlashcards": [
+      "fc-0265"
+    ],
+    "relatedQuestions": [
+      "q-1090"
+    ]
+  },
+  {
+    "id": "gl-0200",
+    "term": "Female genital and maternity procedures: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes female genital or maternity service.",
+    "technicalDefinition": "Within CPT 50000 series, this term supports accurate application of uterus, cervix, adnexa, pregnancy care, delivery, and global maternity under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "CPT 50000 series",
+    "relatedLessons": [
+      "lesson-34"
+    ],
+    "relatedFlashcards": [
+      "fc-0266"
+    ],
+    "relatedQuestions": [
+      "q-1091"
+    ]
+  },
+  {
+    "id": "gl-0201",
+    "term": "Female genital and maternity procedures: navigation step",
+    "plainDefinition": "A deliberate step for locating female genital or maternity service in CPT.",
+    "technicalDefinition": "Within CPT 50000 series, this term supports accurate application of uterus, cervix, adnexa, pregnancy care, delivery, and global maternity under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "CPT 50000 series",
+    "relatedLessons": [
+      "lesson-34"
+    ],
+    "relatedFlashcards": [
+      "fc-0267"
+    ],
+    "relatedQuestions": [
+      "q-1092"
+    ]
+  },
+  {
+    "id": "gl-0202",
+    "term": "Female genital and maternity procedures: verification rule",
+    "plainDefinition": "The instruction to check: global maternity and procedure instructions.",
+    "technicalDefinition": "Within CPT 50000 series, this term supports accurate application of uterus, cervix, adnexa, pregnancy care, delivery, and global maternity under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "CPT 50000 series",
+    "relatedLessons": [
+      "lesson-34"
+    ],
+    "relatedFlashcards": [
+      "fc-0268"
+    ],
+    "relatedQuestions": [
+      "q-1093"
+    ]
+  },
+  {
+    "id": "gl-0203",
+    "term": "Female genital and maternity procedures: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within CPT 50000 series, this term supports accurate application of uterus, cervix, adnexa, pregnancy care, delivery, and global maternity under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "CPT 50000 series",
+    "relatedLessons": [
+      "lesson-34"
+    ],
+    "relatedFlashcards": [
+      "fc-0269"
+    ],
+    "relatedQuestions": [
+      "q-1094"
+    ]
+  },
+  {
+    "id": "gl-0204",
+    "term": "Female genital and maternity procedures: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within CPT 50000 series, this term supports accurate application of uterus, cervix, adnexa, pregnancy care, delivery, and global maternity under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "CPT 50000 series",
+    "relatedLessons": [
+      "lesson-34"
+    ],
+    "relatedFlashcards": [
+      "fc-0270"
+    ],
+    "relatedQuestions": [
+      "q-1095"
+    ]
+  },
+  {
+    "id": "gl-0205",
+    "term": "Endocrine surgery decisions: foundation",
+    "plainDefinition": "Identify the gland, side, extent, approach, and whether the service is initial or repeat exploration.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of thyroid, parathyroid, adrenal, extent, approach, and re-exploration under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-35"
+    ],
+    "relatedFlashcards": [
+      "fc-0273"
+    ],
+    "relatedQuestions": [
+      "q-1123"
+    ]
+  },
+  {
+    "id": "gl-0206",
+    "term": "Endocrine surgery decisions: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes gland procedure.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of thyroid, parathyroid, adrenal, extent, approach, and re-exploration under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-35"
+    ],
+    "relatedFlashcards": [
+      "fc-0274"
+    ],
+    "relatedQuestions": [
+      "q-1124"
+    ]
+  },
+  {
+    "id": "gl-0207",
+    "term": "Endocrine surgery decisions: navigation step",
+    "plainDefinition": "A deliberate step for locating gland procedure in CPT.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of thyroid, parathyroid, adrenal, extent, approach, and re-exploration under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-35"
+    ],
+    "relatedFlashcards": [
+      "fc-0275"
+    ],
+    "relatedQuestions": [
+      "q-1125"
+    ]
+  },
+  {
+    "id": "gl-0208",
+    "term": "Endocrine surgery decisions: verification rule",
+    "plainDefinition": "The instruction to check: extent and re-exploration notes.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of thyroid, parathyroid, adrenal, extent, approach, and re-exploration under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-35"
+    ],
+    "relatedFlashcards": [
+      "fc-0276"
+    ],
+    "relatedQuestions": [
+      "q-1126"
+    ]
+  },
+  {
+    "id": "gl-0209",
+    "term": "Endocrine surgery decisions: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of thyroid, parathyroid, adrenal, extent, approach, and re-exploration under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-35"
+    ],
+    "relatedFlashcards": [
+      "fc-0277"
+    ],
+    "relatedQuestions": [
+      "q-1127"
+    ]
+  },
+  {
+    "id": "gl-0210",
+    "term": "Endocrine surgery decisions: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of thyroid, parathyroid, adrenal, extent, approach, and re-exploration under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-35"
+    ],
+    "relatedFlashcards": [
+      "fc-0278"
+    ],
+    "relatedQuestions": [
+      "q-1128"
+    ]
+  },
+  {
+    "id": "gl-0211",
+    "term": "Nervous-system surgery decisions: foundation",
+    "plainDefinition": "Localize the nervous-system structure and distinguish decompression, destruction, repair, and implantation.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of brain, spine, cord, nerve, decompression, repair, and approach under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-36"
+    ],
+    "relatedFlashcards": [
+      "fc-0281"
+    ],
+    "relatedQuestions": [
+      "q-1156"
+    ]
+  },
+  {
+    "id": "gl-0212",
+    "term": "Nervous-system surgery decisions: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes nerve, spine, or brain procedure.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of brain, spine, cord, nerve, decompression, repair, and approach under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-36"
+    ],
+    "relatedFlashcards": [
+      "fc-0282"
+    ],
+    "relatedQuestions": [
+      "q-1157"
+    ]
+  },
+  {
+    "id": "gl-0213",
+    "term": "Nervous-system surgery decisions: navigation step",
+    "plainDefinition": "A deliberate step for locating nerve, spine, or brain procedure in CPT.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of brain, spine, cord, nerve, decompression, repair, and approach under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-36"
+    ],
+    "relatedFlashcards": [
+      "fc-0283"
+    ],
+    "relatedQuestions": [
+      "q-1158"
+    ]
+  },
+  {
+    "id": "gl-0214",
+    "term": "Nervous-system surgery decisions: verification rule",
+    "plainDefinition": "The instruction to check: approach, levels, add-on, and bundling notes.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of brain, spine, cord, nerve, decompression, repair, and approach under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-36"
+    ],
+    "relatedFlashcards": [
+      "fc-0284"
+    ],
+    "relatedQuestions": [
+      "q-1159"
+    ]
+  },
+  {
+    "id": "gl-0215",
+    "term": "Nervous-system surgery decisions: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of brain, spine, cord, nerve, decompression, repair, and approach under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-36"
+    ],
+    "relatedFlashcards": [
+      "fc-0285"
+    ],
+    "relatedQuestions": [
+      "q-1160"
+    ]
+  },
+  {
+    "id": "gl-0216",
+    "term": "Nervous-system surgery decisions: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of brain, spine, cord, nerve, decompression, repair, and approach under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-36"
+    ],
+    "relatedFlashcards": [
+      "fc-0286"
+    ],
+    "relatedQuestions": [
+      "q-1161"
+    ]
+  },
+  {
+    "id": "gl-0217",
+    "term": "Eye and ear procedure decisions: foundation",
+    "plainDefinition": "Identify the precise eye or ear structure, side, and whether the service is diagnostic or therapeutic.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of ocular structure, eyelid, orbit, ear, laterality, diagnostic tests, and surgery under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-37"
+    ],
+    "relatedFlashcards": [
+      "fc-0289"
+    ],
+    "relatedQuestions": [
+      "q-1189"
+    ]
+  },
+  {
+    "id": "gl-0218",
+    "term": "Eye and ear procedure decisions: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes eye or ear procedure.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of ocular structure, eyelid, orbit, ear, laterality, diagnostic tests, and surgery under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-37"
+    ],
+    "relatedFlashcards": [
+      "fc-0290"
+    ],
+    "relatedQuestions": [
+      "q-1190"
+    ]
+  },
+  {
+    "id": "gl-0219",
+    "term": "Eye and ear procedure decisions: navigation step",
+    "plainDefinition": "A deliberate step for locating eye or ear procedure in CPT.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of ocular structure, eyelid, orbit, ear, laterality, diagnostic tests, and surgery under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-37"
+    ],
+    "relatedFlashcards": [
+      "fc-0291"
+    ],
+    "relatedQuestions": [
+      "q-1191"
+    ]
+  },
+  {
+    "id": "gl-0220",
+    "term": "Eye and ear procedure decisions: verification rule",
+    "plainDefinition": "The instruction to check: laterality, component, and bundling notes.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of ocular structure, eyelid, orbit, ear, laterality, diagnostic tests, and surgery under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-37"
+    ],
+    "relatedFlashcards": [
+      "fc-0292"
+    ],
+    "relatedQuestions": [
+      "q-1192"
+    ]
+  },
+  {
+    "id": "gl-0221",
+    "term": "Eye and ear procedure decisions: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of ocular structure, eyelid, orbit, ear, laterality, diagnostic tests, and surgery under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-37"
+    ],
+    "relatedFlashcards": [
+      "fc-0293"
+    ],
+    "relatedQuestions": [
+      "q-1193"
+    ]
+  },
+  {
+    "id": "gl-0222",
+    "term": "Eye and ear procedure decisions: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within CPT 60000 series, this term supports accurate application of ocular structure, eyelid, orbit, ear, laterality, diagnostic tests, and surgery under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "CPT 60000 series",
+    "relatedLessons": [
+      "lesson-37"
+    ],
+    "relatedFlashcards": [
+      "fc-0294"
+    ],
+    "relatedQuestions": [
+      "q-1194"
+    ]
+  },
+  {
+    "id": "gl-0223",
+    "term": "Radiology services and components: foundation",
+    "plainDefinition": "Match modality, site, views, contrast, and documented professional or technical component.",
+    "technicalDefinition": "Within Radiology, this term supports accurate application of imaging modality, body area, views, contrast, guidance, supervision, interpretation, and components under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Radiology",
+    "relatedLessons": [
+      "lesson-38"
+    ],
+    "relatedFlashcards": [
+      "fc-0297"
+    ],
+    "relatedQuestions": [
+      "q-1222"
+    ]
+  },
+  {
+    "id": "gl-0224",
+    "term": "Radiology services and components: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes imaging study.",
+    "technicalDefinition": "Within Radiology, this term supports accurate application of imaging modality, body area, views, contrast, guidance, supervision, interpretation, and components under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Radiology",
+    "relatedLessons": [
+      "lesson-38"
+    ],
+    "relatedFlashcards": [
+      "fc-0298"
+    ],
+    "relatedQuestions": [
+      "q-1223"
+    ]
+  },
+  {
+    "id": "gl-0225",
+    "term": "Radiology services and components: navigation step",
+    "plainDefinition": "A deliberate step for locating imaging study in CPT.",
+    "technicalDefinition": "Within Radiology, this term supports accurate application of imaging modality, body area, views, contrast, guidance, supervision, interpretation, and components under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Radiology",
+    "relatedLessons": [
+      "lesson-38"
+    ],
+    "relatedFlashcards": [
+      "fc-0299"
+    ],
+    "relatedQuestions": [
+      "q-1224"
+    ]
+  },
+  {
+    "id": "gl-0226",
+    "term": "Radiology services and components: verification rule",
+    "plainDefinition": "The instruction to check: contrast, guidance, view, and component notes.",
+    "technicalDefinition": "Within Radiology, this term supports accurate application of imaging modality, body area, views, contrast, guidance, supervision, interpretation, and components under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Radiology",
+    "relatedLessons": [
+      "lesson-38"
+    ],
+    "relatedFlashcards": [
+      "fc-0300"
+    ],
+    "relatedQuestions": [
+      "q-1225"
+    ]
+  },
+  {
+    "id": "gl-0227",
+    "term": "Radiology services and components: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Radiology, this term supports accurate application of imaging modality, body area, views, contrast, guidance, supervision, interpretation, and components under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Radiology",
+    "relatedLessons": [
+      "lesson-38"
+    ],
+    "relatedFlashcards": [
+      "fc-0301"
+    ],
+    "relatedQuestions": [
+      "q-1226"
+    ]
+  },
+  {
+    "id": "gl-0228",
+    "term": "Radiology services and components: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Radiology, this term supports accurate application of imaging modality, body area, views, contrast, guidance, supervision, interpretation, and components under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Radiology",
+    "relatedLessons": [
+      "lesson-38"
+    ],
+    "relatedFlashcards": [
+      "fc-0302"
+    ],
+    "relatedQuestions": [
+      "q-1227"
+    ]
+  },
+  {
+    "id": "gl-0229",
+    "term": "Pathology and laboratory logic: foundation",
+    "plainDefinition": "Confirm the ordered tests or specimen and avoid separately reporting components already represented by a panel.",
+    "technicalDefinition": "Within Pathology and laboratory, this term supports accurate application of panel, individual test, specimen, pathology level, drug testing, and repeat service under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Pathology and laboratory",
+    "relatedLessons": [
+      "lesson-39"
+    ],
+    "relatedFlashcards": [
+      "fc-0305"
+    ],
+    "relatedQuestions": [
+      "q-1255"
+    ]
+  },
+  {
+    "id": "gl-0230",
+    "term": "Pathology and laboratory logic: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes test, panel, or specimen.",
+    "technicalDefinition": "Within Pathology and laboratory, this term supports accurate application of panel, individual test, specimen, pathology level, drug testing, and repeat service under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Pathology and laboratory",
+    "relatedLessons": [
+      "lesson-39"
+    ],
+    "relatedFlashcards": [
+      "fc-0306"
+    ],
+    "relatedQuestions": [
+      "q-1256"
+    ]
+  },
+  {
+    "id": "gl-0231",
+    "term": "Pathology and laboratory logic: navigation step",
+    "plainDefinition": "A deliberate step for locating test, panel, or specimen in CPT.",
+    "technicalDefinition": "Within Pathology and laboratory, this term supports accurate application of panel, individual test, specimen, pathology level, drug testing, and repeat service under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Pathology and laboratory",
+    "relatedLessons": [
+      "lesson-39"
+    ],
+    "relatedFlashcards": [
+      "fc-0307"
+    ],
+    "relatedQuestions": [
+      "q-1257"
+    ]
+  },
+  {
+    "id": "gl-0232",
+    "term": "Pathology and laboratory logic: verification rule",
+    "plainDefinition": "The instruction to check: panel composition, specimen, and repeat-service rules.",
+    "technicalDefinition": "Within Pathology and laboratory, this term supports accurate application of panel, individual test, specimen, pathology level, drug testing, and repeat service under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Pathology and laboratory",
+    "relatedLessons": [
+      "lesson-39"
+    ],
+    "relatedFlashcards": [
+      "fc-0308"
+    ],
+    "relatedQuestions": [
+      "q-1258"
+    ]
+  },
+  {
+    "id": "gl-0233",
+    "term": "Pathology and laboratory logic: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Pathology and laboratory, this term supports accurate application of panel, individual test, specimen, pathology level, drug testing, and repeat service under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Pathology and laboratory",
+    "relatedLessons": [
+      "lesson-39"
+    ],
+    "relatedFlashcards": [
+      "fc-0309"
+    ],
+    "relatedQuestions": [
+      "q-1259"
+    ]
+  },
+  {
+    "id": "gl-0234",
+    "term": "Pathology and laboratory logic: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Pathology and laboratory, this term supports accurate application of panel, individual test, specimen, pathology level, drug testing, and repeat service under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Pathology and laboratory",
+    "relatedLessons": [
+      "lesson-39"
+    ],
+    "relatedFlashcards": [
+      "fc-0310"
+    ],
+    "relatedQuestions": [
+      "q-1260"
+    ]
+  },
+  {
+    "id": "gl-0235",
+    "term": "Injections, infusions, and immunizations: foundation",
+    "plainDefinition": "Code the administration service using route, hierarchy, time, and sequence; the product may require separate reporting.",
+    "technicalDefinition": "Within Medicine, this term supports accurate application of substance, route, administration hierarchy, time, sequence, and counseling under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Medicine",
+    "relatedLessons": [
+      "lesson-40"
+    ],
+    "relatedFlashcards": [
+      "fc-0313"
+    ],
+    "relatedQuestions": [
+      "q-1288"
+    ]
+  },
+  {
+    "id": "gl-0236",
+    "term": "Injections, infusions, and immunizations: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes administration service.",
+    "technicalDefinition": "Within Medicine, this term supports accurate application of substance, route, administration hierarchy, time, sequence, and counseling under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Medicine",
+    "relatedLessons": [
+      "lesson-40"
+    ],
+    "relatedFlashcards": [
+      "fc-0314"
+    ],
+    "relatedQuestions": [
+      "q-1289"
+    ]
+  },
+  {
+    "id": "gl-0237",
+    "term": "Injections, infusions, and immunizations: navigation step",
+    "plainDefinition": "A deliberate step for locating administration service in CPT.",
+    "technicalDefinition": "Within Medicine, this term supports accurate application of substance, route, administration hierarchy, time, sequence, and counseling under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Medicine",
+    "relatedLessons": [
+      "lesson-40"
+    ],
+    "relatedFlashcards": [
+      "fc-0315"
+    ],
+    "relatedQuestions": [
+      "q-1290"
+    ]
+  },
+  {
+    "id": "gl-0238",
+    "term": "Injections, infusions, and immunizations: verification rule",
+    "plainDefinition": "The instruction to check: hierarchy, time, sequence, and product notes.",
+    "technicalDefinition": "Within Medicine, this term supports accurate application of substance, route, administration hierarchy, time, sequence, and counseling under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Medicine",
+    "relatedLessons": [
+      "lesson-40"
+    ],
+    "relatedFlashcards": [
+      "fc-0316"
+    ],
+    "relatedQuestions": [
+      "q-1291"
+    ]
+  },
+  {
+    "id": "gl-0239",
+    "term": "Injections, infusions, and immunizations: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Medicine, this term supports accurate application of substance, route, administration hierarchy, time, sequence, and counseling under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Medicine",
+    "relatedLessons": [
+      "lesson-40"
+    ],
+    "relatedFlashcards": [
+      "fc-0317"
+    ],
+    "relatedQuestions": [
+      "q-1292"
+    ]
+  },
+  {
+    "id": "gl-0240",
+    "term": "Injections, infusions, and immunizations: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Medicine, this term supports accurate application of substance, route, administration hierarchy, time, sequence, and counseling under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Medicine",
+    "relatedLessons": [
+      "lesson-40"
+    ],
+    "relatedFlashcards": [
+      "fc-0318"
+    ],
+    "relatedQuestions": [
+      "q-1293"
+    ]
+  },
+  {
+    "id": "gl-0241",
+    "term": "Medicine section specialty services: foundation",
+    "plainDefinition": "Start with the documented service family and verify supervision, time, components, and bundled work.",
+    "technicalDefinition": "Within Medicine, this term supports accurate application of psychiatry, dialysis, cardiovascular studies, pulmonary tests, neurology, therapy, and chiropractic under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Medicine",
+    "relatedLessons": [
+      "lesson-41"
+    ],
+    "relatedFlashcards": [
+      "fc-0321"
+    ],
+    "relatedQuestions": [
+      "q-1321"
+    ]
+  },
+  {
+    "id": "gl-0242",
+    "term": "Medicine section specialty services: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes specialty medicine service.",
+    "technicalDefinition": "Within Medicine, this term supports accurate application of psychiatry, dialysis, cardiovascular studies, pulmonary tests, neurology, therapy, and chiropractic under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Medicine",
+    "relatedLessons": [
+      "lesson-41"
+    ],
+    "relatedFlashcards": [
+      "fc-0322"
+    ],
+    "relatedQuestions": [
+      "q-1322"
+    ]
+  },
+  {
+    "id": "gl-0243",
+    "term": "Medicine section specialty services: navigation step",
+    "plainDefinition": "A deliberate step for locating specialty medicine service in CPT.",
+    "technicalDefinition": "Within Medicine, this term supports accurate application of psychiatry, dialysis, cardiovascular studies, pulmonary tests, neurology, therapy, and chiropractic under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Medicine",
+    "relatedLessons": [
+      "lesson-41"
+    ],
+    "relatedFlashcards": [
+      "fc-0323"
+    ],
+    "relatedQuestions": [
+      "q-1323"
+    ]
+  },
+  {
+    "id": "gl-0244",
+    "term": "Medicine section specialty services: verification rule",
+    "plainDefinition": "The instruction to check: family guidelines, time, components, and supervision.",
+    "technicalDefinition": "Within Medicine, this term supports accurate application of psychiatry, dialysis, cardiovascular studies, pulmonary tests, neurology, therapy, and chiropractic under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Medicine",
+    "relatedLessons": [
+      "lesson-41"
+    ],
+    "relatedFlashcards": [
+      "fc-0324"
+    ],
+    "relatedQuestions": [
+      "q-1324"
+    ]
+  },
+  {
+    "id": "gl-0245",
+    "term": "Medicine section specialty services: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Medicine, this term supports accurate application of psychiatry, dialysis, cardiovascular studies, pulmonary tests, neurology, therapy, and chiropractic under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Medicine",
+    "relatedLessons": [
+      "lesson-41"
+    ],
+    "relatedFlashcards": [
+      "fc-0325"
+    ],
+    "relatedQuestions": [
+      "q-1325"
+    ]
+  },
+  {
+    "id": "gl-0246",
+    "term": "Medicine section specialty services: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Medicine, this term supports accurate application of psychiatry, dialysis, cardiovascular studies, pulmonary tests, neurology, therapy, and chiropractic under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Medicine",
+    "relatedLessons": [
+      "lesson-41"
+    ],
+    "relatedFlashcards": [
+      "fc-0326"
+    ],
+    "relatedQuestions": [
+      "q-1326"
+    ]
+  },
+  {
+    "id": "gl-0247",
+    "term": "Fraud, abuse, waste, and correction: foundation",
+    "plainDefinition": "Fraud involves intentional deception; abuse and waste can exist without that intent, but errors still require correction.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of intent, error, overpayment, upcoding, unbundling, audit, and correction under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-42"
+    ],
+    "relatedFlashcards": [
+      "fc-0329"
+    ],
+    "relatedQuestions": [
+      "q-1354"
+    ]
+  },
+  {
+    "id": "gl-0248",
+    "term": "Fraud, abuse, waste, and correction: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes compliance concern.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of intent, error, overpayment, upcoding, unbundling, audit, and correction under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-42"
+    ],
+    "relatedFlashcards": [
+      "fc-0330"
+    ],
+    "relatedQuestions": [
+      "q-1355"
+    ]
+  },
+  {
+    "id": "gl-0249",
+    "term": "Fraud, abuse, waste, and correction: navigation step",
+    "plainDefinition": "A deliberate step for locating compliance concern in None.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of intent, error, overpayment, upcoding, unbundling, audit, and correction under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-42"
+    ],
+    "relatedFlashcards": [
+      "fc-0331"
+    ],
+    "relatedQuestions": [
+      "q-1356"
+    ]
+  },
+  {
+    "id": "gl-0250",
+    "term": "Fraud, abuse, waste, and correction: verification rule",
+    "plainDefinition": "The instruction to check: OIG guidance, payer policy, and correction process.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of intent, error, overpayment, upcoding, unbundling, audit, and correction under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-42"
+    ],
+    "relatedFlashcards": [
+      "fc-0332"
+    ],
+    "relatedQuestions": [
+      "q-1357"
+    ]
+  },
+  {
+    "id": "gl-0251",
+    "term": "Fraud, abuse, waste, and correction: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of intent, error, overpayment, upcoding, unbundling, audit, and correction under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-42"
+    ],
+    "relatedFlashcards": [
+      "fc-0333"
+    ],
+    "relatedQuestions": [
+      "q-1358"
+    ]
+  },
+  {
+    "id": "gl-0252",
+    "term": "Fraud, abuse, waste, and correction: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of intent, error, overpayment, upcoding, unbundling, audit, and correction under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-42"
+    ],
+    "relatedFlashcards": [
+      "fc-0334"
+    ],
+    "relatedQuestions": [
+      "q-1359"
+    ]
+  },
+  {
+    "id": "gl-0253",
+    "term": "Medical necessity and payer policy: foundation",
+    "plainDefinition": "A valid code does not by itself establish coverage or medical necessity; check the applicable payer policy.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of documentation support, NCD, LCD, ABN, NCCI, and payer-specific policy under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-43"
+    ],
+    "relatedFlashcards": [
+      "fc-0337"
+    ],
+    "relatedQuestions": [
+      "q-1387"
+    ]
+  },
+  {
+    "id": "gl-0254",
+    "term": "Medical necessity and payer policy: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes service and diagnosis.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of documentation support, NCD, LCD, ABN, NCCI, and payer-specific policy under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-43"
+    ],
+    "relatedFlashcards": [
+      "fc-0338"
+    ],
+    "relatedQuestions": [
+      "q-1388"
+    ]
+  },
+  {
+    "id": "gl-0255",
+    "term": "Medical necessity and payer policy: navigation step",
+    "plainDefinition": "A deliberate step for locating service and diagnosis in All three codebooks.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of documentation support, NCD, LCD, ABN, NCCI, and payer-specific policy under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-43"
+    ],
+    "relatedFlashcards": [
+      "fc-0339"
+    ],
+    "relatedQuestions": [
+      "q-1389"
+    ]
+  },
+  {
+    "id": "gl-0256",
+    "term": "Medical necessity and payer policy: verification rule",
+    "plainDefinition": "The instruction to check: NCD, LCD, NCCI, and payer policy.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of documentation support, NCD, LCD, ABN, NCCI, and payer-specific policy under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-43"
+    ],
+    "relatedFlashcards": [
+      "fc-0340"
+    ],
+    "relatedQuestions": [
+      "q-1390"
+    ]
+  },
+  {
+    "id": "gl-0257",
+    "term": "Medical necessity and payer policy: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of documentation support, NCD, LCD, ABN, NCCI, and payer-specific policy under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-43"
+    ],
+    "relatedFlashcards": [
+      "fc-0341"
+    ],
+    "relatedQuestions": [
+      "q-1391"
+    ]
+  },
+  {
+    "id": "gl-0258",
+    "term": "Medical necessity and payer policy: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Compliance, this term supports accurate application of documentation support, NCD, LCD, ABN, NCCI, and payer-specific policy under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Compliance",
+    "relatedLessons": [
+      "lesson-43"
+    ],
+    "relatedFlashcards": [
+      "fc-0342"
+    ],
+    "relatedQuestions": [
+      "q-1392"
+    ]
+  },
+  {
+    "id": "gl-0259",
+    "term": "Set up and navigate codebooks: foundation",
+    "plainDefinition": "Use a consistent, uncluttered system that helps you reach sections and instructions without adding prohibited study content.",
+    "technicalDefinition": "Within Codebook navigation, this term supports accurate application of tabs, highlights, brief notes, section maps, and timed retrieval under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Codebook navigation",
+    "relatedLessons": [
+      "lesson-44"
+    ],
+    "relatedFlashcards": [
+      "fc-0345"
+    ],
+    "relatedQuestions": [
+      "q-1420"
+    ]
+  },
+  {
+    "id": "gl-0260",
+    "term": "Set up and navigate codebooks: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes codebook section.",
+    "technicalDefinition": "Within Codebook navigation, this term supports accurate application of tabs, highlights, brief notes, section maps, and timed retrieval under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Codebook navigation",
+    "relatedLessons": [
+      "lesson-44"
+    ],
+    "relatedFlashcards": [
+      "fc-0346"
+    ],
+    "relatedQuestions": [
+      "q-1421"
+    ]
+  },
+  {
+    "id": "gl-0261",
+    "term": "Set up and navigate codebooks: navigation step",
+    "plainDefinition": "A deliberate step for locating codebook section in All three codebooks.",
+    "technicalDefinition": "Within Codebook navigation, this term supports accurate application of tabs, highlights, brief notes, section maps, and timed retrieval under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Codebook navigation",
+    "relatedLessons": [
+      "lesson-44"
+    ],
+    "relatedFlashcards": [
+      "fc-0347"
+    ],
+    "relatedQuestions": [
+      "q-1422"
+    ]
+  },
+  {
+    "id": "gl-0262",
+    "term": "Set up and navigate codebooks: verification rule",
+    "plainDefinition": "The instruction to check: current AAPC tabbing and note rules.",
+    "technicalDefinition": "Within Codebook navigation, this term supports accurate application of tabs, highlights, brief notes, section maps, and timed retrieval under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Codebook navigation",
+    "relatedLessons": [
+      "lesson-44"
+    ],
+    "relatedFlashcards": [
+      "fc-0348"
+    ],
+    "relatedQuestions": [
+      "q-1423"
+    ]
+  },
+  {
+    "id": "gl-0263",
+    "term": "Set up and navigate codebooks: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Codebook navigation, this term supports accurate application of tabs, highlights, brief notes, section maps, and timed retrieval under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Codebook navigation",
+    "relatedLessons": [
+      "lesson-44"
+    ],
+    "relatedFlashcards": [
+      "fc-0349"
+    ],
+    "relatedQuestions": [
+      "q-1424"
+    ]
+  },
+  {
+    "id": "gl-0264",
+    "term": "Set up and navigate codebooks: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Codebook navigation, this term supports accurate application of tabs, highlights, brief notes, section maps, and timed retrieval under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Codebook navigation",
+    "relatedLessons": [
+      "lesson-44"
+    ],
+    "relatedFlashcards": [
+      "fc-0350"
+    ],
+    "relatedQuestions": [
+      "q-1425"
+    ]
+  },
+  {
+    "id": "gl-0265",
+    "term": "Case coding: connect the record: foundation",
+    "plainDefinition": "Deconstruct a case into setting, reason, diagnoses, procedures, supplies, and rule checks before choosing the final combination.",
+    "technicalDefinition": "Within Cases, this term supports accurate application of setting, diagnoses, procedures, supplies, documentation, and sequencing under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Cases",
+    "relatedLessons": [
+      "lesson-45"
+    ],
+    "relatedFlashcards": [
+      "fc-0353"
+    ],
+    "relatedQuestions": [
+      "q-1453"
+    ]
+  },
+  {
+    "id": "gl-0266",
+    "term": "Case coding: connect the record: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes documented condition and procedure.",
+    "technicalDefinition": "Within Cases, this term supports accurate application of setting, diagnoses, procedures, supplies, documentation, and sequencing under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Cases",
+    "relatedLessons": [
+      "lesson-45"
+    ],
+    "relatedFlashcards": [
+      "fc-0354"
+    ],
+    "relatedQuestions": [
+      "q-1454"
+    ]
+  },
+  {
+    "id": "gl-0267",
+    "term": "Case coding: connect the record: navigation step",
+    "plainDefinition": "A deliberate step for locating documented condition and procedure in All three codebooks.",
+    "technicalDefinition": "Within Cases, this term supports accurate application of setting, diagnoses, procedures, supplies, documentation, and sequencing under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Cases",
+    "relatedLessons": [
+      "lesson-45"
+    ],
+    "relatedFlashcards": [
+      "fc-0355"
+    ],
+    "relatedQuestions": [
+      "q-1455"
+    ]
+  },
+  {
+    "id": "gl-0268",
+    "term": "Case coding: connect the record: verification rule",
+    "plainDefinition": "The instruction to check: all relevant guidelines and notes.",
+    "technicalDefinition": "Within Cases, this term supports accurate application of setting, diagnoses, procedures, supplies, documentation, and sequencing under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Cases",
+    "relatedLessons": [
+      "lesson-45"
+    ],
+    "relatedFlashcards": [
+      "fc-0356"
+    ],
+    "relatedQuestions": [
+      "q-1456"
+    ]
+  },
+  {
+    "id": "gl-0269",
+    "term": "Case coding: connect the record: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Cases, this term supports accurate application of setting, diagnoses, procedures, supplies, documentation, and sequencing under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Cases",
+    "relatedLessons": [
+      "lesson-45"
+    ],
+    "relatedFlashcards": [
+      "fc-0357"
+    ],
+    "relatedQuestions": [
+      "q-1457"
+    ]
+  },
+  {
+    "id": "gl-0270",
+    "term": "Case coding: connect the record: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Cases, this term supports accurate application of setting, diagnoses, procedures, supplies, documentation, and sequencing under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Cases",
+    "relatedLessons": [
+      "lesson-45"
+    ],
+    "relatedFlashcards": [
+      "fc-0358"
+    ],
+    "relatedQuestions": [
+      "q-1458"
+    ]
+  },
+  {
+    "id": "gl-0271",
+    "term": "Time management and answer elimination: foundation",
+    "plainDefinition": "Protect time by answering clear items first, flagging deliberate choices, and making an evidence-based selection for every question.",
+    "technicalDefinition": "Within Exam strategy, this term supports accurate application of 2.4-minute average, flags, elimination, confidence, and review under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Exam strategy",
+    "relatedLessons": [
+      "lesson-46"
+    ],
+    "relatedFlashcards": [
+      "fc-0361"
+    ],
+    "relatedQuestions": [
+      "q-1486"
+    ]
+  },
+  {
+    "id": "gl-0272",
+    "term": "Time management and answer elimination: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes question task.",
+    "technicalDefinition": "Within Exam strategy, this term supports accurate application of 2.4-minute average, flags, elimination, confidence, and review under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Exam strategy",
+    "relatedLessons": [
+      "lesson-46"
+    ],
+    "relatedFlashcards": [
+      "fc-0362"
+    ],
+    "relatedQuestions": [
+      "q-1487"
+    ]
+  },
+  {
+    "id": "gl-0273",
+    "term": "Time management and answer elimination: navigation step",
+    "plainDefinition": "A deliberate step for locating question task in All three codebooks.",
+    "technicalDefinition": "Within Exam strategy, this term supports accurate application of 2.4-minute average, flags, elimination, confidence, and review under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Exam strategy",
+    "relatedLessons": [
+      "lesson-46"
+    ],
+    "relatedFlashcards": [
+      "fc-0363"
+    ],
+    "relatedQuestions": [
+      "q-1488"
+    ]
+  },
+  {
+    "id": "gl-0274",
+    "term": "Time management and answer elimination: verification rule",
+    "plainDefinition": "The instruction to check: book clue and remaining time.",
+    "technicalDefinition": "Within Exam strategy, this term supports accurate application of 2.4-minute average, flags, elimination, confidence, and review under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Exam strategy",
+    "relatedLessons": [
+      "lesson-46"
+    ],
+    "relatedFlashcards": [
+      "fc-0364"
+    ],
+    "relatedQuestions": [
+      "q-1489"
+    ]
+  },
+  {
+    "id": "gl-0275",
+    "term": "Time management and answer elimination: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Exam strategy, this term supports accurate application of 2.4-minute average, flags, elimination, confidence, and review under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Exam strategy",
+    "relatedLessons": [
+      "lesson-46"
+    ],
+    "relatedFlashcards": [
+      "fc-0365"
+    ],
+    "relatedQuestions": [
+      "q-1490"
+    ]
+  },
+  {
+    "id": "gl-0276",
+    "term": "Time management and answer elimination: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Exam strategy, this term supports accurate application of 2.4-minute average, flags, elimination, confidence, and review under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Exam strategy",
+    "relatedLessons": [
+      "lesson-46"
+    ],
+    "relatedFlashcards": [
+      "fc-0366"
+    ],
+    "relatedQuestions": [
+      "q-1491"
+    ]
+  },
+  {
+    "id": "gl-0277",
+    "term": "Repair recurring coding errors: foundation",
+    "plainDefinition": "Name the reason for an error, assign targeted practice, and retest with a fresh scenario.",
+    "technicalDefinition": "Within Remediation, this term supports accurate application of error category, missed clue, main term, note, anatomy, modifier, and time pressure under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Remediation",
+    "relatedLessons": [
+      "lesson-47"
+    ],
+    "relatedFlashcards": [
+      "fc-0369"
+    ],
+    "relatedQuestions": [
+      "q-1519"
+    ]
+  },
+  {
+    "id": "gl-0278",
+    "term": "Repair recurring coding errors: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes missed concept.",
+    "technicalDefinition": "Within Remediation, this term supports accurate application of error category, missed clue, main term, note, anatomy, modifier, and time pressure under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Remediation",
+    "relatedLessons": [
+      "lesson-47"
+    ],
+    "relatedFlashcards": [
+      "fc-0370"
+    ],
+    "relatedQuestions": [
+      "q-1520"
+    ]
+  },
+  {
+    "id": "gl-0279",
+    "term": "Repair recurring coding errors: navigation step",
+    "plainDefinition": "A deliberate step for locating missed concept in All three codebooks.",
+    "technicalDefinition": "Within Remediation, this term supports accurate application of error category, missed clue, main term, note, anatomy, modifier, and time pressure under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Remediation",
+    "relatedLessons": [
+      "lesson-47"
+    ],
+    "relatedFlashcards": [
+      "fc-0371"
+    ],
+    "relatedQuestions": [
+      "q-1521"
+    ]
+  },
+  {
+    "id": "gl-0280",
+    "term": "Repair recurring coding errors: verification rule",
+    "plainDefinition": "The instruction to check: specific correction step.",
+    "technicalDefinition": "Within Remediation, this term supports accurate application of error category, missed clue, main term, note, anatomy, modifier, and time pressure under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Remediation",
+    "relatedLessons": [
+      "lesson-47"
+    ],
+    "relatedFlashcards": [
+      "fc-0372"
+    ],
+    "relatedQuestions": [
+      "q-1522"
+    ]
+  },
+  {
+    "id": "gl-0281",
+    "term": "Repair recurring coding errors: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Remediation, this term supports accurate application of error category, missed clue, main term, note, anatomy, modifier, and time pressure under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Remediation",
+    "relatedLessons": [
+      "lesson-47"
+    ],
+    "relatedFlashcards": [
+      "fc-0373"
+    ],
+    "relatedQuestions": [
+      "q-1523"
+    ]
+  },
+  {
+    "id": "gl-0282",
+    "term": "Repair recurring coding errors: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Remediation, this term supports accurate application of error category, missed clue, main term, note, anatomy, modifier, and time pressure under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Remediation",
+    "relatedLessons": [
+      "lesson-47"
+    ],
+    "relatedFlashcards": [
+      "fc-0374"
+    ],
+    "relatedQuestions": [
+      "q-1524"
+    ]
+  },
+  {
+    "id": "gl-0283",
+    "term": "Final readiness and exam-day plan: foundation",
+    "plainDefinition": "Readiness depends on repeated mixed and timed performance across all domains, not lesson completion alone.",
+    "technicalDefinition": "Within Readiness, this term supports accurate application of coverage, accuracy, speed, consistency, sleep, materials, and calm review under current guidance.",
+    "example": "The learner identifies the foundation before selecting an answer.",
+    "bodySystem": "Readiness",
+    "relatedLessons": [
+      "lesson-48"
+    ],
+    "relatedFlashcards": [
+      "fc-0377"
+    ],
+    "relatedQuestions": [
+      "q-1552"
+    ]
+  },
+  {
+    "id": "gl-0284",
+    "term": "Final readiness and exam-day plan: documentation clue",
+    "plainDefinition": "A detail in the record that supports or changes weakest remaining domain.",
+    "technicalDefinition": "Within Readiness, this term supports accurate application of coverage, accuracy, speed, consistency, sleep, materials, and calm review under current guidance.",
+    "example": "The learner identifies the documentation clue before selecting an answer.",
+    "bodySystem": "Readiness",
+    "relatedLessons": [
+      "lesson-48"
+    ],
+    "relatedFlashcards": [
+      "fc-0378"
+    ],
+    "relatedQuestions": [
+      "q-1553"
+    ]
+  },
+  {
+    "id": "gl-0285",
+    "term": "Final readiness and exam-day plan: navigation step",
+    "plainDefinition": "A deliberate step for locating weakest remaining domain in All three codebooks.",
+    "technicalDefinition": "Within Readiness, this term supports accurate application of coverage, accuracy, speed, consistency, sleep, materials, and calm review under current guidance.",
+    "example": "The learner identifies the navigation step before selecting an answer.",
+    "bodySystem": "Readiness",
+    "relatedLessons": [
+      "lesson-48"
+    ],
+    "relatedFlashcards": [
+      "fc-0379"
+    ],
+    "relatedQuestions": [
+      "q-1554"
+    ]
+  },
+  {
+    "id": "gl-0286",
+    "term": "Final readiness and exam-day plan: verification rule",
+    "plainDefinition": "The instruction to check: readiness gates and official exam policy.",
+    "technicalDefinition": "Within Readiness, this term supports accurate application of coverage, accuracy, speed, consistency, sleep, materials, and calm review under current guidance.",
+    "example": "The learner identifies the verification rule before selecting an answer.",
+    "bodySystem": "Readiness",
+    "relatedLessons": [
+      "lesson-48"
+    ],
+    "relatedFlashcards": [
+      "fc-0380"
+    ],
+    "relatedQuestions": [
+      "q-1555"
+    ]
+  },
+  {
+    "id": "gl-0287",
+    "term": "Final readiness and exam-day plan: common trap",
+    "plainDefinition": "A likely error, such as stopping in an index or assuming missing detail.",
+    "technicalDefinition": "Within Readiness, this term supports accurate application of coverage, accuracy, speed, consistency, sleep, materials, and calm review under current guidance.",
+    "example": "The learner identifies the common trap before selecting an answer.",
+    "bodySystem": "Readiness",
+    "relatedLessons": [
+      "lesson-48"
+    ],
+    "relatedFlashcards": [
+      "fc-0381"
+    ],
+    "relatedQuestions": [
+      "q-1556"
+    ]
+  },
+  {
+    "id": "gl-0288",
+    "term": "Final readiness and exam-day plan: memory cue",
+    "plainDefinition": "A short reminder: What, where, how, how much, and which rule?",
+    "technicalDefinition": "Within Readiness, this term supports accurate application of coverage, accuracy, speed, consistency, sleep, materials, and calm review under current guidance.",
+    "example": "The learner identifies the memory cue before selecting an answer.",
+    "bodySystem": "Readiness",
+    "relatedLessons": [
+      "lesson-48"
+    ],
+    "relatedFlashcards": [
+      "fc-0382"
+    ],
+    "relatedQuestions": [
+      "q-1557"
+    ]
+  }
+]

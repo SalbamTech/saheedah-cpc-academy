@@ -1,0 +1,5018 @@
+[
+  {
+    "id": "fc-0001",
+    "front": "What is the core rule for How healthcare becomes a coded claim?",
+    "back": "A coder translates supported documentation into standardized codes; the code never replaces the record.",
+    "topic": "Foundations",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-01"
+  },
+  {
+    "id": "fc-0002",
+    "front": "Why does How healthcare becomes a coded claim matter?",
+    "back": "It helps you recognize provider documentation, code selection, claim submission, and payer response and choose a supported path.",
+    "topic": "Foundations",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-01"
+  },
+  {
+    "id": "fc-0003",
+    "front": "What is the first step in a How healthcare becomes a coded claim question?",
+    "back": "Identify the task, setting, and documented clue tied to documented service.",
+    "topic": "Foundations",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-01"
+  },
+  {
+    "id": "fc-0004",
+    "front": "Which book should you open first for How healthcare becomes a coded claim?",
+    "back": "All three codebooks",
+    "topic": "Foundations",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-01"
+  },
+  {
+    "id": "fc-0005",
+    "front": "What must you verify for How healthcare becomes a coded claim?",
+    "back": "documentation support",
+    "topic": "Foundations",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-01"
+  },
+  {
+    "id": "fc-0006",
+    "front": "Name a trap in How healthcare becomes a coded claim.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Foundations",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-01"
+  },
+  {
+    "id": "fc-0007",
+    "front": "Complete the memory cue for How healthcare becomes a coded claim: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Foundations",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-01"
+  },
+  {
+    "id": "fc-0008",
+    "front": "In five seconds, name the main term for How healthcare becomes a coded claim.",
+    "back": "documented service",
+    "topic": "Foundations",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-01"
+  },
+  {
+    "id": "fc-0009",
+    "front": "What is the core rule for Read a coding question without getting lost?",
+    "back": "First identify what the question asks, then mark only facts that can change the answer.",
+    "topic": "Exam strategy",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-02"
+  },
+  {
+    "id": "fc-0010",
+    "front": "Why does Read a coding question without getting lost matter?",
+    "back": "It helps you recognize the setting, task word, documented facts, and requested code type and choose a supported path.",
+    "topic": "Exam strategy",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-02"
+  },
+  {
+    "id": "fc-0011",
+    "front": "What is the first step in a Read a coding question without getting lost question?",
+    "back": "Identify the task, setting, and documented clue tied to documented condition or service.",
+    "topic": "Exam strategy",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-02"
+  },
+  {
+    "id": "fc-0012",
+    "front": "Which book should you open first for Read a coding question without getting lost?",
+    "back": "All three codebooks",
+    "topic": "Exam strategy",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-02"
+  },
+  {
+    "id": "fc-0013",
+    "front": "What must you verify for Read a coding question without getting lost?",
+    "back": "question task and setting",
+    "topic": "Exam strategy",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-02"
+  },
+  {
+    "id": "fc-0014",
+    "front": "Name a trap in Read a coding question without getting lost.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Exam strategy",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-02"
+  },
+  {
+    "id": "fc-0015",
+    "front": "Complete the memory cue for Read a coding question without getting lost: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Exam strategy",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-02"
+  },
+  {
+    "id": "fc-0016",
+    "front": "In five seconds, name the main term for Read a coding question without getting lost.",
+    "back": "documented condition or service",
+    "topic": "Exam strategy",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-02"
+  },
+  {
+    "id": "fc-0017",
+    "front": "What is the core rule for Documentation, ethics, and coder boundaries?",
+    "back": "Report only what the documentation and applicable rules support; query rather than assume.",
+    "topic": "Compliance",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-03"
+  },
+  {
+    "id": "fc-0018",
+    "front": "Why does Documentation, ethics, and coder boundaries matter?",
+    "back": "It helps you recognize complete records, compliant queries, and supported reporting and choose a supported path.",
+    "topic": "Compliance",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-03"
+  },
+  {
+    "id": "fc-0019",
+    "front": "What is the first step in a Documentation, ethics, and coder boundaries question?",
+    "back": "Identify the task, setting, and documented clue tied to documented condition.",
+    "topic": "Compliance",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-03"
+  },
+  {
+    "id": "fc-0020",
+    "front": "Which book should you open first for Documentation, ethics, and coder boundaries?",
+    "back": "None",
+    "topic": "Compliance",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-03"
+  },
+  {
+    "id": "fc-0021",
+    "front": "What must you verify for Documentation, ethics, and coder boundaries?",
+    "back": "medical necessity and query policy",
+    "topic": "Compliance",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-03"
+  },
+  {
+    "id": "fc-0022",
+    "front": "Name a trap in Documentation, ethics, and coder boundaries.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Compliance",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-03"
+  },
+  {
+    "id": "fc-0023",
+    "front": "Complete the memory cue for Documentation, ethics, and coder boundaries: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Compliance",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-03"
+  },
+  {
+    "id": "fc-0024",
+    "front": "In five seconds, name the main term for Documentation, ethics, and coder boundaries.",
+    "back": "documented condition",
+    "topic": "Compliance",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-03"
+  },
+  {
+    "id": "fc-0025",
+    "front": "What is the core rule for Build medical words from roots and combining forms?",
+    "back": "A root carries the core meaning; a combining vowel helps join word parts and does not change that meaning.",
+    "topic": "Medical terminology",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-04"
+  },
+  {
+    "id": "fc-0026",
+    "front": "Why does Build medical words from roots and combining forms matter?",
+    "back": "It helps you recognize roots, combining vowels, and word construction and choose a supported path.",
+    "topic": "Medical terminology",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-04"
+  },
+  {
+    "id": "fc-0027",
+    "front": "What is the first step in a Build medical words from roots and combining forms question?",
+    "back": "Identify the task, setting, and documented clue tied to word root.",
+    "topic": "Medical terminology",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-04"
+  },
+  {
+    "id": "fc-0028",
+    "front": "Which book should you open first for Build medical words from roots and combining forms?",
+    "back": "None",
+    "topic": "Medical terminology",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-04"
+  },
+  {
+    "id": "fc-0029",
+    "front": "What must you verify for Build medical words from roots and combining forms?",
+    "back": "word-part construction",
+    "topic": "Medical terminology",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-04"
+  },
+  {
+    "id": "fc-0030",
+    "front": "Name a trap in Build medical words from roots and combining forms.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Medical terminology",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-04"
+  },
+  {
+    "id": "fc-0031",
+    "front": "Complete the memory cue for Build medical words from roots and combining forms: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Medical terminology",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-04"
+  },
+  {
+    "id": "fc-0032",
+    "front": "In five seconds, name the main term for Build medical words from roots and combining forms.",
+    "back": "word root",
+    "topic": "Medical terminology",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-04"
+  },
+  {
+    "id": "fc-0033",
+    "front": "What is the core rule for Prefixes, suffixes, and procedure language?",
+    "back": "Prefixes modify the beginning and suffixes commonly show the condition or procedure at the end.",
+    "topic": "Medical terminology",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-05"
+  },
+  {
+    "id": "fc-0034",
+    "front": "Why does Prefixes, suffixes, and procedure language matter?",
+    "back": "It helps you recognize position, number, condition, removal, repair, viewing, and incision and choose a supported path.",
+    "topic": "Medical terminology",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-05"
+  },
+  {
+    "id": "fc-0035",
+    "front": "What is the first step in a Prefixes, suffixes, and procedure language question?",
+    "back": "Identify the task, setting, and documented clue tied to procedure suffix.",
+    "topic": "Medical terminology",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-05"
+  },
+  {
+    "id": "fc-0036",
+    "front": "Which book should you open first for Prefixes, suffixes, and procedure language?",
+    "back": "None",
+    "topic": "Medical terminology",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-05"
+  },
+  {
+    "id": "fc-0037",
+    "front": "What must you verify for Prefixes, suffixes, and procedure language?",
+    "back": "meaning of each word part",
+    "topic": "Medical terminology",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-05"
+  },
+  {
+    "id": "fc-0038",
+    "front": "Name a trap in Prefixes, suffixes, and procedure language.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Medical terminology",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-05"
+  },
+  {
+    "id": "fc-0039",
+    "front": "Complete the memory cue for Prefixes, suffixes, and procedure language: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Medical terminology",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-05"
+  },
+  {
+    "id": "fc-0040",
+    "front": "In five seconds, name the main term for Prefixes, suffixes, and procedure language.",
+    "back": "procedure suffix",
+    "topic": "Medical terminology",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-05"
+  },
+  {
+    "id": "fc-0041",
+    "front": "What is the core rule for Direction, planes, cavities, and abbreviations?",
+    "back": "Directional language is interpreted from the patient's anatomic position, not the viewer's perspective.",
+    "topic": "Medical terminology",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-06"
+  },
+  {
+    "id": "fc-0042",
+    "front": "Why does Direction, planes, cavities, and abbreviations matter?",
+    "back": "It helps you recognize anatomic position, laterality, body planes, cavities, and safe abbreviations and choose a supported path.",
+    "topic": "Medical terminology",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-06"
+  },
+  {
+    "id": "fc-0043",
+    "front": "What is the first step in a Direction, planes, cavities, and abbreviations question?",
+    "back": "Identify the task, setting, and documented clue tied to anatomic direction.",
+    "topic": "Medical terminology",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-06"
+  },
+  {
+    "id": "fc-0044",
+    "front": "Which book should you open first for Direction, planes, cavities, and abbreviations?",
+    "back": "None",
+    "topic": "Medical terminology",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-06"
+  },
+  {
+    "id": "fc-0045",
+    "front": "What must you verify for Direction, planes, cavities, and abbreviations?",
+    "back": "laterality and abbreviation policy",
+    "topic": "Medical terminology",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-06"
+  },
+  {
+    "id": "fc-0046",
+    "front": "Name a trap in Direction, planes, cavities, and abbreviations.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Medical terminology",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-06"
+  },
+  {
+    "id": "fc-0047",
+    "front": "Complete the memory cue for Direction, planes, cavities, and abbreviations: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Medical terminology",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-06"
+  },
+  {
+    "id": "fc-0048",
+    "front": "In five seconds, name the main term for Direction, planes, cavities, and abbreviations.",
+    "back": "anatomic direction",
+    "topic": "Medical terminology",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-06"
+  },
+  {
+    "id": "fc-0049",
+    "front": "What is the core rule for Integumentary anatomy for coders?",
+    "back": "Depth, size, site, number, and repair type can change integumentary procedure selection.",
+    "topic": "Anatomy",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-07"
+  },
+  {
+    "id": "fc-0050",
+    "front": "Why does Integumentary anatomy for coders matter?",
+    "back": "It helps you recognize epidermis, dermis, subcutaneous tissue, lesions, wounds, and repair and choose a supported path.",
+    "topic": "Anatomy",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-07"
+  },
+  {
+    "id": "fc-0051",
+    "front": "What is the first step in a Integumentary anatomy for coders question?",
+    "back": "Identify the task, setting, and documented clue tied to lesion or wound.",
+    "topic": "Anatomy",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-07"
+  },
+  {
+    "id": "fc-0052",
+    "front": "Which book should you open first for Integumentary anatomy for coders?",
+    "back": "CPT",
+    "topic": "Anatomy",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-07"
+  },
+  {
+    "id": "fc-0053",
+    "front": "What must you verify for Integumentary anatomy for coders?",
+    "back": "measurements and repair instructions",
+    "topic": "Anatomy",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-07"
+  },
+  {
+    "id": "fc-0054",
+    "front": "Name a trap in Integumentary anatomy for coders.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Anatomy",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-07"
+  },
+  {
+    "id": "fc-0055",
+    "front": "Complete the memory cue for Integumentary anatomy for coders: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Anatomy",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-07"
+  },
+  {
+    "id": "fc-0056",
+    "front": "In five seconds, name the main term for Integumentary anatomy for coders.",
+    "back": "lesion or wound",
+    "topic": "Anatomy",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-07"
+  },
+  {
+    "id": "fc-0057",
+    "front": "What is the core rule for Musculoskeletal anatomy for coders?",
+    "back": "Musculoskeletal coding depends on the exact structure, location, approach, and extent documented.",
+    "topic": "Anatomy",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-08"
+  },
+  {
+    "id": "fc-0058",
+    "front": "Why does Musculoskeletal anatomy for coders matter?",
+    "back": "It helps you recognize bone, joint, tendon, ligament, muscle, fracture, and laterality and choose a supported path.",
+    "topic": "Anatomy",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-08"
+  },
+  {
+    "id": "fc-0059",
+    "front": "What is the first step in a Musculoskeletal anatomy for coders question?",
+    "back": "Identify the task, setting, and documented clue tied to fracture or repair.",
+    "topic": "Anatomy",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-08"
+  },
+  {
+    "id": "fc-0060",
+    "front": "Which book should you open first for Musculoskeletal anatomy for coders?",
+    "back": "CPT",
+    "topic": "Anatomy",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-08"
+  },
+  {
+    "id": "fc-0061",
+    "front": "What must you verify for Musculoskeletal anatomy for coders?",
+    "back": "anatomic site and approach",
+    "topic": "Anatomy",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-08"
+  },
+  {
+    "id": "fc-0062",
+    "front": "Name a trap in Musculoskeletal anatomy for coders.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Anatomy",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-08"
+  },
+  {
+    "id": "fc-0063",
+    "front": "Complete the memory cue for Musculoskeletal anatomy for coders: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Anatomy",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-08"
+  },
+  {
+    "id": "fc-0064",
+    "front": "In five seconds, name the main term for Musculoskeletal anatomy for coders.",
+    "back": "fracture or repair",
+    "topic": "Anatomy",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-08"
+  },
+  {
+    "id": "fc-0065",
+    "front": "What is the core rule for Cardiovascular and respiratory anatomy?",
+    "back": "Trace the documented structure and route before choosing a cardiovascular or respiratory code family.",
+    "topic": "Anatomy",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-09"
+  },
+  {
+    "id": "fc-0066",
+    "front": "Why does Cardiovascular and respiratory anatomy matter?",
+    "back": "It helps you recognize heart chambers, vessels, airway, lungs, lobes, and circulation and choose a supported path.",
+    "topic": "Anatomy",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-09"
+  },
+  {
+    "id": "fc-0067",
+    "front": "What is the first step in a Cardiovascular and respiratory anatomy question?",
+    "back": "Identify the task, setting, and documented clue tied to vessel or airway procedure.",
+    "topic": "Anatomy",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-09"
+  },
+  {
+    "id": "fc-0068",
+    "front": "Which book should you open first for Cardiovascular and respiratory anatomy?",
+    "back": "CPT",
+    "topic": "Anatomy",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-09"
+  },
+  {
+    "id": "fc-0069",
+    "front": "What must you verify for Cardiovascular and respiratory anatomy?",
+    "back": "site, route, and diagnostic-versus-therapeutic notes",
+    "topic": "Anatomy",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-09"
+  },
+  {
+    "id": "fc-0070",
+    "front": "Name a trap in Cardiovascular and respiratory anatomy.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Anatomy",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-09"
+  },
+  {
+    "id": "fc-0071",
+    "front": "Complete the memory cue for Cardiovascular and respiratory anatomy: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Anatomy",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-09"
+  },
+  {
+    "id": "fc-0072",
+    "front": "In five seconds, name the main term for Cardiovascular and respiratory anatomy.",
+    "back": "vessel or airway procedure",
+    "topic": "Anatomy",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-09"
+  },
+  {
+    "id": "fc-0073",
+    "front": "What is the core rule for Digestive, urinary, and reproductive anatomy?",
+    "back": "Organ segment, approach, laterality, and extent distinguish many digestive and genitourinary procedures.",
+    "topic": "Anatomy",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-10"
+  },
+  {
+    "id": "fc-0074",
+    "front": "Why does Digestive, urinary, and reproductive anatomy matter?",
+    "back": "It helps you recognize organs, ducts, segments, paired structures, and reproductive anatomy and choose a supported path.",
+    "topic": "Anatomy",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-10"
+  },
+  {
+    "id": "fc-0075",
+    "front": "What is the first step in a Digestive, urinary, and reproductive anatomy question?",
+    "back": "Identify the task, setting, and documented clue tied to organ procedure.",
+    "topic": "Anatomy",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-10"
+  },
+  {
+    "id": "fc-0076",
+    "front": "Which book should you open first for Digestive, urinary, and reproductive anatomy?",
+    "back": "CPT",
+    "topic": "Anatomy",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-10"
+  },
+  {
+    "id": "fc-0077",
+    "front": "What must you verify for Digestive, urinary, and reproductive anatomy?",
+    "back": "site, approach, and extent",
+    "topic": "Anatomy",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-10"
+  },
+  {
+    "id": "fc-0078",
+    "front": "Name a trap in Digestive, urinary, and reproductive anatomy.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Anatomy",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-10"
+  },
+  {
+    "id": "fc-0079",
+    "front": "Complete the memory cue for Digestive, urinary, and reproductive anatomy: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Anatomy",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-10"
+  },
+  {
+    "id": "fc-0080",
+    "front": "In five seconds, name the main term for Digestive, urinary, and reproductive anatomy.",
+    "back": "organ procedure",
+    "topic": "Anatomy",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-10"
+  },
+  {
+    "id": "fc-0081",
+    "front": "What is the core rule for Nervous, endocrine, eye, and ear anatomy?",
+    "back": "Small anatomic distinctions can place a service in a different procedure family.",
+    "topic": "Anatomy",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-11"
+  },
+  {
+    "id": "fc-0082",
+    "front": "Why does Nervous, endocrine, eye, and ear anatomy matter?",
+    "back": "It helps you recognize central and peripheral nerves, glands, ocular structures, and auditory structures and choose a supported path.",
+    "topic": "Anatomy",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-11"
+  },
+  {
+    "id": "fc-0083",
+    "front": "What is the first step in a Nervous, endocrine, eye, and ear anatomy question?",
+    "back": "Identify the task, setting, and documented clue tied to nerve, gland, eye, or ear structure.",
+    "topic": "Anatomy",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-11"
+  },
+  {
+    "id": "fc-0084",
+    "front": "Which book should you open first for Nervous, endocrine, eye, and ear anatomy?",
+    "back": "CPT",
+    "topic": "Anatomy",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-11"
+  },
+  {
+    "id": "fc-0085",
+    "front": "What must you verify for Nervous, endocrine, eye, and ear anatomy?",
+    "back": "specific structure and laterality",
+    "topic": "Anatomy",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-11"
+  },
+  {
+    "id": "fc-0086",
+    "front": "Name a trap in Nervous, endocrine, eye, and ear anatomy.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Anatomy",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-11"
+  },
+  {
+    "id": "fc-0087",
+    "front": "Complete the memory cue for Nervous, endocrine, eye, and ear anatomy: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Anatomy",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-11"
+  },
+  {
+    "id": "fc-0088",
+    "front": "In five seconds, name the main term for Nervous, endocrine, eye, and ear anatomy.",
+    "back": "nerve, gland, eye, or ear structure",
+    "topic": "Anatomy",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-11"
+  },
+  {
+    "id": "fc-0089",
+    "front": "What is the core rule for Blood, lymphatic, and immune foundations?",
+    "back": "Identify the documented tissue, specimen, or lymphatic structure before selecting a procedure family.",
+    "topic": "Anatomy",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-12"
+  },
+  {
+    "id": "fc-0090",
+    "front": "Why does Blood, lymphatic, and immune foundations matter?",
+    "back": "It helps you recognize blood cells, lymph nodes, spleen, immune response, and specimens and choose a supported path.",
+    "topic": "Anatomy",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-12"
+  },
+  {
+    "id": "fc-0091",
+    "front": "What is the first step in a Blood, lymphatic, and immune foundations question?",
+    "back": "Identify the task, setting, and documented clue tied to specimen or lymphatic procedure.",
+    "topic": "Anatomy",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-12"
+  },
+  {
+    "id": "fc-0092",
+    "front": "Which book should you open first for Blood, lymphatic, and immune foundations?",
+    "back": "CPT",
+    "topic": "Anatomy",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-12"
+  },
+  {
+    "id": "fc-0093",
+    "front": "What must you verify for Blood, lymphatic, and immune foundations?",
+    "back": "specimen type and site",
+    "topic": "Anatomy",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-12"
+  },
+  {
+    "id": "fc-0094",
+    "front": "Name a trap in Blood, lymphatic, and immune foundations.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Anatomy",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-12"
+  },
+  {
+    "id": "fc-0095",
+    "front": "Complete the memory cue for Blood, lymphatic, and immune foundations: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Anatomy",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-12"
+  },
+  {
+    "id": "fc-0096",
+    "front": "In five seconds, name the main term for Blood, lymphatic, and immune foundations.",
+    "back": "specimen or lymphatic procedure",
+    "topic": "Anatomy",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-12"
+  },
+  {
+    "id": "fc-0097",
+    "front": "What is the core rule for ICD-10-CM structure: Index to Tabular?",
+    "back": "The Alphabetic Index suggests a code; the Tabular List confirms whether it is reportable and complete.",
+    "topic": "ICD-10-CM",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-13"
+  },
+  {
+    "id": "fc-0098",
+    "front": "Why does ICD-10-CM structure: Index to Tabular matter?",
+    "back": "It helps you recognize main terms, subterms, cross-references, and tabular verification and choose a supported path.",
+    "topic": "ICD-10-CM",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-13"
+  },
+  {
+    "id": "fc-0099",
+    "front": "What is the first step in a ICD-10-CM structure: Index to Tabular question?",
+    "back": "Identify the task, setting, and documented clue tied to diagnosis main term.",
+    "topic": "ICD-10-CM",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-13"
+  },
+  {
+    "id": "fc-0100",
+    "front": "Which book should you open first for ICD-10-CM structure: Index to Tabular?",
+    "back": "ICD-10-CM",
+    "topic": "ICD-10-CM",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-13"
+  },
+  {
+    "id": "fc-0101",
+    "front": "What must you verify for ICD-10-CM structure: Index to Tabular?",
+    "back": "Tabular instructions",
+    "topic": "ICD-10-CM",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-13"
+  },
+  {
+    "id": "fc-0102",
+    "front": "Name a trap in ICD-10-CM structure: Index to Tabular.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "ICD-10-CM",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-13"
+  },
+  {
+    "id": "fc-0103",
+    "front": "Complete the memory cue for ICD-10-CM structure: Index to Tabular: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "ICD-10-CM",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-13"
+  },
+  {
+    "id": "fc-0104",
+    "front": "In five seconds, name the main term for ICD-10-CM structure: Index to Tabular.",
+    "back": "diagnosis main term",
+    "topic": "ICD-10-CM",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-13"
+  },
+  {
+    "id": "fc-0105",
+    "front": "What is the core rule for ICD-10-CM conventions and instructional notes?",
+    "back": "Instructional notes can change sequencing, eligibility, or the need for another code.",
+    "topic": "Coding guidelines",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-14"
+  },
+  {
+    "id": "fc-0106",
+    "front": "Why does ICD-10-CM conventions and instructional notes matter?",
+    "back": "It helps you recognize Includes, Excludes1, Excludes2, code first, and use additional code and choose a supported path.",
+    "topic": "Coding guidelines",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-14"
+  },
+  {
+    "id": "fc-0107",
+    "front": "What is the first step in a ICD-10-CM conventions and instructional notes question?",
+    "back": "Identify the task, setting, and documented clue tied to diagnosis main term.",
+    "topic": "Coding guidelines",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-14"
+  },
+  {
+    "id": "fc-0108",
+    "front": "Which book should you open first for ICD-10-CM conventions and instructional notes?",
+    "back": "ICD-10-CM",
+    "topic": "Coding guidelines",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-14"
+  },
+  {
+    "id": "fc-0109",
+    "front": "What must you verify for ICD-10-CM conventions and instructional notes?",
+    "back": "Includes, Excludes, code-first, and additional-code notes",
+    "topic": "Coding guidelines",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-14"
+  },
+  {
+    "id": "fc-0110",
+    "front": "Name a trap in ICD-10-CM conventions and instructional notes.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Coding guidelines",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-14"
+  },
+  {
+    "id": "fc-0111",
+    "front": "Complete the memory cue for ICD-10-CM conventions and instructional notes: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Coding guidelines",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-14"
+  },
+  {
+    "id": "fc-0112",
+    "front": "In five seconds, name the main term for ICD-10-CM conventions and instructional notes.",
+    "back": "diagnosis main term",
+    "topic": "Coding guidelines",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-14"
+  },
+  {
+    "id": "fc-0113",
+    "front": "What is the core rule for Outpatient diagnosis rules?",
+    "back": "In outpatient coding, do not code a diagnosis documented as probable, suspected, questionable, or rule out; code the highest degree of certainty for that encounter.",
+    "topic": "ICD-10-CM",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-15"
+  },
+  {
+    "id": "fc-0114",
+    "front": "Why does Outpatient diagnosis rules matter?",
+    "back": "It helps you recognize confirmed diagnoses, signs, symptoms, uncertainty, and highest certainty and choose a supported path.",
+    "topic": "ICD-10-CM",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-15"
+  },
+  {
+    "id": "fc-0115",
+    "front": "What is the first step in a Outpatient diagnosis rules question?",
+    "back": "Identify the task, setting, and documented clue tied to documented symptom or confirmed diagnosis.",
+    "topic": "ICD-10-CM",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-15"
+  },
+  {
+    "id": "fc-0116",
+    "front": "Which book should you open first for Outpatient diagnosis rules?",
+    "back": "ICD-10-CM",
+    "topic": "ICD-10-CM",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-15"
+  },
+  {
+    "id": "fc-0117",
+    "front": "What must you verify for Outpatient diagnosis rules?",
+    "back": "outpatient guideline and encounter setting",
+    "topic": "ICD-10-CM",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-15"
+  },
+  {
+    "id": "fc-0118",
+    "front": "Name a trap in Outpatient diagnosis rules.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "ICD-10-CM",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-15"
+  },
+  {
+    "id": "fc-0119",
+    "front": "Complete the memory cue for Outpatient diagnosis rules: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "ICD-10-CM",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-15"
+  },
+  {
+    "id": "fc-0120",
+    "front": "In five seconds, name the main term for Outpatient diagnosis rules.",
+    "back": "documented symptom or confirmed diagnosis",
+    "topic": "ICD-10-CM",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-15"
+  },
+  {
+    "id": "fc-0121",
+    "front": "What is the core rule for Injuries, poisonings, adverse effects, and encounters?",
+    "back": "Distinguish poisoning, adverse effect, and underdosing before sequencing and verify the required seventh character.",
+    "topic": "ICD-10-CM",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-16"
+  },
+  {
+    "id": "fc-0122",
+    "front": "Why does Injuries, poisonings, adverse effects, and encounters matter?",
+    "back": "It helps you recognize intent, substance, injury site, encounter character, and external causes and choose a supported path.",
+    "topic": "ICD-10-CM",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-16"
+  },
+  {
+    "id": "fc-0123",
+    "front": "What is the first step in a Injuries, poisonings, adverse effects, and encounters question?",
+    "back": "Identify the task, setting, and documented clue tied to injury or substance.",
+    "topic": "ICD-10-CM",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-16"
+  },
+  {
+    "id": "fc-0124",
+    "front": "Which book should you open first for Injuries, poisonings, adverse effects, and encounters?",
+    "back": "ICD-10-CM",
+    "topic": "ICD-10-CM",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-16"
+  },
+  {
+    "id": "fc-0125",
+    "front": "What must you verify for Injuries, poisonings, adverse effects, and encounters?",
+    "back": "intent, encounter, and seventh-character instructions",
+    "topic": "ICD-10-CM",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-16"
+  },
+  {
+    "id": "fc-0126",
+    "front": "Name a trap in Injuries, poisonings, adverse effects, and encounters.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "ICD-10-CM",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-16"
+  },
+  {
+    "id": "fc-0127",
+    "front": "Complete the memory cue for Injuries, poisonings, adverse effects, and encounters: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "ICD-10-CM",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-16"
+  },
+  {
+    "id": "fc-0128",
+    "front": "In five seconds, name the main term for Injuries, poisonings, adverse effects, and encounters.",
+    "back": "injury or substance",
+    "topic": "ICD-10-CM",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-16"
+  },
+  {
+    "id": "fc-0129",
+    "front": "What is the core rule for Neoplasms, diabetes, and hypertension?",
+    "back": "Use the Index and chapter guidance to identify combination-code and manifestation relationships before adding separate codes.",
+    "topic": "ICD-10-CM",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-17"
+  },
+  {
+    "id": "fc-0130",
+    "front": "Why does Neoplasms, diabetes, and hypertension matter?",
+    "back": "It helps you recognize site, behavior, manifestations, combination codes, and causal links and choose a supported path.",
+    "topic": "ICD-10-CM",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-17"
+  },
+  {
+    "id": "fc-0131",
+    "front": "What is the first step in a Neoplasms, diabetes, and hypertension question?",
+    "back": "Identify the task, setting, and documented clue tied to neoplasm, diabetes, or hypertension.",
+    "topic": "ICD-10-CM",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-17"
+  },
+  {
+    "id": "fc-0132",
+    "front": "Which book should you open first for Neoplasms, diabetes, and hypertension?",
+    "back": "ICD-10-CM",
+    "topic": "ICD-10-CM",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-17"
+  },
+  {
+    "id": "fc-0133",
+    "front": "What must you verify for Neoplasms, diabetes, and hypertension?",
+    "back": "chapter-specific guidelines and combination-code notes",
+    "topic": "ICD-10-CM",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-17"
+  },
+  {
+    "id": "fc-0134",
+    "front": "Name a trap in Neoplasms, diabetes, and hypertension.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "ICD-10-CM",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-17"
+  },
+  {
+    "id": "fc-0135",
+    "front": "Complete the memory cue for Neoplasms, diabetes, and hypertension: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "ICD-10-CM",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-17"
+  },
+  {
+    "id": "fc-0136",
+    "front": "In five seconds, name the main term for Neoplasms, diabetes, and hypertension.",
+    "back": "neoplasm, diabetes, or hypertension",
+    "topic": "ICD-10-CM",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-17"
+  },
+  {
+    "id": "fc-0137",
+    "front": "What is the core rule for Pregnancy, infections, and Z codes?",
+    "back": "Pregnancy chapter priority and Z-code purpose require close attention to encounter context and documentation.",
+    "topic": "ICD-10-CM",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-18"
+  },
+  {
+    "id": "fc-0138",
+    "front": "Why does Pregnancy, infections, and Z codes matter?",
+    "back": "It helps you recognize trimester, weeks, organism, resistance, status, history, and screening and choose a supported path.",
+    "topic": "ICD-10-CM",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-18"
+  },
+  {
+    "id": "fc-0139",
+    "front": "What is the first step in a Pregnancy, infections, and Z codes question?",
+    "back": "Identify the task, setting, and documented clue tied to pregnancy condition, infection, or reason for encounter.",
+    "topic": "ICD-10-CM",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-18"
+  },
+  {
+    "id": "fc-0140",
+    "front": "Which book should you open first for Pregnancy, infections, and Z codes?",
+    "back": "ICD-10-CM",
+    "topic": "ICD-10-CM",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-18"
+  },
+  {
+    "id": "fc-0141",
+    "front": "What must you verify for Pregnancy, infections, and Z codes?",
+    "back": "chapter-specific sequencing and additional-code notes",
+    "topic": "ICD-10-CM",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-18"
+  },
+  {
+    "id": "fc-0142",
+    "front": "Name a trap in Pregnancy, infections, and Z codes.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "ICD-10-CM",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-18"
+  },
+  {
+    "id": "fc-0143",
+    "front": "Complete the memory cue for Pregnancy, infections, and Z codes: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "ICD-10-CM",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-18"
+  },
+  {
+    "id": "fc-0144",
+    "front": "In five seconds, name the main term for Pregnancy, infections, and Z codes.",
+    "back": "pregnancy condition, infection, or reason for encounter",
+    "topic": "ICD-10-CM",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-icd10-guidelines-fy2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-18"
+  },
+  {
+    "id": "fc-0145",
+    "front": "What is the core rule for CPT organization and Index navigation?",
+    "back": "Use the CPT Index to find a range, then verify the complete descriptor and nearby instructions in the main section.",
+    "topic": "CPT",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-19"
+  },
+  {
+    "id": "fc-0146",
+    "front": "Why does CPT organization and Index navigation matter?",
+    "back": "It helps you recognize sections, subsections, code ranges, main terms, and parenthetical instructions and choose a supported path.",
+    "topic": "CPT",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-19"
+  },
+  {
+    "id": "fc-0147",
+    "front": "What is the first step in a CPT organization and Index navigation question?",
+    "back": "Identify the task, setting, and documented clue tied to procedure main term.",
+    "topic": "CPT",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-19"
+  },
+  {
+    "id": "fc-0148",
+    "front": "Which book should you open first for CPT organization and Index navigation?",
+    "back": "CPT",
+    "topic": "CPT",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-19"
+  },
+  {
+    "id": "fc-0149",
+    "front": "What must you verify for CPT organization and Index navigation?",
+    "back": "section guidelines and parenthetical notes",
+    "topic": "CPT",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-19"
+  },
+  {
+    "id": "fc-0150",
+    "front": "Name a trap in CPT organization and Index navigation.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "CPT",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-19"
+  },
+  {
+    "id": "fc-0151",
+    "front": "Complete the memory cue for CPT organization and Index navigation: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "CPT",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-19"
+  },
+  {
+    "id": "fc-0152",
+    "front": "In five seconds, name the main term for CPT organization and Index navigation.",
+    "back": "procedure main term",
+    "topic": "CPT",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-19"
+  },
+  {
+    "id": "fc-0153",
+    "front": "What is the core rule for Surgery guidelines, packages, and bundling?",
+    "back": "A service is separately reported only when documentation and coding rules support separate reporting.",
+    "topic": "CPT",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-20"
+  },
+  {
+    "id": "fc-0154",
+    "front": "Why does Surgery guidelines, packages, and bundling matter?",
+    "back": "It helps you recognize global package, separate procedure, add-on codes, and bundled components and choose a supported path.",
+    "topic": "CPT",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-20"
+  },
+  {
+    "id": "fc-0155",
+    "front": "What is the first step in a Surgery guidelines, packages, and bundling question?",
+    "back": "Identify the task, setting, and documented clue tied to surgical procedure.",
+    "topic": "CPT",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-20"
+  },
+  {
+    "id": "fc-0156",
+    "front": "Which book should you open first for Surgery guidelines, packages, and bundling?",
+    "back": "CPT",
+    "topic": "CPT",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-20"
+  },
+  {
+    "id": "fc-0157",
+    "front": "What must you verify for Surgery guidelines, packages, and bundling?",
+    "back": "section guidelines, parentheticals, and NCCI policy",
+    "topic": "CPT",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-20"
+  },
+  {
+    "id": "fc-0158",
+    "front": "Name a trap in Surgery guidelines, packages, and bundling.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "CPT",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-20"
+  },
+  {
+    "id": "fc-0159",
+    "front": "Complete the memory cue for Surgery guidelines, packages, and bundling: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "CPT",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-20"
+  },
+  {
+    "id": "fc-0160",
+    "front": "In five seconds, name the main term for Surgery guidelines, packages, and bundling.",
+    "back": "surgical procedure",
+    "topic": "CPT",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-20"
+  },
+  {
+    "id": "fc-0161",
+    "front": "What is the core rule for Modifiers 25 and 59: different questions?",
+    "back": "Modifier 25 describes a significant, separately identifiable E/M service; modifier 59 addresses a distinct procedural service when supported.",
+    "topic": "Modifiers",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-21"
+  },
+  {
+    "id": "fc-0162",
+    "front": "Why does Modifiers 25 and 59: different questions matter?",
+    "back": "It helps you recognize separate E/M work and distinct procedural service and choose a supported path.",
+    "topic": "Modifiers",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-21"
+  },
+  {
+    "id": "fc-0163",
+    "front": "What is the first step in a Modifiers 25 and 59: different questions question?",
+    "back": "Identify the task, setting, and documented clue tied to E/M service or distinct procedure.",
+    "topic": "Modifiers",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-21"
+  },
+  {
+    "id": "fc-0164",
+    "front": "Which book should you open first for Modifiers 25 and 59: different questions?",
+    "back": "CPT",
+    "topic": "Modifiers",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-21"
+  },
+  {
+    "id": "fc-0165",
+    "front": "What must you verify for Modifiers 25 and 59: different questions?",
+    "back": "modifier definition, documentation, and edit context",
+    "topic": "Modifiers",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-21"
+  },
+  {
+    "id": "fc-0166",
+    "front": "Name a trap in Modifiers 25 and 59: different questions.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Modifiers",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-21"
+  },
+  {
+    "id": "fc-0167",
+    "front": "Complete the memory cue for Modifiers 25 and 59: different questions: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Modifiers",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-21"
+  },
+  {
+    "id": "fc-0168",
+    "front": "In five seconds, name the main term for Modifiers 25 and 59: different questions.",
+    "back": "E/M service or distinct procedure",
+    "topic": "Modifiers",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-21"
+  },
+  {
+    "id": "fc-0169",
+    "front": "What is the core rule for Procedure and component modifiers?",
+    "back": "Choose a modifier only after confirming the base code and the documented circumstance it communicates.",
+    "topic": "Modifiers",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-22"
+  },
+  {
+    "id": "fc-0170",
+    "front": "Why does Procedure and component modifiers matter?",
+    "back": "It helps you recognize bilateral, multiple, reduced, discontinued, repeat, professional, and technical services and choose a supported path.",
+    "topic": "Modifiers",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-22"
+  },
+  {
+    "id": "fc-0171",
+    "front": "What is the first step in a Procedure and component modifiers question?",
+    "back": "Identify the task, setting, and documented clue tied to procedure.",
+    "topic": "Modifiers",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-22"
+  },
+  {
+    "id": "fc-0172",
+    "front": "Which book should you open first for Procedure and component modifiers?",
+    "back": "CPT",
+    "topic": "Modifiers",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-22"
+  },
+  {
+    "id": "fc-0173",
+    "front": "What must you verify for Procedure and component modifiers?",
+    "back": "modifier appendix and payer edit context",
+    "topic": "Modifiers",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-22"
+  },
+  {
+    "id": "fc-0174",
+    "front": "Name a trap in Procedure and component modifiers.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Modifiers",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-22"
+  },
+  {
+    "id": "fc-0175",
+    "front": "Complete the memory cue for Procedure and component modifiers: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Modifiers",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-22"
+  },
+  {
+    "id": "fc-0176",
+    "front": "In five seconds, name the main term for Procedure and component modifiers.",
+    "back": "procedure",
+    "topic": "Modifiers",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-22"
+  },
+  {
+    "id": "fc-0177",
+    "front": "What is the core rule for HCPCS Level II map?",
+    "back": "HCPCS Level II reports many products and services not described by CPT, often with units and modifiers.",
+    "topic": "HCPCS Level II",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-23"
+  },
+  {
+    "id": "fc-0178",
+    "front": "Why does HCPCS Level II map matter?",
+    "back": "It helps you recognize supplies, drugs, DME, orthotics, prosthetics, ambulance, and temporary codes and choose a supported path.",
+    "topic": "HCPCS Level II",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-23"
+  },
+  {
+    "id": "fc-0179",
+    "front": "What is the first step in a HCPCS Level II map question?",
+    "back": "Identify the task, setting, and documented clue tied to supply, drug, equipment, or ambulance service.",
+    "topic": "HCPCS Level II",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-23"
+  },
+  {
+    "id": "fc-0180",
+    "front": "Which book should you open first for HCPCS Level II map?",
+    "back": "HCPCS Level II",
+    "topic": "HCPCS Level II",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-23"
+  },
+  {
+    "id": "fc-0181",
+    "front": "What must you verify for HCPCS Level II map?",
+    "back": "descriptor, units, modifiers, and payer policy",
+    "topic": "HCPCS Level II",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-23"
+  },
+  {
+    "id": "fc-0182",
+    "front": "Name a trap in HCPCS Level II map.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "HCPCS Level II",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-23"
+  },
+  {
+    "id": "fc-0183",
+    "front": "Complete the memory cue for HCPCS Level II map: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "HCPCS Level II",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-23"
+  },
+  {
+    "id": "fc-0184",
+    "front": "In five seconds, name the main term for HCPCS Level II map.",
+    "back": "supply, drug, equipment, or ambulance service",
+    "topic": "HCPCS Level II",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-23"
+  },
+  {
+    "id": "fc-0185",
+    "front": "What is the core rule for Drug dosage, units, route, and waste?",
+    "back": "Convert the documented dose into the code descriptor's unit and verify payer instructions for discarded drug reporting.",
+    "topic": "HCPCS Level II",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-24"
+  },
+  {
+    "id": "fc-0186",
+    "front": "Why does Drug dosage, units, route, and waste matter?",
+    "back": "It helps you recognize drug descriptor units, administered amount, route, discarded amount, and documentation and choose a supported path.",
+    "topic": "HCPCS Level II",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-24"
+  },
+  {
+    "id": "fc-0187",
+    "front": "What is the first step in a Drug dosage, units, route, and waste question?",
+    "back": "Identify the task, setting, and documented clue tied to drug name.",
+    "topic": "HCPCS Level II",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-24"
+  },
+  {
+    "id": "fc-0188",
+    "front": "Which book should you open first for Drug dosage, units, route, and waste?",
+    "back": "HCPCS Level II",
+    "topic": "HCPCS Level II",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-24"
+  },
+  {
+    "id": "fc-0189",
+    "front": "What must you verify for Drug dosage, units, route, and waste?",
+    "back": "descriptor unit, route, and waste policy",
+    "topic": "HCPCS Level II",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-24"
+  },
+  {
+    "id": "fc-0190",
+    "front": "Name a trap in Drug dosage, units, route, and waste.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "HCPCS Level II",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-24"
+  },
+  {
+    "id": "fc-0191",
+    "front": "Complete the memory cue for Drug dosage, units, route, and waste: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "HCPCS Level II",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-24"
+  },
+  {
+    "id": "fc-0192",
+    "front": "In five seconds, name the main term for Drug dosage, units, route, and waste.",
+    "back": "drug name",
+    "topic": "HCPCS Level II",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "cms-hcpcs-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-24"
+  },
+  {
+    "id": "fc-0193",
+    "front": "What is the core rule for E/M categories and patient status?",
+    "back": "Select the correct E/M category before evaluating level, MDM, or time.",
+    "topic": "Evaluation and Management",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-25"
+  },
+  {
+    "id": "fc-0194",
+    "front": "Why does E/M categories and patient status matter?",
+    "back": "It helps you recognize place of service, service type, new versus established, and preventive versus problem-oriented care and choose a supported path.",
+    "topic": "Evaluation and Management",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-25"
+  },
+  {
+    "id": "fc-0195",
+    "front": "What is the first step in a E/M categories and patient status question?",
+    "back": "Identify the task, setting, and documented clue tied to E/M service.",
+    "topic": "Evaluation and Management",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-25"
+  },
+  {
+    "id": "fc-0196",
+    "front": "Which book should you open first for E/M categories and patient status?",
+    "back": "CPT",
+    "topic": "Evaluation and Management",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-25"
+  },
+  {
+    "id": "fc-0197",
+    "front": "What must you verify for E/M categories and patient status?",
+    "back": "category guidelines and patient-status definition",
+    "topic": "Evaluation and Management",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-25"
+  },
+  {
+    "id": "fc-0198",
+    "front": "Name a trap in E/M categories and patient status.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Evaluation and Management",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-25"
+  },
+  {
+    "id": "fc-0199",
+    "front": "Complete the memory cue for E/M categories and patient status: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Evaluation and Management",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-25"
+  },
+  {
+    "id": "fc-0200",
+    "front": "In five seconds, name the main term for E/M categories and patient status.",
+    "back": "E/M service",
+    "topic": "Evaluation and Management",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-25"
+  },
+  {
+    "id": "fc-0201",
+    "front": "What is the core rule for E/M MDM and time?",
+    "back": "Use the current-year E/M guidelines for the selected category and do not mix MDM and time requirements.",
+    "topic": "Evaluation and Management",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-26"
+  },
+  {
+    "id": "fc-0202",
+    "front": "Why does E/M MDM and time matter?",
+    "back": "It helps you recognize problems, data, risk, total time, and documentation and choose a supported path.",
+    "topic": "Evaluation and Management",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-26"
+  },
+  {
+    "id": "fc-0203",
+    "front": "What is the first step in a E/M MDM and time question?",
+    "back": "Identify the task, setting, and documented clue tied to E/M service.",
+    "topic": "Evaluation and Management",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-26"
+  },
+  {
+    "id": "fc-0204",
+    "front": "Which book should you open first for E/M MDM and time?",
+    "back": "CPT",
+    "topic": "Evaluation and Management",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-26"
+  },
+  {
+    "id": "fc-0205",
+    "front": "What must you verify for E/M MDM and time?",
+    "back": "current-year MDM table or time instruction",
+    "topic": "Evaluation and Management",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-26"
+  },
+  {
+    "id": "fc-0206",
+    "front": "Name a trap in E/M MDM and time.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Evaluation and Management",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-26"
+  },
+  {
+    "id": "fc-0207",
+    "front": "Complete the memory cue for E/M MDM and time: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Evaluation and Management",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-26"
+  },
+  {
+    "id": "fc-0208",
+    "front": "In five seconds, name the main term for E/M MDM and time.",
+    "back": "E/M service",
+    "topic": "Evaluation and Management",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-26"
+  },
+  {
+    "id": "fc-0209",
+    "front": "What is the core rule for Anesthesia navigation and time?",
+    "back": "Locate anesthesia by procedure and site, then evaluate time and any separately supported status or circumstance reporting.",
+    "topic": "Anesthesia",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-27"
+  },
+  {
+    "id": "fc-0210",
+    "front": "Why does Anesthesia navigation and time matter?",
+    "back": "It helps you recognize anatomic site, procedure, anesthesia time, physical status, and qualifying circumstances and choose a supported path.",
+    "topic": "Anesthesia",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-27"
+  },
+  {
+    "id": "fc-0211",
+    "front": "What is the first step in a Anesthesia navigation and time question?",
+    "back": "Identify the task, setting, and documented clue tied to anesthesia for procedure.",
+    "topic": "Anesthesia",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-27"
+  },
+  {
+    "id": "fc-0212",
+    "front": "Which book should you open first for Anesthesia navigation and time?",
+    "back": "CPT",
+    "topic": "Anesthesia",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-27"
+  },
+  {
+    "id": "fc-0213",
+    "front": "What must you verify for Anesthesia navigation and time?",
+    "back": "anesthesia guidelines and payer unit rules",
+    "topic": "Anesthesia",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-27"
+  },
+  {
+    "id": "fc-0214",
+    "front": "Name a trap in Anesthesia navigation and time.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Anesthesia",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-27"
+  },
+  {
+    "id": "fc-0215",
+    "front": "Complete the memory cue for Anesthesia navigation and time: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Anesthesia",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-27"
+  },
+  {
+    "id": "fc-0216",
+    "front": "In five seconds, name the main term for Anesthesia navigation and time.",
+    "back": "anesthesia for procedure",
+    "topic": "Anesthesia",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-27"
+  },
+  {
+    "id": "fc-0217",
+    "front": "What is the core rule for Integumentary surgery decisions?",
+    "back": "Use documented measurements and the exact service performed; excision size and repair length answer different questions.",
+    "topic": "CPT 10000 series",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-28"
+  },
+  {
+    "id": "fc-0218",
+    "front": "Why does Integumentary surgery decisions matter?",
+    "back": "It helps you recognize lesion type, size, margins, wound depth, repair length, and repair complexity and choose a supported path.",
+    "topic": "CPT 10000 series",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-28"
+  },
+  {
+    "id": "fc-0219",
+    "front": "What is the first step in a Integumentary surgery decisions question?",
+    "back": "Identify the task, setting, and documented clue tied to excision, destruction, or repair.",
+    "topic": "CPT 10000 series",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-28"
+  },
+  {
+    "id": "fc-0220",
+    "front": "Which book should you open first for Integumentary surgery decisions?",
+    "back": "CPT",
+    "topic": "CPT 10000 series",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-28"
+  },
+  {
+    "id": "fc-0221",
+    "front": "What must you verify for Integumentary surgery decisions?",
+    "back": "measurement, bundling, and add-on instructions",
+    "topic": "CPT 10000 series",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-28"
+  },
+  {
+    "id": "fc-0222",
+    "front": "Name a trap in Integumentary surgery decisions.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "CPT 10000 series",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-28"
+  },
+  {
+    "id": "fc-0223",
+    "front": "Complete the memory cue for Integumentary surgery decisions: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "CPT 10000 series",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-28"
+  },
+  {
+    "id": "fc-0224",
+    "front": "In five seconds, name the main term for Integumentary surgery decisions.",
+    "back": "excision, destruction, or repair",
+    "topic": "CPT 10000 series",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-28"
+  },
+  {
+    "id": "fc-0225",
+    "front": "What is the core rule for Musculoskeletal surgery decisions?",
+    "back": "Match the exact bone or joint, treatment method, approach, and manipulation documented.",
+    "topic": "CPT 20000 series",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-29"
+  },
+  {
+    "id": "fc-0226",
+    "front": "Why does Musculoskeletal surgery decisions matter?",
+    "back": "It helps you recognize fracture treatment, open versus closed, manipulation, graft, implant, and laterality and choose a supported path.",
+    "topic": "CPT 20000 series",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-29"
+  },
+  {
+    "id": "fc-0227",
+    "front": "What is the first step in a Musculoskeletal surgery decisions question?",
+    "back": "Identify the task, setting, and documented clue tied to fracture treatment or joint procedure.",
+    "topic": "CPT 20000 series",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-29"
+  },
+  {
+    "id": "fc-0228",
+    "front": "Which book should you open first for Musculoskeletal surgery decisions?",
+    "back": "CPT",
+    "topic": "CPT 20000 series",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-29"
+  },
+  {
+    "id": "fc-0229",
+    "front": "What must you verify for Musculoskeletal surgery decisions?",
+    "back": "site, approach, manipulation, and add-on notes",
+    "topic": "CPT 20000 series",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-29"
+  },
+  {
+    "id": "fc-0230",
+    "front": "Name a trap in Musculoskeletal surgery decisions.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "CPT 20000 series",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-29"
+  },
+  {
+    "id": "fc-0231",
+    "front": "Complete the memory cue for Musculoskeletal surgery decisions: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "CPT 20000 series",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-29"
+  },
+  {
+    "id": "fc-0232",
+    "front": "In five seconds, name the main term for Musculoskeletal surgery decisions.",
+    "back": "fracture treatment or joint procedure",
+    "topic": "CPT 20000 series",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-29"
+  },
+  {
+    "id": "fc-0233",
+    "front": "What is the core rule for Respiratory surgery decisions?",
+    "back": "Identify the respiratory structure, approach, extent, and whether a diagnostic service is included in a therapeutic service.",
+    "topic": "CPT 30000 series",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-30"
+  },
+  {
+    "id": "fc-0234",
+    "front": "Why does Respiratory surgery decisions matter?",
+    "back": "It helps you recognize endoscopy, biopsy, excision, lobe, side, and diagnostic versus therapeutic work and choose a supported path.",
+    "topic": "CPT 30000 series",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-30"
+  },
+  {
+    "id": "fc-0235",
+    "front": "What is the first step in a Respiratory surgery decisions question?",
+    "back": "Identify the task, setting, and documented clue tied to airway or lung procedure.",
+    "topic": "CPT 30000 series",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-30"
+  },
+  {
+    "id": "fc-0236",
+    "front": "Which book should you open first for Respiratory surgery decisions?",
+    "back": "CPT",
+    "topic": "CPT 30000 series",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-30"
+  },
+  {
+    "id": "fc-0237",
+    "front": "What must you verify for Respiratory surgery decisions?",
+    "back": "endoscopy family and bundling notes",
+    "topic": "CPT 30000 series",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-30"
+  },
+  {
+    "id": "fc-0238",
+    "front": "Name a trap in Respiratory surgery decisions.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "CPT 30000 series",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-30"
+  },
+  {
+    "id": "fc-0239",
+    "front": "Complete the memory cue for Respiratory surgery decisions: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "CPT 30000 series",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-30"
+  },
+  {
+    "id": "fc-0240",
+    "front": "In five seconds, name the main term for Respiratory surgery decisions.",
+    "back": "airway or lung procedure",
+    "topic": "CPT 30000 series",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-30"
+  },
+  {
+    "id": "fc-0241",
+    "front": "What is the core rule for Cardiovascular and hemic surgery decisions?",
+    "back": "Trace access, route, destination, intervention, and separately reportable imaging before code selection.",
+    "topic": "CPT 30000 series",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-31"
+  },
+  {
+    "id": "fc-0242",
+    "front": "Why does Cardiovascular and hemic surgery decisions matter?",
+    "back": "It helps you recognize vessel, access, catheter path, intervention, imaging, graft, and lymphatic service and choose a supported path.",
+    "topic": "CPT 30000 series",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-31"
+  },
+  {
+    "id": "fc-0243",
+    "front": "What is the first step in a Cardiovascular and hemic surgery decisions question?",
+    "back": "Identify the task, setting, and documented clue tied to vascular intervention or lymphatic procedure.",
+    "topic": "CPT 30000 series",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-31"
+  },
+  {
+    "id": "fc-0244",
+    "front": "Which book should you open first for Cardiovascular and hemic surgery decisions?",
+    "back": "CPT",
+    "topic": "CPT 30000 series",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-31"
+  },
+  {
+    "id": "fc-0245",
+    "front": "What must you verify for Cardiovascular and hemic surgery decisions?",
+    "back": "catheter, imaging, hierarchy, and bundling instructions",
+    "topic": "CPT 30000 series",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-31"
+  },
+  {
+    "id": "fc-0246",
+    "front": "Name a trap in Cardiovascular and hemic surgery decisions.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "CPT 30000 series",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-31"
+  },
+  {
+    "id": "fc-0247",
+    "front": "Complete the memory cue for Cardiovascular and hemic surgery decisions: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "CPT 30000 series",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-31"
+  },
+  {
+    "id": "fc-0248",
+    "front": "In five seconds, name the main term for Cardiovascular and hemic surgery decisions.",
+    "back": "vascular intervention or lymphatic procedure",
+    "topic": "CPT 30000 series",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-31"
+  },
+  {
+    "id": "fc-0249",
+    "front": "What is the core rule for Digestive surgery decisions?",
+    "back": "Identify the furthest extent, exact organ segment, method, and bundled diagnostic work.",
+    "topic": "CPT 40000 series",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-32"
+  },
+  {
+    "id": "fc-0250",
+    "front": "Why does Digestive surgery decisions matter?",
+    "back": "It helps you recognize endoscopy extent, organ segment, biopsy, removal, approach, and multiple procedures and choose a supported path.",
+    "topic": "CPT 40000 series",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-32"
+  },
+  {
+    "id": "fc-0251",
+    "front": "What is the first step in a Digestive surgery decisions question?",
+    "back": "Identify the task, setting, and documented clue tied to digestive endoscopy or organ procedure.",
+    "topic": "CPT 40000 series",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-32"
+  },
+  {
+    "id": "fc-0252",
+    "front": "Which book should you open first for Digestive surgery decisions?",
+    "back": "CPT",
+    "topic": "CPT 40000 series",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-32"
+  },
+  {
+    "id": "fc-0253",
+    "front": "What must you verify for Digestive surgery decisions?",
+    "back": "endoscopy hierarchy and parenthetical notes",
+    "topic": "CPT 40000 series",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-32"
+  },
+  {
+    "id": "fc-0254",
+    "front": "Name a trap in Digestive surgery decisions.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "CPT 40000 series",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-32"
+  },
+  {
+    "id": "fc-0255",
+    "front": "Complete the memory cue for Digestive surgery decisions: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "CPT 40000 series",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-32"
+  },
+  {
+    "id": "fc-0256",
+    "front": "In five seconds, name the main term for Digestive surgery decisions.",
+    "back": "digestive endoscopy or organ procedure",
+    "topic": "CPT 40000 series",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-32"
+  },
+  {
+    "id": "fc-0257",
+    "front": "What is the core rule for Urinary and male genital surgery?",
+    "back": "Match the exact urinary or reproductive structure with the approach and service extent.",
+    "topic": "CPT 50000 series",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-33"
+  },
+  {
+    "id": "fc-0258",
+    "front": "Why does Urinary and male genital surgery matter?",
+    "back": "It helps you recognize kidney, ureter, bladder, prostate, approach, laterality, and device and choose a supported path.",
+    "topic": "CPT 50000 series",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-33"
+  },
+  {
+    "id": "fc-0259",
+    "front": "What is the first step in a Urinary and male genital surgery question?",
+    "back": "Identify the task, setting, and documented clue tied to urinary or male genital procedure.",
+    "topic": "CPT 50000 series",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-33"
+  },
+  {
+    "id": "fc-0260",
+    "front": "Which book should you open first for Urinary and male genital surgery?",
+    "back": "CPT",
+    "topic": "CPT 50000 series",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-33"
+  },
+  {
+    "id": "fc-0261",
+    "front": "What must you verify for Urinary and male genital surgery?",
+    "back": "site, approach, device, and bundled imaging",
+    "topic": "CPT 50000 series",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-33"
+  },
+  {
+    "id": "fc-0262",
+    "front": "Name a trap in Urinary and male genital surgery.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "CPT 50000 series",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-33"
+  },
+  {
+    "id": "fc-0263",
+    "front": "Complete the memory cue for Urinary and male genital surgery: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "CPT 50000 series",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-33"
+  },
+  {
+    "id": "fc-0264",
+    "front": "In five seconds, name the main term for Urinary and male genital surgery.",
+    "back": "urinary or male genital procedure",
+    "topic": "CPT 50000 series",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-33"
+  },
+  {
+    "id": "fc-0265",
+    "front": "What is the core rule for Female genital and maternity procedures?",
+    "back": "Separate gynecologic anatomy from maternity-service rules and identify global versus component reporting.",
+    "topic": "CPT 50000 series",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-34"
+  },
+  {
+    "id": "fc-0266",
+    "front": "Why does Female genital and maternity procedures matter?",
+    "back": "It helps you recognize uterus, cervix, adnexa, pregnancy care, delivery, and global maternity and choose a supported path.",
+    "topic": "CPT 50000 series",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-34"
+  },
+  {
+    "id": "fc-0267",
+    "front": "What is the first step in a Female genital and maternity procedures question?",
+    "back": "Identify the task, setting, and documented clue tied to female genital or maternity service.",
+    "topic": "CPT 50000 series",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-34"
+  },
+  {
+    "id": "fc-0268",
+    "front": "Which book should you open first for Female genital and maternity procedures?",
+    "back": "CPT",
+    "topic": "CPT 50000 series",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-34"
+  },
+  {
+    "id": "fc-0269",
+    "front": "What must you verify for Female genital and maternity procedures?",
+    "back": "global maternity and procedure instructions",
+    "topic": "CPT 50000 series",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-34"
+  },
+  {
+    "id": "fc-0270",
+    "front": "Name a trap in Female genital and maternity procedures.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "CPT 50000 series",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-34"
+  },
+  {
+    "id": "fc-0271",
+    "front": "Complete the memory cue for Female genital and maternity procedures: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "CPT 50000 series",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-34"
+  },
+  {
+    "id": "fc-0272",
+    "front": "In five seconds, name the main term for Female genital and maternity procedures.",
+    "back": "female genital or maternity service",
+    "topic": "CPT 50000 series",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-34"
+  },
+  {
+    "id": "fc-0273",
+    "front": "What is the core rule for Endocrine surgery decisions?",
+    "back": "Identify the gland, side, extent, approach, and whether the service is initial or repeat exploration.",
+    "topic": "CPT 60000 series",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-35"
+  },
+  {
+    "id": "fc-0274",
+    "front": "Why does Endocrine surgery decisions matter?",
+    "back": "It helps you recognize thyroid, parathyroid, adrenal, extent, approach, and re-exploration and choose a supported path.",
+    "topic": "CPT 60000 series",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-35"
+  },
+  {
+    "id": "fc-0275",
+    "front": "What is the first step in a Endocrine surgery decisions question?",
+    "back": "Identify the task, setting, and documented clue tied to gland procedure.",
+    "topic": "CPT 60000 series",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-35"
+  },
+  {
+    "id": "fc-0276",
+    "front": "Which book should you open first for Endocrine surgery decisions?",
+    "back": "CPT",
+    "topic": "CPT 60000 series",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-35"
+  },
+  {
+    "id": "fc-0277",
+    "front": "What must you verify for Endocrine surgery decisions?",
+    "back": "extent and re-exploration notes",
+    "topic": "CPT 60000 series",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-35"
+  },
+  {
+    "id": "fc-0278",
+    "front": "Name a trap in Endocrine surgery decisions.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "CPT 60000 series",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-35"
+  },
+  {
+    "id": "fc-0279",
+    "front": "Complete the memory cue for Endocrine surgery decisions: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "CPT 60000 series",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-35"
+  },
+  {
+    "id": "fc-0280",
+    "front": "In five seconds, name the main term for Endocrine surgery decisions.",
+    "back": "gland procedure",
+    "topic": "CPT 60000 series",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-35"
+  },
+  {
+    "id": "fc-0281",
+    "front": "What is the core rule for Nervous-system surgery decisions?",
+    "back": "Localize the nervous-system structure and distinguish decompression, destruction, repair, and implantation.",
+    "topic": "CPT 60000 series",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-36"
+  },
+  {
+    "id": "fc-0282",
+    "front": "Why does Nervous-system surgery decisions matter?",
+    "back": "It helps you recognize brain, spine, cord, nerve, decompression, repair, and approach and choose a supported path.",
+    "topic": "CPT 60000 series",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-36"
+  },
+  {
+    "id": "fc-0283",
+    "front": "What is the first step in a Nervous-system surgery decisions question?",
+    "back": "Identify the task, setting, and documented clue tied to nerve, spine, or brain procedure.",
+    "topic": "CPT 60000 series",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-36"
+  },
+  {
+    "id": "fc-0284",
+    "front": "Which book should you open first for Nervous-system surgery decisions?",
+    "back": "CPT",
+    "topic": "CPT 60000 series",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-36"
+  },
+  {
+    "id": "fc-0285",
+    "front": "What must you verify for Nervous-system surgery decisions?",
+    "back": "approach, levels, add-on, and bundling notes",
+    "topic": "CPT 60000 series",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-36"
+  },
+  {
+    "id": "fc-0286",
+    "front": "Name a trap in Nervous-system surgery decisions.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "CPT 60000 series",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-36"
+  },
+  {
+    "id": "fc-0287",
+    "front": "Complete the memory cue for Nervous-system surgery decisions: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "CPT 60000 series",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-36"
+  },
+  {
+    "id": "fc-0288",
+    "front": "In five seconds, name the main term for Nervous-system surgery decisions.",
+    "back": "nerve, spine, or brain procedure",
+    "topic": "CPT 60000 series",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-36"
+  },
+  {
+    "id": "fc-0289",
+    "front": "What is the core rule for Eye and ear procedure decisions?",
+    "back": "Identify the precise eye or ear structure, side, and whether the service is diagnostic or therapeutic.",
+    "topic": "CPT 60000 series",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-37"
+  },
+  {
+    "id": "fc-0290",
+    "front": "Why does Eye and ear procedure decisions matter?",
+    "back": "It helps you recognize ocular structure, eyelid, orbit, ear, laterality, diagnostic tests, and surgery and choose a supported path.",
+    "topic": "CPT 60000 series",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-37"
+  },
+  {
+    "id": "fc-0291",
+    "front": "What is the first step in a Eye and ear procedure decisions question?",
+    "back": "Identify the task, setting, and documented clue tied to eye or ear procedure.",
+    "topic": "CPT 60000 series",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-37"
+  },
+  {
+    "id": "fc-0292",
+    "front": "Which book should you open first for Eye and ear procedure decisions?",
+    "back": "CPT",
+    "topic": "CPT 60000 series",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-37"
+  },
+  {
+    "id": "fc-0293",
+    "front": "What must you verify for Eye and ear procedure decisions?",
+    "back": "laterality, component, and bundling notes",
+    "topic": "CPT 60000 series",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-37"
+  },
+  {
+    "id": "fc-0294",
+    "front": "Name a trap in Eye and ear procedure decisions.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "CPT 60000 series",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-37"
+  },
+  {
+    "id": "fc-0295",
+    "front": "Complete the memory cue for Eye and ear procedure decisions: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "CPT 60000 series",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-37"
+  },
+  {
+    "id": "fc-0296",
+    "front": "In five seconds, name the main term for Eye and ear procedure decisions.",
+    "back": "eye or ear procedure",
+    "topic": "CPT 60000 series",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-37"
+  },
+  {
+    "id": "fc-0297",
+    "front": "What is the core rule for Radiology services and components?",
+    "back": "Match modality, site, views, contrast, and documented professional or technical component.",
+    "topic": "Radiology",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-38"
+  },
+  {
+    "id": "fc-0298",
+    "front": "Why does Radiology services and components matter?",
+    "back": "It helps you recognize imaging modality, body area, views, contrast, guidance, supervision, interpretation, and components and choose a supported path.",
+    "topic": "Radiology",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-38"
+  },
+  {
+    "id": "fc-0299",
+    "front": "What is the first step in a Radiology services and components question?",
+    "back": "Identify the task, setting, and documented clue tied to imaging study.",
+    "topic": "Radiology",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-38"
+  },
+  {
+    "id": "fc-0300",
+    "front": "Which book should you open first for Radiology services and components?",
+    "back": "CPT",
+    "topic": "Radiology",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-38"
+  },
+  {
+    "id": "fc-0301",
+    "front": "What must you verify for Radiology services and components?",
+    "back": "contrast, guidance, view, and component notes",
+    "topic": "Radiology",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-38"
+  },
+  {
+    "id": "fc-0302",
+    "front": "Name a trap in Radiology services and components.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Radiology",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-38"
+  },
+  {
+    "id": "fc-0303",
+    "front": "Complete the memory cue for Radiology services and components: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Radiology",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-38"
+  },
+  {
+    "id": "fc-0304",
+    "front": "In five seconds, name the main term for Radiology services and components.",
+    "back": "imaging study",
+    "topic": "Radiology",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-38"
+  },
+  {
+    "id": "fc-0305",
+    "front": "What is the core rule for Pathology and laboratory logic?",
+    "back": "Confirm the ordered tests or specimen and avoid separately reporting components already represented by a panel.",
+    "topic": "Pathology and laboratory",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-39"
+  },
+  {
+    "id": "fc-0306",
+    "front": "Why does Pathology and laboratory logic matter?",
+    "back": "It helps you recognize panel, individual test, specimen, pathology level, drug testing, and repeat service and choose a supported path.",
+    "topic": "Pathology and laboratory",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-39"
+  },
+  {
+    "id": "fc-0307",
+    "front": "What is the first step in a Pathology and laboratory logic question?",
+    "back": "Identify the task, setting, and documented clue tied to test, panel, or specimen.",
+    "topic": "Pathology and laboratory",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-39"
+  },
+  {
+    "id": "fc-0308",
+    "front": "Which book should you open first for Pathology and laboratory logic?",
+    "back": "CPT",
+    "topic": "Pathology and laboratory",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-39"
+  },
+  {
+    "id": "fc-0309",
+    "front": "What must you verify for Pathology and laboratory logic?",
+    "back": "panel composition, specimen, and repeat-service rules",
+    "topic": "Pathology and laboratory",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-39"
+  },
+  {
+    "id": "fc-0310",
+    "front": "Name a trap in Pathology and laboratory logic.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Pathology and laboratory",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-39"
+  },
+  {
+    "id": "fc-0311",
+    "front": "Complete the memory cue for Pathology and laboratory logic: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Pathology and laboratory",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-39"
+  },
+  {
+    "id": "fc-0312",
+    "front": "In five seconds, name the main term for Pathology and laboratory logic.",
+    "back": "test, panel, or specimen",
+    "topic": "Pathology and laboratory",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-39"
+  },
+  {
+    "id": "fc-0313",
+    "front": "What is the core rule for Injections, infusions, and immunizations?",
+    "back": "Code the administration service using route, hierarchy, time, and sequence; the product may require separate reporting.",
+    "topic": "Medicine",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-40"
+  },
+  {
+    "id": "fc-0314",
+    "front": "Why does Injections, infusions, and immunizations matter?",
+    "back": "It helps you recognize substance, route, administration hierarchy, time, sequence, and counseling and choose a supported path.",
+    "topic": "Medicine",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-40"
+  },
+  {
+    "id": "fc-0315",
+    "front": "What is the first step in a Injections, infusions, and immunizations question?",
+    "back": "Identify the task, setting, and documented clue tied to administration service.",
+    "topic": "Medicine",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-40"
+  },
+  {
+    "id": "fc-0316",
+    "front": "Which book should you open first for Injections, infusions, and immunizations?",
+    "back": "CPT",
+    "topic": "Medicine",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-40"
+  },
+  {
+    "id": "fc-0317",
+    "front": "What must you verify for Injections, infusions, and immunizations?",
+    "back": "hierarchy, time, sequence, and product notes",
+    "topic": "Medicine",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-40"
+  },
+  {
+    "id": "fc-0318",
+    "front": "Name a trap in Injections, infusions, and immunizations.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Medicine",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-40"
+  },
+  {
+    "id": "fc-0319",
+    "front": "Complete the memory cue for Injections, infusions, and immunizations: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Medicine",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-40"
+  },
+  {
+    "id": "fc-0320",
+    "front": "In five seconds, name the main term for Injections, infusions, and immunizations.",
+    "back": "administration service",
+    "topic": "Medicine",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-40"
+  },
+  {
+    "id": "fc-0321",
+    "front": "What is the core rule for Medicine section specialty services?",
+    "back": "Start with the documented service family and verify supervision, time, components, and bundled work.",
+    "topic": "Medicine",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-41"
+  },
+  {
+    "id": "fc-0322",
+    "front": "Why does Medicine section specialty services matter?",
+    "back": "It helps you recognize psychiatry, dialysis, cardiovascular studies, pulmonary tests, neurology, therapy, and chiropractic and choose a supported path.",
+    "topic": "Medicine",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-41"
+  },
+  {
+    "id": "fc-0323",
+    "front": "What is the first step in a Medicine section specialty services question?",
+    "back": "Identify the task, setting, and documented clue tied to specialty medicine service.",
+    "topic": "Medicine",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-41"
+  },
+  {
+    "id": "fc-0324",
+    "front": "Which book should you open first for Medicine section specialty services?",
+    "back": "CPT",
+    "topic": "Medicine",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-41"
+  },
+  {
+    "id": "fc-0325",
+    "front": "What must you verify for Medicine section specialty services?",
+    "back": "family guidelines, time, components, and supervision",
+    "topic": "Medicine",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-41"
+  },
+  {
+    "id": "fc-0326",
+    "front": "Name a trap in Medicine section specialty services.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Medicine",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-41"
+  },
+  {
+    "id": "fc-0327",
+    "front": "Complete the memory cue for Medicine section specialty services: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Medicine",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-41"
+  },
+  {
+    "id": "fc-0328",
+    "front": "In five seconds, name the main term for Medicine section specialty services.",
+    "back": "specialty medicine service",
+    "topic": "Medicine",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-41"
+  },
+  {
+    "id": "fc-0329",
+    "front": "What is the core rule for Fraud, abuse, waste, and correction?",
+    "back": "Fraud involves intentional deception; abuse and waste can exist without that intent, but errors still require correction.",
+    "topic": "Compliance",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-42"
+  },
+  {
+    "id": "fc-0330",
+    "front": "Why does Fraud, abuse, waste, and correction matter?",
+    "back": "It helps you recognize intent, error, overpayment, upcoding, unbundling, audit, and correction and choose a supported path.",
+    "topic": "Compliance",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-42"
+  },
+  {
+    "id": "fc-0331",
+    "front": "What is the first step in a Fraud, abuse, waste, and correction question?",
+    "back": "Identify the task, setting, and documented clue tied to compliance concern.",
+    "topic": "Compliance",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-42"
+  },
+  {
+    "id": "fc-0332",
+    "front": "Which book should you open first for Fraud, abuse, waste, and correction?",
+    "back": "None",
+    "topic": "Compliance",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-42"
+  },
+  {
+    "id": "fc-0333",
+    "front": "What must you verify for Fraud, abuse, waste, and correction?",
+    "back": "OIG guidance, payer policy, and correction process",
+    "topic": "Compliance",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-42"
+  },
+  {
+    "id": "fc-0334",
+    "front": "Name a trap in Fraud, abuse, waste, and correction.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Compliance",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-42"
+  },
+  {
+    "id": "fc-0335",
+    "front": "Complete the memory cue for Fraud, abuse, waste, and correction: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Compliance",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-42"
+  },
+  {
+    "id": "fc-0336",
+    "front": "In five seconds, name the main term for Fraud, abuse, waste, and correction.",
+    "back": "compliance concern",
+    "topic": "Compliance",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-42"
+  },
+  {
+    "id": "fc-0337",
+    "front": "What is the core rule for Medical necessity and payer policy?",
+    "back": "A valid code does not by itself establish coverage or medical necessity; check the applicable payer policy.",
+    "topic": "Compliance",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-43"
+  },
+  {
+    "id": "fc-0338",
+    "front": "Why does Medical necessity and payer policy matter?",
+    "back": "It helps you recognize documentation support, NCD, LCD, ABN, NCCI, and payer-specific policy and choose a supported path.",
+    "topic": "Compliance",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-43"
+  },
+  {
+    "id": "fc-0339",
+    "front": "What is the first step in a Medical necessity and payer policy question?",
+    "back": "Identify the task, setting, and documented clue tied to service and diagnosis.",
+    "topic": "Compliance",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-43"
+  },
+  {
+    "id": "fc-0340",
+    "front": "Which book should you open first for Medical necessity and payer policy?",
+    "back": "All three codebooks",
+    "topic": "Compliance",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-43"
+  },
+  {
+    "id": "fc-0341",
+    "front": "What must you verify for Medical necessity and payer policy?",
+    "back": "NCD, LCD, NCCI, and payer policy",
+    "topic": "Compliance",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-43"
+  },
+  {
+    "id": "fc-0342",
+    "front": "Name a trap in Medical necessity and payer policy.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Compliance",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-43"
+  },
+  {
+    "id": "fc-0343",
+    "front": "Complete the memory cue for Medical necessity and payer policy: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Compliance",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-43"
+  },
+  {
+    "id": "fc-0344",
+    "front": "In five seconds, name the main term for Medical necessity and payer policy.",
+    "back": "service and diagnosis",
+    "topic": "Compliance",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "oig-gcpg",
+      "cms-ncci-2026",
+      "aapc-cpc-exam-2026"
+    ],
+    "relatedLesson": "lesson-43"
+  },
+  {
+    "id": "fc-0345",
+    "front": "What is the core rule for Set up and navigate codebooks?",
+    "back": "Use a consistent, uncluttered system that helps you reach sections and instructions without adding prohibited study content.",
+    "topic": "Codebook navigation",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-44"
+  },
+  {
+    "id": "fc-0346",
+    "front": "Why does Set up and navigate codebooks matter?",
+    "back": "It helps you recognize tabs, highlights, brief notes, section maps, and timed retrieval and choose a supported path.",
+    "topic": "Codebook navigation",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-44"
+  },
+  {
+    "id": "fc-0347",
+    "front": "What is the first step in a Set up and navigate codebooks question?",
+    "back": "Identify the task, setting, and documented clue tied to codebook section.",
+    "topic": "Codebook navigation",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-44"
+  },
+  {
+    "id": "fc-0348",
+    "front": "Which book should you open first for Set up and navigate codebooks?",
+    "back": "All three codebooks",
+    "topic": "Codebook navigation",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-44"
+  },
+  {
+    "id": "fc-0349",
+    "front": "What must you verify for Set up and navigate codebooks?",
+    "back": "current AAPC tabbing and note rules",
+    "topic": "Codebook navigation",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-44"
+  },
+  {
+    "id": "fc-0350",
+    "front": "Name a trap in Set up and navigate codebooks.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Codebook navigation",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-44"
+  },
+  {
+    "id": "fc-0351",
+    "front": "Complete the memory cue for Set up and navigate codebooks: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Codebook navigation",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-44"
+  },
+  {
+    "id": "fc-0352",
+    "front": "In five seconds, name the main term for Set up and navigate codebooks.",
+    "back": "codebook section",
+    "topic": "Codebook navigation",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-44"
+  },
+  {
+    "id": "fc-0353",
+    "front": "What is the core rule for Case coding: connect the record?",
+    "back": "Deconstruct a case into setting, reason, diagnoses, procedures, supplies, and rule checks before choosing the final combination.",
+    "topic": "Cases",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-45"
+  },
+  {
+    "id": "fc-0354",
+    "front": "Why does Case coding: connect the record matter?",
+    "back": "It helps you recognize setting, diagnoses, procedures, supplies, documentation, and sequencing and choose a supported path.",
+    "topic": "Cases",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-45"
+  },
+  {
+    "id": "fc-0355",
+    "front": "What is the first step in a Case coding: connect the record question?",
+    "back": "Identify the task, setting, and documented clue tied to documented condition and procedure.",
+    "topic": "Cases",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-45"
+  },
+  {
+    "id": "fc-0356",
+    "front": "Which book should you open first for Case coding: connect the record?",
+    "back": "All three codebooks",
+    "topic": "Cases",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-45"
+  },
+  {
+    "id": "fc-0357",
+    "front": "What must you verify for Case coding: connect the record?",
+    "back": "all relevant guidelines and notes",
+    "topic": "Cases",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-45"
+  },
+  {
+    "id": "fc-0358",
+    "front": "Name a trap in Case coding: connect the record.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Cases",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-45"
+  },
+  {
+    "id": "fc-0359",
+    "front": "Complete the memory cue for Case coding: connect the record: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Cases",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-45"
+  },
+  {
+    "id": "fc-0360",
+    "front": "In five seconds, name the main term for Case coding: connect the record.",
+    "back": "documented condition and procedure",
+    "topic": "Cases",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-45"
+  },
+  {
+    "id": "fc-0361",
+    "front": "What is the core rule for Time management and answer elimination?",
+    "back": "Protect time by answering clear items first, flagging deliberate choices, and making an evidence-based selection for every question.",
+    "topic": "Exam strategy",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-46"
+  },
+  {
+    "id": "fc-0362",
+    "front": "Why does Time management and answer elimination matter?",
+    "back": "It helps you recognize 2.4-minute average, flags, elimination, confidence, and review and choose a supported path.",
+    "topic": "Exam strategy",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-46"
+  },
+  {
+    "id": "fc-0363",
+    "front": "What is the first step in a Time management and answer elimination question?",
+    "back": "Identify the task, setting, and documented clue tied to question task.",
+    "topic": "Exam strategy",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-46"
+  },
+  {
+    "id": "fc-0364",
+    "front": "Which book should you open first for Time management and answer elimination?",
+    "back": "All three codebooks",
+    "topic": "Exam strategy",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-46"
+  },
+  {
+    "id": "fc-0365",
+    "front": "What must you verify for Time management and answer elimination?",
+    "back": "book clue and remaining time",
+    "topic": "Exam strategy",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-46"
+  },
+  {
+    "id": "fc-0366",
+    "front": "Name a trap in Time management and answer elimination.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Exam strategy",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-46"
+  },
+  {
+    "id": "fc-0367",
+    "front": "Complete the memory cue for Time management and answer elimination: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Exam strategy",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-46"
+  },
+  {
+    "id": "fc-0368",
+    "front": "In five seconds, name the main term for Time management and answer elimination.",
+    "back": "question task",
+    "topic": "Exam strategy",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-46"
+  },
+  {
+    "id": "fc-0369",
+    "front": "What is the core rule for Repair recurring coding errors?",
+    "back": "Name the reason for an error, assign targeted practice, and retest with a fresh scenario.",
+    "topic": "Remediation",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-47"
+  },
+  {
+    "id": "fc-0370",
+    "front": "Why does Repair recurring coding errors matter?",
+    "back": "It helps you recognize error category, missed clue, main term, note, anatomy, modifier, and time pressure and choose a supported path.",
+    "topic": "Remediation",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-47"
+  },
+  {
+    "id": "fc-0371",
+    "front": "What is the first step in a Repair recurring coding errors question?",
+    "back": "Identify the task, setting, and documented clue tied to missed concept.",
+    "topic": "Remediation",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-47"
+  },
+  {
+    "id": "fc-0372",
+    "front": "Which book should you open first for Repair recurring coding errors?",
+    "back": "All three codebooks",
+    "topic": "Remediation",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-47"
+  },
+  {
+    "id": "fc-0373",
+    "front": "What must you verify for Repair recurring coding errors?",
+    "back": "specific correction step",
+    "topic": "Remediation",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-47"
+  },
+  {
+    "id": "fc-0374",
+    "front": "Name a trap in Repair recurring coding errors.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Remediation",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-47"
+  },
+  {
+    "id": "fc-0375",
+    "front": "Complete the memory cue for Repair recurring coding errors: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Remediation",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-47"
+  },
+  {
+    "id": "fc-0376",
+    "front": "In five seconds, name the main term for Repair recurring coding errors.",
+    "back": "missed concept",
+    "topic": "Remediation",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-47"
+  },
+  {
+    "id": "fc-0377",
+    "front": "What is the core rule for Final readiness and exam-day plan?",
+    "back": "Readiness depends on repeated mixed and timed performance across all domains, not lesson completion alone.",
+    "topic": "Readiness",
+    "category": "Plain meaning",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-48"
+  },
+  {
+    "id": "fc-0378",
+    "front": "Why does Final readiness and exam-day plan matter?",
+    "back": "It helps you recognize coverage, accuracy, speed, consistency, sleep, materials, and calm review and choose a supported path.",
+    "topic": "Readiness",
+    "category": "Why it matters",
+    "difficulty": 1,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-48"
+  },
+  {
+    "id": "fc-0379",
+    "front": "What is the first step in a Final readiness and exam-day plan question?",
+    "back": "Identify the task, setting, and documented clue tied to weakest remaining domain.",
+    "topic": "Readiness",
+    "category": "First step",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-48"
+  },
+  {
+    "id": "fc-0380",
+    "front": "Which book should you open first for Final readiness and exam-day plan?",
+    "back": "All three codebooks",
+    "topic": "Readiness",
+    "category": "Book choice",
+    "difficulty": 2,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-48"
+  },
+  {
+    "id": "fc-0381",
+    "front": "What must you verify for Final readiness and exam-day plan?",
+    "back": "readiness gates and official exam policy",
+    "topic": "Readiness",
+    "category": "Verification",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-48"
+  },
+  {
+    "id": "fc-0382",
+    "front": "Name a trap in Final readiness and exam-day plan.",
+    "back": "Stopping at an index or assuming undocumented specificity.",
+    "topic": "Readiness",
+    "category": "Common trap",
+    "difficulty": 3,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-48"
+  },
+  {
+    "id": "fc-0383",
+    "front": "Complete the memory cue for Final readiness and exam-day plan: What? Where? How?",
+    "back": "How much? Which rule? Then verify.",
+    "topic": "Readiness",
+    "category": "Memory check",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-48"
+  },
+  {
+    "id": "fc-0384",
+    "front": "In five seconds, name the main term for Final readiness and exam-day plan.",
+    "back": "weakest remaining domain",
+    "topic": "Readiness",
+    "category": "Fast recall",
+    "difficulty": 4,
+    "sourceIds": [
+      "aapc-cpc-exam-2026",
+      "cms-ncci-2026"
+    ],
+    "relatedLesson": "lesson-48"
+  }
+]

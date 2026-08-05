@@ -1,0 +1,159 @@
+{
+  "examName": {
+    "value": "Certified Professional Coder (CPC) examination",
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - Taking the CPC Exam",
+    "sourceUrl": "https://www.aapc.com/certifications/cpc/taking-the-cpc-exam",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "AAPC is the credentialing organization. CPC Academy is independent."
+  },
+  "questionCount": {
+    "value": 100,
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - Taking the CPC Exam",
+    "sourceUrl": "https://www.aapc.com/certifications/cpc/taking-the-cpc-exam",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "Multiple-choice questions, including 10 case questions."
+  },
+  "durationMinutes": {
+    "value": 240,
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - Taking the CPC Exam",
+    "sourceUrl": "https://www.aapc.com/certifications/cpc/taking-the-cpc-exam",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "One sitting; approximately 2.4 minutes per question."
+  },
+  "passingScorePercent": {
+    "value": 70,
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - CPC passing score",
+    "sourceUrl": "https://www.aapc.com/support/certification-exams/what-score-do-i-need-to-pass-the-cpc-exam",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "At least 70 of 100 questions."
+  },
+  "testingFormats": {
+    "value": ["Live remote proctored electronic exam", "Electronic exam at a testing center"],
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - Taking the CPC Exam",
+    "sourceUrl": "https://www.aapc.com/certifications/cpc/taking-the-cpc-exam",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "Format availability can vary by location."
+  },
+  "permittedCodebooks": {
+    "value": ["AMA CPT Professional Edition", "ICD-10-CM from any publisher", "HCPCS Level II from any publisher"],
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - Taking the CPC Exam",
+    "sourceUrl": "https://www.aapc.com/certifications/cpc/taking-the-cpc-exam",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "One copy of each. Current or preceding year may be used; current year is strongly recommended. Books older than one year and upcoming-year books are not allowed. Electronic platform books may be available."
+  },
+  "calculatorRule": {
+    "value": "The electronic testing platform provides an online calculator; physical calculators are not permitted for current electronic CPC testing.",
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - Taking the CPC Exam",
+    "sourceUrl": "https://www.aapc.com/certifications/cpc/taking-the-cpc-exam",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "Older paper-exam instructions may state a different rule and are historical."
+  },
+  "annotationRule": {
+    "value": "Brief handwritten notes related to day-to-day coding are allowed in print codebooks. Long passages, study-guide or exam questions, and material printed over book pages are prohibited.",
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - Taking the CPC Exam",
+    "sourceUrl": "https://www.aapc.com/certifications/cpc/taking-the-cpc-exam",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "Verify again shortly before the scheduled exam."
+  },
+  "tabbingRule": {
+    "value": "Tabs may be inserted, taped, pasted, glued, or stapled when their purpose is to earmark a page with words or numbers, not to add supplemental information.",
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - Taking the CPC Exam",
+    "sourceUrl": "https://www.aapc.com/certifications/cpc/taking-the-cpc-exam",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "Keep tabs concise and functional."
+  },
+  "identificationRule": {
+    "value": "A valid government-issued photo ID is required; first and last names must exactly match the exam confirmation. Temporary, paper, copied, or digital IDs are not permitted except location-specific rules published by AAPC.",
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - Exam registration prerequisites",
+    "sourceUrl": "https://www.aapc.com/support/certification-exams/what-are-the-exam-registration-prerequisites",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "Testing-center rules for India have a specific DigiLocker process."
+  },
+  "remoteRequirements": {
+    "value": "Current membership, valid voucher, approved ID, closed private room with covered windows, successful system check, compatible computer, at least 5 Mbps upload/download, external 720p webcam, speakers, microphone, and required secure browser.",
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - Live remote proctored requirements",
+    "sourceUrl": "https://www.aapc.com/support/electronic-exams/what-are-the-requirements-for-taking-a-live-remote-proctored-lrp-exam",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "A built-in webcam and external monitor are not permitted. AAPC recommends 1080p and 10 Mbps."
+  },
+  "testingCenterRequirements": {
+    "value": "Current membership, valid voucher, testing-center appointment, matching government-issued photo ID, admission ticket where required, and approved codebooks. The center supplies the computer and proctor.",
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - Testing center requirements",
+    "sourceUrl": "https://www.aapc.com/support/testing-center-electronic-exams/what-are-the-requirements-for-taking-an-electronic-exam-at-a-testing-center",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "Local and international requirements can differ."
+  },
+  "breakPolicy": {
+    "value": "Short breaks are allowed when coordinated with the proctor, but the exam timer does not pause. Remote candidates repeat the security and room scan after returning.",
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - Live remote proctored break policy",
+    "sourceUrl": "https://www.aapc.com/support/live-remote-proctored-exams/can-i-take-a-break-during-the-exam",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "Plan breaks carefully because they consume exam time."
+  },
+  "rescheduleCancellation": {
+    "value": "Remote exams may be changed without a fee more than 48 hours before the start. Testing-center exams have no fee more than 10 days before, a $25 fee from 9 to 2 days before, and cannot be changed less than 2 days before. No-shows forfeit the voucher or an available attempt.",
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - Reschedule or cancel an exam",
+    "sourceUrl": "https://www.aapc.com/certifications/exams/reschedule-or-cancel-an-exam",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "Fees and windows can change; verify when scheduling."
+  },
+  "retakeRule": {
+    "value": "One- and two-attempt purchases are offered. If a two-attempt purchase is used and the first attempt is not passed, the second voucher becomes available after results release; only one attempt can be scheduled at a time.",
+    "effectiveYear": 2026,
+    "dateVerified": "2026-08-05",
+    "officialSourceName": "AAPC - How do I schedule my exam?",
+    "sourceUrl": "https://www.aapc.com/support/live-remote-proctored-exams/how-do-i-schedule-my-exam",
+    "lastReviewedDate": "2026-08-05",
+    "notes": "Unused second attempts are not transferable after a passing result. Verify voucher expiration in the candidate account."
+  },
+  "domains": [
+    {"name":"Medical terminology","questions":4},
+    {"name":"Anatomy","questions":4},
+    {"name":"Compliance and regulatory","questions":3},
+    {"name":"Coding guidelines","questions":7},
+    {"name":"ICD-10-CM","questions":5},
+    {"name":"HCPCS Level II","questions":3},
+    {"name":"CPT 10000 series","questions":6},
+    {"name":"CPT 20000 series","questions":6},
+    {"name":"CPT 30000 series","questions":6},
+    {"name":"CPT 40000 series","questions":6},
+    {"name":"CPT 50000 series","questions":6},
+    {"name":"CPT 60000 series","questions":6},
+    {"name":"Radiology","questions":6},
+    {"name":"Pathology and laboratory","questions":6},
+    {"name":"Medicine","questions":6},
+    {"name":"Evaluation and Management","questions":6},
+    {"name":"Anesthesia","questions":4},
+    {"name":"Cases","questions":10}
+  ],
+  "lastVerified": "2026-08-05",
+  "reviewReminder": "Verify all policies directly with AAPC before scheduling and again within seven days of the examination."
+}

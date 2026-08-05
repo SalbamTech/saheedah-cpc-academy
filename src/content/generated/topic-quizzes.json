@@ -1,0 +1,477 @@
+[
+  {
+    "id": "topic-quiz-1",
+    "title": "How healthcare becomes a coded claim quiz",
+    "questionIds": [
+      "q-0001",
+      "q-0002",
+      "q-0003",
+      "q-0004",
+      "q-0005",
+      "q-0006",
+      "q-0007",
+      "q-0008",
+      "q-0009",
+      "q-0010",
+      "q-0011",
+      "q-0012"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-2",
+    "title": "Read a coding question without getting lost quiz",
+    "questionIds": [
+      "q-0034",
+      "q-0035",
+      "q-0036",
+      "q-0037",
+      "q-0038",
+      "q-0039",
+      "q-0040",
+      "q-0041",
+      "q-0042",
+      "q-0043",
+      "q-0044",
+      "q-0045"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-3",
+    "title": "Documentation, ethics, and coder boundaries quiz",
+    "questionIds": [
+      "q-0067",
+      "q-0068",
+      "q-0069",
+      "q-0070",
+      "q-0071",
+      "q-0072",
+      "q-0073",
+      "q-0074",
+      "q-0075",
+      "q-0076",
+      "q-0077",
+      "q-0078"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-4",
+    "title": "Build medical words from roots and combining forms quiz",
+    "questionIds": [
+      "q-0100",
+      "q-0101",
+      "q-0102",
+      "q-0103",
+      "q-0104",
+      "q-0105",
+      "q-0106",
+      "q-0107",
+      "q-0108",
+      "q-0109",
+      "q-0110",
+      "q-0111"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-5",
+    "title": "Prefixes, suffixes, and procedure language quiz",
+    "questionIds": [
+      "q-0133",
+      "q-0134",
+      "q-0135",
+      "q-0136",
+      "q-0137",
+      "q-0138",
+      "q-0139",
+      "q-0140",
+      "q-0141",
+      "q-0142",
+      "q-0143",
+      "q-0144"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-6",
+    "title": "Direction, planes, cavities, and abbreviations quiz",
+    "questionIds": [
+      "q-0166",
+      "q-0167",
+      "q-0168",
+      "q-0169",
+      "q-0170",
+      "q-0171",
+      "q-0172",
+      "q-0173",
+      "q-0174",
+      "q-0175",
+      "q-0176",
+      "q-0177"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-7",
+    "title": "Integumentary anatomy for coders quiz",
+    "questionIds": [
+      "q-0199",
+      "q-0200",
+      "q-0201",
+      "q-0202",
+      "q-0203",
+      "q-0204",
+      "q-0205",
+      "q-0206",
+      "q-0207",
+      "q-0208",
+      "q-0209",
+      "q-0210"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-8",
+    "title": "Musculoskeletal anatomy for coders quiz",
+    "questionIds": [
+      "q-0232",
+      "q-0233",
+      "q-0234",
+      "q-0235",
+      "q-0236",
+      "q-0237",
+      "q-0238",
+      "q-0239",
+      "q-0240",
+      "q-0241",
+      "q-0242",
+      "q-0243"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-9",
+    "title": "Cardiovascular and respiratory anatomy quiz",
+    "questionIds": [
+      "q-0265",
+      "q-0266",
+      "q-0267",
+      "q-0268",
+      "q-0269",
+      "q-0270",
+      "q-0271",
+      "q-0272",
+      "q-0273",
+      "q-0274",
+      "q-0275",
+      "q-0276"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-10",
+    "title": "Digestive, urinary, and reproductive anatomy quiz",
+    "questionIds": [
+      "q-0298",
+      "q-0299",
+      "q-0300",
+      "q-0301",
+      "q-0302",
+      "q-0303",
+      "q-0304",
+      "q-0305",
+      "q-0306",
+      "q-0307",
+      "q-0308",
+      "q-0309"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-11",
+    "title": "Nervous, endocrine, eye, and ear anatomy quiz",
+    "questionIds": [
+      "q-0331",
+      "q-0332",
+      "q-0333",
+      "q-0334",
+      "q-0335",
+      "q-0336",
+      "q-0337",
+      "q-0338",
+      "q-0339",
+      "q-0340",
+      "q-0341",
+      "q-0342"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-12",
+    "title": "Blood, lymphatic, and immune foundations quiz",
+    "questionIds": [
+      "q-0364",
+      "q-0365",
+      "q-0366",
+      "q-0367",
+      "q-0368",
+      "q-0369",
+      "q-0370",
+      "q-0371",
+      "q-0372",
+      "q-0373",
+      "q-0374",
+      "q-0375"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-13",
+    "title": "ICD-10-CM structure: Index to Tabular quiz",
+    "questionIds": [
+      "q-0397",
+      "q-0398",
+      "q-0399",
+      "q-0400",
+      "q-0401",
+      "q-0402",
+      "q-0403",
+      "q-0404",
+      "q-0405",
+      "q-0406",
+      "q-0407",
+      "q-0408"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-14",
+    "title": "ICD-10-CM conventions and instructional notes quiz",
+    "questionIds": [
+      "q-0430",
+      "q-0431",
+      "q-0432",
+      "q-0433",
+      "q-0434",
+      "q-0435",
+      "q-0436",
+      "q-0437",
+      "q-0438",
+      "q-0439",
+      "q-0440",
+      "q-0441"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-15",
+    "title": "Outpatient diagnosis rules quiz",
+    "questionIds": [
+      "q-0463",
+      "q-0464",
+      "q-0465",
+      "q-0466",
+      "q-0467",
+      "q-0468",
+      "q-0469",
+      "q-0470",
+      "q-0471",
+      "q-0472",
+      "q-0473",
+      "q-0474"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-16",
+    "title": "Injuries, poisonings, adverse effects, and encounters quiz",
+    "questionIds": [
+      "q-0496",
+      "q-0497",
+      "q-0498",
+      "q-0499",
+      "q-0500",
+      "q-0501",
+      "q-0502",
+      "q-0503",
+      "q-0504",
+      "q-0505",
+      "q-0506",
+      "q-0507"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-17",
+    "title": "Neoplasms, diabetes, and hypertension quiz",
+    "questionIds": [
+      "q-0529",
+      "q-0530",
+      "q-0531",
+      "q-0532",
+      "q-0533",
+      "q-0534",
+      "q-0535",
+      "q-0536",
+      "q-0537",
+      "q-0538",
+      "q-0539",
+      "q-0540"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-18",
+    "title": "Pregnancy, infections, and Z codes quiz",
+    "questionIds": [
+      "q-0562",
+      "q-0563",
+      "q-0564",
+      "q-0565",
+      "q-0566",
+      "q-0567",
+      "q-0568",
+      "q-0569",
+      "q-0570",
+      "q-0571",
+      "q-0572",
+      "q-0573"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-19",
+    "title": "CPT organization and Index navigation quiz",
+    "questionIds": [
+      "q-0595",
+      "q-0596",
+      "q-0597",
+      "q-0598",
+      "q-0599",
+      "q-0600",
+      "q-0601",
+      "q-0602",
+      "q-0603",
+      "q-0604",
+      "q-0605",
+      "q-0606"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-20",
+    "title": "Surgery guidelines, packages, and bundling quiz",
+    "questionIds": [
+      "q-0628",
+      "q-0629",
+      "q-0630",
+      "q-0631",
+      "q-0632",
+      "q-0633",
+      "q-0634",
+      "q-0635",
+      "q-0636",
+      "q-0637",
+      "q-0638",
+      "q-0639"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-21",
+    "title": "Modifiers 25 and 59: different questions quiz",
+    "questionIds": [
+      "q-0661",
+      "q-0662",
+      "q-0663",
+      "q-0664",
+      "q-0665",
+      "q-0666",
+      "q-0667",
+      "q-0668",
+      "q-0669",
+      "q-0670",
+      "q-0671",
+      "q-0672"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-22",
+    "title": "Procedure and component modifiers quiz",
+    "questionIds": [
+      "q-0694",
+      "q-0695",
+      "q-0696",
+      "q-0697",
+      "q-0698",
+      "q-0699",
+      "q-0700",
+      "q-0701",
+      "q-0702",
+      "q-0703",
+      "q-0704",
+      "q-0705"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-23",
+    "title": "HCPCS Level II map quiz",
+    "questionIds": [
+      "q-0727",
+      "q-0728",
+      "q-0729",
+      "q-0730",
+      "q-0731",
+      "q-0732",
+      "q-0733",
+      "q-0734",
+      "q-0735",
+      "q-0736",
+      "q-0737",
+      "q-0738"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-24",
+    "title": "Drug dosage, units, route, and waste quiz",
+    "questionIds": [
+      "q-0760",
+      "q-0761",
+      "q-0762",
+      "q-0763",
+      "q-0764",
+      "q-0765",
+      "q-0766",
+      "q-0767",
+      "q-0768",
+      "q-0769",
+      "q-0770",
+      "q-0771"
+    ],
+    "timeMinutes": 24
+  },
+  {
+    "id": "topic-quiz-25",
+    "title": "E/M categories and patient status quiz",
+    "questionIds": [
+      "q-0793",
+      "q-0794",
+      "q-0795",
+      "q-0796",
+      "q-0797",
+      "q-0798",
+      "q-0799",
+      "q-0800",
+      "q-0801",
+      "q-0802",
+      "q-0803",
+      "q-0804"
+    ],
+    "timeMinutes": 24
+  }
+]
