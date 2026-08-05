@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import Link from "next/link";
 import {
   Activity,
   AlarmClock,
@@ -107,6 +106,31 @@ const topicQuizzes = topicQuizzesData as Array<{
 }>;
 const repository = new LocalAcademyRepository();
 
+function Link({
+  href,
+  children,
+  onClick,
+  ...props
+}: React.AnchorHTMLAttributes<HTMLAnchorElement> & { href: string }) {
+  const isInternalRoute = href.startsWith("/");
+  const isPageAnchor = href.startsWith("#");
+
+  return (
+    <a
+      href={isInternalRoute ? `#${href}` : href}
+      onClick={(event) => {
+        onClick?.(event);
+        if (event.defaultPrevented || !isPageAnchor) return;
+        event.preventDefault();
+        document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
+      }}
+      {...props}
+    >
+      {children}
+    </a>
+  );
+}
+
 const notices = [
   "CPC Academy is an independent study resource.",
   "CPC Academy is not affiliated with or endorsed by AAPC.",
@@ -186,7 +210,7 @@ function Header({
   state: AcademyState;
   onMenu: () => void;
 }) {
-  const name = state.profile?.preferredName ?? "Learner";
+  const name = state.profile?.preferredName ?? "Saheedah";
   return (
     <header className="topbar">
       <button
@@ -200,7 +224,7 @@ function Header({
         <span className="brand-mark">C</span>
         <span>
           <strong>CPC Academy</strong>
-          <small>30-day exam preparation</small>
+          <small>Saheedah Mustapha · 30-day exam preparation</small>
         </span>
       </Link>
       <Link className="global-search" href="/search">
@@ -386,7 +410,7 @@ function Welcome() {
           <span className="brand-mark">C</span>
           <span>
             <strong>CPC Academy</strong>
-            <small>Learn the reasoning. Navigate the books.</small>
+            <small>Created for Saheedah Mustapha</small>
           </span>
         </Link>
         <div>
@@ -398,8 +422,12 @@ function Welcome() {
       </nav>
       <section className="hero">
         <div>
-          <p className="eyebrow">A focused month. A repeatable method.</p>
-          <h1>Learn medical coding one confident decision at a time.</h1>
+          <p className="eyebrow">
+            Saheedah’s focused month. A repeatable method.
+          </p>
+          <h1>
+            Saheedah, learn medical coding one confident decision at a time.
+          </h1>
           <p className="hero-copy">
             A complete beginner-friendly CPC boot camp with 30 guided days,
             codebook drills, spaced flashcards, original practice, timed mock
@@ -424,7 +452,7 @@ function Welcome() {
             </span>
             <span>
               <CheckCircle2 />
-              Local and private
+              No login required
             </span>
           </div>
         </div>
@@ -508,7 +536,7 @@ function Onboarding({
   const [step, setStep] = useState(1);
   const [form, setForm] = useState<UserProfile>(
     state.profile ?? {
-      preferredName: "",
+      preferredName: "Saheedah",
       examDate: exam.toISOString().slice(0, 10),
       studyStartDate: today,
       experience: "none",
@@ -534,7 +562,7 @@ function Onboarding({
     setForm((p) => ({ ...p, [key]: value }));
   const save = () => {
     update((s) => ({ ...s, profile: form }));
-    window.location.href = "/dashboard";
+    window.location.hash = "/dashboard";
   };
   return (
     <div className="narrow">
@@ -817,14 +845,15 @@ function Dashboard({ state }: { state: AcademyState }) {
     ? Math.max(
         0,
         Math.ceil(
-          (new Date(state.profile.examDate).getTime() - now.getTime()) / 86400000,
+          (new Date(state.profile.examDate).getTime() - now.getTime()) /
+            86400000,
         ),
       )
     : 30;
   return (
     <>
       <PageTitle
-        eyebrow={`Good ${now.getHours() < 12 ? "morning" : now.getHours() < 18 ? "afternoon" : "evening"}${state.profile?.preferredName ? `, ${state.profile.preferredName}` : ""}`}
+        eyebrow={`Good ${now.getHours() < 12 ? "morning" : now.getHours() < 18 ? "afternoon" : "evening"}, ${state.profile?.preferredName ?? "Saheedah"}`}
         title="Your next best study move is ready."
         description="Metrics below come only from your completed work on this device."
         actions={
@@ -1147,7 +1176,9 @@ function Today({
   update: (f: (s: AcademyState) => AcademyState) => void;
 }) {
   const params = new URLSearchParams(
-    typeof window !== "undefined" ? window.location.search : "",
+    typeof window !== "undefined"
+      ? (window.location.hash.split("?")[1] ?? window.location.search)
+      : "",
   );
   const n =
     Number(params.get("day")) || Math.min(30, state.completedDays.length + 1);
@@ -3828,4 +3859,22 @@ export function AcademyApp({ path }: { path: string }) {
       />
     );
   return <Layout state={state}>{page}</Layout>;
+}
+
+function routeFromHash() {
+  if (typeof window === "undefined") return "/";
+  const route = window.location.hash.slice(1);
+  return route.startsWith("/") ? route.split("?")[0] : "/";
+}
+
+export function StaticAcademyApp() {
+  const [path, setPath] = useState(routeFromHash);
+
+  useEffect(() => {
+    const syncRoute = () => setPath(routeFromHash());
+    window.addEventListener("hashchange", syncRoute);
+    return () => window.removeEventListener("hashchange", syncRoute);
+  }, []);
+
+  return <AcademyApp path={path} />;
 }

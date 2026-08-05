@@ -1,6 +1,8 @@
-# CPC Academy
+# Saheedah Mustapha’s CPC Academy
 
-CPC Academy is a local-first, installable 30-day study system for beginners preparing for the Certified Professional Coder (CPC) examination. It combines plain-language lessons, codebook-navigation drills, spaced flashcards, original practice questions, timed assessments, error repair, and evidence-based readiness guidance.
+Saheedah Mustapha’s CPC Academy is a public, no-login 30-day study system for beginners preparing for the Certified Professional Coder (CPC) examination. It combines plain-language lessons, codebook-navigation drills, spaced flashcards, original practice questions, timed assessments, error repair, and evidence-based readiness guidance.
+
+The production site is hosted entirely by GitHub Pages. The learner does not need a GitHub account, and the computer used to build the project does not need to remain online.
 
 It is an independent educational resource. It is not affiliated with or endorsed by AAPC, does not reproduce proprietary CPT descriptors or official exam questions, does not replace current official codebooks, and does not guarantee a passing result.
 
@@ -33,6 +35,7 @@ pnpm run typecheck
 pnpm run test
 pnpm run lint
 pnpm run build
+pnpm run build:github
 pnpm run test:e2e
 ```
 
@@ -46,7 +49,7 @@ Generated drafts never publish automatically. See [question authoring](docs/QUES
 
 ## Architecture
 
-The app uses vinext/Next.js App Router, React, strict TypeScript, Zod, and a replaceable repository boundary. Course records are structured JSON; learner state is device-local. The application is Sites/Cloudflare compatible through `.openai/hosting.json` and requires no runtime secret, account, paid API, advertising, or analytics service.
+The app uses React, strict TypeScript, Zod, and a replaceable repository boundary. Course records are structured JSON; learner state is device-local. A dedicated Vite build produces a fully static GitHub Pages release requiring no runtime server, secret, account, paid API, advertising, or analytics service.
 
 Key references:
 

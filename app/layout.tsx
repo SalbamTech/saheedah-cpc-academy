@@ -6,19 +6,22 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   ),
-  title: { default: "CPC Academy", template: "%s · CPC Academy" },
+  title: {
+    default: "Saheedah Mustapha’s CPC Academy",
+    template: "%s · Saheedah Mustapha’s CPC Academy",
+  },
   description:
     "A complete, local-first 30-day academy for beginner CPC exam preparation, codebook navigation, practice, remediation, and readiness.",
-  applicationName: "CPC Academy",
+  applicationName: "Saheedah Mustapha’s CPC Academy",
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "CPC Academy",
+    title: "Saheedah Mustapha’s CPC Academy",
   },
   openGraph: {
     type: "website",
-    title: "CPC Academy",
+    title: "Saheedah Mustapha’s CPC Academy",
     description: "A complete, local-first 30-day CPC exam-preparation academy.",
     images: [
       {
@@ -31,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "CPC Academy",
+    title: "Saheedah Mustapha’s CPC Academy",
     description: "A complete, local-first 30-day CPC exam-preparation academy.",
     images: ["/og.png"],
   },

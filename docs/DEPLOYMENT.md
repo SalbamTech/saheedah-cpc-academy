@@ -1,5 +1,22 @@
 # Deployment
 
+## Public GitHub Pages release
+
+The production academy is deployed from the public `SalbamTech/saheedah-cpc-academy` repository. Visitors open the site directly without authentication. All progress is saved in the visitor’s browser and can be exported from Settings.
+
+Every push to `main` runs `.github/workflows/deploy-pages.yml`, validates the curriculum, builds the static site, and deploys `dist` to GitHub Pages.
+
+```bash
+pnpm install --frozen-lockfile
+pnpm run validate:content
+pnpm run typecheck
+pnpm run test
+pnpm run lint
+pnpm run build:github
+```
+
+The static build uses hash-based client routing so every academy screen remains directly accessible on GitHub Pages without a server-side route or login.
+
 ## Sites / Cloudflare-compatible build
 
 ```bash
