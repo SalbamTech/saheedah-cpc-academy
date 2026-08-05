@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Activity,
   AlarmClock,
@@ -220,7 +220,7 @@ function Header({
       >
         <Menu size={22} />
       </button>
-      <Link className="brand" href="/">
+      <Link className="brand" href="/welcome">
         <span className="brand-mark">C</span>
         <span>
           <strong>CPC Academy</strong>
@@ -402,11 +402,175 @@ function Empty({
   );
 }
 
+function LoveCover() {
+  const coverRef = useRef<HTMLElement>(null);
+  const dragStart = useRef<{ x: number; y: number } | null>(null);
+  const [leaving, setLeaving] = useState(false);
+
+  const enterAcademy = useCallback(() => {
+    if (leaving) return;
+    setLeaving(true);
+    window.setTimeout(() => {
+      window.location.hash = "/welcome";
+      window.scrollTo({ top: 0 });
+    }, 320);
+  }, [leaving]);
+
+  useEffect(() => {
+    const cover = coverRef.current;
+    if (!cover) return;
+    const startSwipe = (event: PointerEvent) => {
+      dragStart.current = { x: event.clientX, y: event.clientY };
+    };
+    const finishSwipe = (event: PointerEvent) => {
+      if (!dragStart.current) return;
+      const horizontalDistance = event.clientX - dragStart.current.x;
+      const verticalDistance = event.clientY - dragStart.current.y;
+      dragStart.current = null;
+      if (
+        horizontalDistance < -70 &&
+        Math.abs(horizontalDistance) > Math.abs(verticalDistance) * 1.2
+      )
+        enterAcademy();
+    };
+    cover.addEventListener("pointerdown", startSwipe);
+    cover.addEventListener("pointerup", finishSwipe);
+    return () => {
+      cover.removeEventListener("pointerdown", startSwipe);
+      cover.removeEventListener("pointerup", finishSwipe);
+    };
+  }, [enterAcademy]);
+
+  return (
+    <main
+      id="main-content"
+      ref={coverRef}
+      className={`love-cover ${leaving ? "is-leaving" : ""}`}
+      data-testid="love-cover"
+      aria-label="A welcome message for Saheedah"
+    >
+      <div className="love-cover-glow love-cover-glow-one" />
+      <div className="love-cover-glow love-cover-glow-two" />
+      <article className="love-letter">
+        <header className="love-letter-header">
+          <span aria-hidden="true">🎉📚</span>
+          <p>A love note before the learning begins</p>
+          <h1>Welcome to Saheedah’s CPC Success Zone</h1>
+        </header>
+
+        <div className="love-letter-body">
+          <p className="love-letter-salutation">Saheedah, my baby,</p>
+
+          <p>
+            Your husband took his precious time, brainpower, patience, Wi-Fi,
+            and a few imaginary sleepless nights to help build this website just
+            for you. So please, my love, use it well before I start charging you
+            monthly subscription fees. 😂
+          </p>
+
+          <p>
+            This website was created to help you study without feeling
+            overwhelmed, understand medical coding in simple language, practice
+            plenty of questions, learn how to use your codebooks, and walk into
+            your CPC exam feeling prepared and confident.
+          </p>
+
+          <p>
+            You do not have to know everything today. You only need to keep
+            showing up, one lesson, one flashcard, and one practice question at
+            a time. Some days will feel easy. Some days, the codes may look like
+            they were invented by people who did not want anyone to understand
+            them. But do not panic—that is why this website is here.
+          </p>
+
+          <div className="love-letter-highlight">
+            <p>Whenever you get a question wrong, remember:</p>
+            <blockquote>
+              You are not failing. You are simply finding out what the exam is
+              not allowed to surprise you with later.
+            </blockquote>
+          </div>
+
+          <p>
+            Whenever you feel tired, take a short break, drink some water,
+            breathe, and come back. Please do not fight the CPT book, throw the
+            ICD-10-CM book across the room, or accuse the modifiers of having a
+            personal problem with you. They are only doing their job. 😭😂
+          </p>
+
+          <section
+            className="love-letter-mission"
+            aria-labelledby="mission-title"
+          >
+            <h2 id="mission-title">Your mission is simple:</h2>
+            <ul>
+              <li>Show up every day.</li>
+              <li>Follow the 30-day plan.</li>
+              <li>Use your codebooks.</li>
+              <li>Practice the questions.</li>
+              <li>Review your mistakes.</li>
+              <li>Keep going, even when it feels difficult.</li>
+            </ul>
+          </section>
+
+          <p>
+            Your husband believes in you. Your family believes in you. We are
+            all rooting for you, and most importantly, you are more capable than
+            you sometimes realize.
+          </p>
+
+          <p className="love-letter-affirmations">
+            <strong>You are intelligent.</strong>
+            <strong>You are hardworking.</strong>
+            <strong>You are going to improve every day.</strong>
+            <strong>And by exam day, you will walk in like:</strong>
+          </p>
+
+          <blockquote className="love-letter-punchline">
+            “CPC exam, I hope you studied for me too.” 😌
+          </blockquote>
+
+          <p>
+            No unnecessary pressure. No fear. Just steady progress, plenty of
+            practice, and confidence.
+          </p>
+
+          <p>Now take a deep breath, smile, and begin.</p>
+
+          <p className="love-letter-cheer">You’ve got this, Saheedah! ❤️</p>
+
+          <footer className="love-letter-signature">
+            <span>With love, encouragement, and absolutely no refunds,</span>
+            <strong>Your Husband 😘</strong>
+          </footer>
+        </div>
+      </article>
+
+      <div className="cover-enter-panel">
+        <div>
+          <span className="swipe-track" aria-hidden="true">
+            <ChevronLeft />
+            <ChevronLeft />
+            <ChevronLeft />
+          </span>
+          <p>
+            <strong>Swipe left to enter</strong>
+            <small>or use the button</small>
+          </p>
+        </div>
+        <button className="button large" type="button" onClick={enterAcademy}>
+          Begin Saheedah’s journey <ChevronRight />
+        </button>
+      </div>
+    </main>
+  );
+}
+
 function Welcome() {
   return (
     <div className="welcome">
       <nav className="welcome-nav">
-        <Link className="brand" href="/">
+        <Link className="brand" href="/welcome">
           <span className="brand-mark">C</span>
           <span>
             <strong>CPC Academy</strong>
@@ -3790,7 +3954,8 @@ function InfoPage({ type }: { type: "privacy" | "disclaimers" }) {
 
 export function AcademyApp({ path }: { path: string }) {
   const { state, update, loaded } = useAcademyState();
-  if (path === "/" || path === "/welcome") return <Welcome />;
+  if (path === "/") return <LoveCover />;
+  if (path === "/welcome") return <Welcome />;
   if (!loaded)
     return (
       <div className="loading">

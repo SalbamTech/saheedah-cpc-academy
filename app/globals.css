@@ -494,6 +494,279 @@ textarea {
   border-color: var(--brand);
   color: var(--surface);
 }
+.love-cover {
+  position: relative;
+  min-height: 100vh;
+  padding: clamp(22px, 5vw, 64px) clamp(16px, 4vw, 42px) 130px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 10% 5%, #f8d9cc 0, transparent 27%),
+    radial-gradient(circle at 90% 25%, #dbece4 0, transparent 28%),
+    linear-gradient(145deg, #f8f3e8 0%, var(--bg) 45%, #efe8da 100%);
+  touch-action: pan-y;
+  transition:
+    transform 0.32s ease,
+    opacity 0.32s ease;
+}
+.love-cover.is-leaving {
+  transform: translateX(-105vw) rotate(-1deg);
+  opacity: 0;
+}
+.love-cover-glow {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  filter: blur(4px);
+  opacity: 0.48;
+  pointer-events: none;
+}
+.love-cover-glow-one {
+  top: 14%;
+  left: -180px;
+  background: var(--coral);
+}
+.love-cover-glow-two {
+  right: -180px;
+  bottom: 12%;
+  background: var(--mint);
+}
+.love-letter {
+  position: relative;
+  z-index: 1;
+  width: min(920px, 100%);
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--line) 76%, white);
+  border-radius: 32px;
+  background: color-mix(in srgb, var(--surface) 96%, transparent);
+  box-shadow: 0 30px 90px rgba(40, 54, 49, 0.14);
+}
+.love-letter-header {
+  padding: clamp(38px, 7vw, 76px) clamp(26px, 7vw, 78px);
+  text-align: center;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.14), transparent 45%),
+    var(--brand);
+  color: #fffdf7;
+}
+.love-letter-header > span {
+  display: block;
+  margin-bottom: 14px;
+  font-size: clamp(2rem, 6vw, 3.4rem);
+}
+.love-letter-header p {
+  margin: 0 0 12px;
+  color: #dceee9;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.love-letter-header h1 {
+  max-width: 720px;
+  margin: auto;
+  font:
+    600 clamp(2.5rem, 7vw, 5.2rem)/0.98 Georgia,
+    serif;
+  letter-spacing: -0.045em;
+}
+.love-letter-body {
+  padding: clamp(30px, 7vw, 76px);
+  font:
+    clamp(1rem, 2.1vw, 1.13rem) / 1.85 Georgia,
+    serif;
+}
+.love-letter-body > p {
+  margin: 0 0 1.5em;
+}
+.love-letter-salutation {
+  color: var(--brand);
+  font-size: 1.35em;
+  font-weight: 700;
+}
+.love-letter-highlight {
+  margin: 2.4em 0;
+  padding: clamp(22px, 5vw, 38px);
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, var(--line));
+  border-radius: 22px;
+  background: var(--gold);
+}
+.love-letter-highlight p {
+  margin: 0 0 9px;
+  color: #6a5428;
+  font-family: Inter, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.love-letter-highlight blockquote {
+  margin: 0;
+  color: #392f20;
+  font-size: clamp(1.25rem, 3vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.45;
+}
+.love-letter-mission {
+  margin: 2.4em 0;
+  padding: clamp(24px, 5vw, 42px);
+  border-radius: 22px;
+  background: var(--mint);
+}
+.love-letter-mission h2 {
+  margin: 0 0 16px;
+  color: var(--brand);
+  font:
+    700 clamp(1.35rem, 3vw, 1.8rem) Georgia,
+    serif;
+}
+.love-letter-mission ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.love-letter-mission li {
+  position: relative;
+  padding-left: 25px;
+}
+.love-letter-mission li::before {
+  position: absolute;
+  left: 0;
+  content: "✓";
+  color: var(--brand);
+  font-family: Inter, sans-serif;
+  font-weight: 900;
+}
+.love-letter-affirmations {
+  display: grid;
+  gap: 4px;
+  margin: 2.2em 0 !important;
+  color: var(--brand);
+  font-size: clamp(1.25rem, 3vw, 1.65rem);
+  line-height: 1.5;
+}
+.love-letter-punchline {
+  margin: 0 0 1.6em;
+  padding: clamp(23px, 5vw, 38px);
+  border-left: 6px solid var(--accent);
+  border-radius: 0 18px 18px 0;
+  background: var(--coral);
+  color: #5b342b;
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  font-weight: 700;
+  line-height: 1.45;
+}
+.love-letter-cheer {
+  color: var(--brand);
+  font-size: clamp(1.5rem, 4vw, 2.15rem);
+  font-weight: 800;
+  text-align: center;
+}
+.love-letter-signature {
+  display: grid;
+  gap: 5px;
+  margin: 3em 0 0;
+  margin-left: 0;
+  padding: 24px 0 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+  font:
+    0.9rem/1.55 Inter,
+    sans-serif;
+}
+.love-letter-signature strong {
+  color: var(--ink);
+  font-size: 1.08rem;
+}
+.cover-enter-panel {
+  position: fixed;
+  z-index: 4;
+  left: 50%;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  width: min(760px, calc(100% - 20px));
+  margin: 0;
+  padding: 14px 16px 14px 22px;
+  border: 1px solid color-mix(in srgb, var(--line) 65%, white);
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  box-shadow: 0 18px 50px rgba(23, 43, 41, 0.16);
+  backdrop-filter: blur(18px);
+  transform: translateX(-50%);
+}
+.cover-enter-panel > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.cover-enter-panel p {
+  display: grid;
+  margin: 0;
+  line-height: 1.25;
+}
+.cover-enter-panel small {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+.swipe-track {
+  display: flex;
+  color: var(--brand);
+  animation: swipe-invitation 1.5s ease-in-out infinite;
+}
+.swipe-track svg + svg {
+  margin-left: -8px;
+  opacity: 0.65;
+}
+.swipe-track svg:last-child {
+  opacity: 0.35;
+}
+@keyframes swipe-invitation {
+  0%,
+  100% {
+    transform: translateX(5px);
+  }
+  50% {
+    transform: translateX(-6px);
+  }
+}
+@media (max-width: 620px) {
+  .love-cover {
+    padding: 12px 10px 105px;
+  }
+  .love-letter {
+    border-radius: 24px;
+  }
+  .love-letter-header {
+    padding: 44px 22px;
+  }
+  .love-letter-body {
+    padding: 28px 22px 38px;
+    line-height: 1.75;
+  }
+  .love-letter-mission ul {
+    grid-template-columns: 1fr;
+  }
+  .cover-enter-panel {
+    bottom: 10px;
+    width: calc(100% - 8px);
+    padding: 11px;
+  }
+  .cover-enter-panel > div {
+    display: none;
+  }
+  .cover-enter-panel .button {
+    width: 100%;
+  }
+}
 .welcome {
   min-height: 100vh;
   background:

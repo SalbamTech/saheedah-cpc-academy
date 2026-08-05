@@ -4,6 +4,28 @@ test("welcome, onboarding, plan, lesson, flashcard, quiz, and persistence", asyn
 }) => {
   await page.goto("./");
   await expect(
+    page.getByRole("heading", {
+      name: /Welcome to Saheedah’s CPC Success Zone/i,
+    }),
+  ).toBeVisible();
+  await expect(
+    page.getByText(/Your husband took his precious time, brainpower, patience/),
+  ).toBeVisible();
+  const cover = page.getByTestId("love-cover");
+  await cover.dispatchEvent("pointerdown", {
+    clientX: 320,
+    clientY: 420,
+    pointerId: 1,
+    pointerType: "touch",
+  });
+  await cover.dispatchEvent("pointerup", {
+    clientX: 80,
+    clientY: 425,
+    pointerId: 1,
+    pointerType: "touch",
+  });
+  await expect(page).toHaveURL(/#\/welcome$/);
+  await expect(
     page.getByRole("heading", { name: /learn medical coding/i }),
   ).toBeVisible();
   await page.getByRole("link", { name: /Start your 30-day plan/ }).click();
