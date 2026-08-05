@@ -2,7 +2,7 @@
 
 Saheedah Mustapha’s CPC Academy is a public, no-login 30-day study system for beginners preparing for the Certified Professional Coder (CPC) examination. It combines plain-language lessons, codebook-navigation drills, spaced flashcards, original practice questions, timed assessments, error repair, and evidence-based readiness guidance.
 
-The production site is hosted entirely by GitHub Pages. The learner does not need a GitHub account, and the computer used to build the project does not need to remain online.
+The public learning interface is hosted by GitHub Pages, with a small managed cloud sync service for progress. The learner does not need a GitHub account, and the computer used to build the project does not need to remain online.
 
 It is an independent educational resource. It is not affiliated with or endorsed by AAPC, does not reproduce proprietary CPT descriptors or official exam questions, does not replace current official codebooks, and does not guarantee a passing result.
 
@@ -13,7 +13,7 @@ It is an independent educational resource. It is not affiliated with or endorsed
 - 384 spaced-repetition flashcards, 336 codebook drills, and 288 glossary terms
 - Four cumulative assessments, five 100-question mock pools, ten 50-question exams, and 25 topic quizzes
 - Guided and timed practice, flags, answer elimination, complete option feedback, error logging, remediation, and readiness gates
-- Local persistence, JSON export/import, reset controls, offline shell, responsive UI, print modes, and no tracking
+- Local-first persistence, private-link cross-device sync, JSON export/import, reset controls, offline shell, responsive UI, print modes, and no tracking
 - Administrator source registry, upload reports, question review, coverage matrix, and question-generation CLI
 
 ## Start locally
@@ -25,7 +25,7 @@ pnpm install
 pnpm run dev
 ```
 
-Open `http://localhost:3000`. Learner progress is stored only in the browser under the namespaced `cpc-academy:v1` record.
+Open `http://localhost:3000`. Learner progress is stored locally under the namespaced `cpc-academy:v1` record. When a valid `?sync=` link is used, the app also syncs that state to the managed progress service.
 
 ## Quality commands
 
@@ -49,7 +49,7 @@ Generated drafts never publish automatically. See [question authoring](docs/QUES
 
 ## Architecture
 
-The app uses React, strict TypeScript, Zod, and a replaceable repository boundary. Course records are structured JSON; learner state is device-local. A dedicated Vite build produces a fully static GitHub Pages release requiring no runtime server, secret, account, paid API, advertising, or analytics service.
+The app uses React, strict TypeScript, Zod, and a replaceable repository boundary. Course records are structured JSON; learner state is local-first and merges with a token-protected D1 record when the secret link is present. A dedicated Vite build produces the static GitHub Pages interface, while the Sites deployment serves only the sync API. No learner account, advertising, or analytics service is required.
 
 Key references:
 

@@ -15,6 +15,9 @@ import {
   ChevronRight,
   ClipboardCheck,
   Clock3,
+  Cloud,
+  CloudOff,
+  Copy,
   Download,
   FileCheck2,
   FileUp,
@@ -59,6 +62,14 @@ import {
   scoreAnswer,
 } from "@/src/lib/engine";
 import { EMPTY_STATE, LocalAcademyRepository } from "@/src/lib/storage";
+import {
+  buildSecretSyncLink,
+  loadCloudProgress,
+  mergeAcademyStates,
+  resolveSyncToken,
+  saveCloudProgress,
+  type SyncStatus,
+} from "@/src/lib/cloud-sync";
 import type {
   AcademyState,
   Attempt,
@@ -187,27 +198,175 @@ const navGroups = [
 function useAcademyState() {
   const [state, setState] = useState<AcademyState>(EMPTY_STATE);
   const [loaded, setLoaded] = useState(false);
+  const [syncToken, setSyncToken] = useState<string | null>(null);
+  const [syncStatus, setSyncStatus] = useState<SyncStatus>({
+    enabled: false,
+    phase: "local",
+    message: "Progress saved on this device",
+  });
+  const stateRef = useRef<AcademyState>(EMPTY_STATE);
+  const tokenRef = useRef<string | null>(null);
+  const revisionRef = useRef(0);
+  const saveTimerRef = useRef<number | null>(null);
+
+  const persistToCloud = useCallback(async (candidate: AcademyState) => {
+    const token = tokenRef.current;
+    if (!token) return;
+    setSyncStatus((previous) => ({
+      ...previous,
+      enabled: true,
+      phase: "saving",
+      message: "Saving to Saheedah’s cloud…",
+    }));
+    try {
+      let next = candidate;
+      for (let attempt = 0; attempt < 2; attempt += 1) {
+        const result = await saveCloudProgress(
+          token,
+          next,
+          revisionRef.current,
+        );
+        if (result.saved) {
+          revisionRef.current = result.revision;
+          setSyncStatus({
+            enabled: true,
+            phase: "synced",
+            lastSyncedAt: result.updatedAt,
+            message: "Cloud progress saved",
+          });
+          return;
+        }
+        if (!result.conflictState) throw new Error("Cloud sync conflict");
+        revisionRef.current = result.revision;
+        next = mergeAcademyStates(next, result.conflictState);
+        stateRef.current = next;
+        repository.save(next);
+        setState(next);
+      }
+      throw new Error("Cloud sync retry limit reached");
+    } catch {
+      setSyncStatus((previous) => ({
+        ...previous,
+        enabled: true,
+        phase: navigator.onLine ? "error" : "offline",
+        message: navigator.onLine
+          ? "Cloud sync will retry"
+          : "Offline — progress is safe on this device",
+      }));
+    }
+  }, []);
+
+  const scheduleCloudSave = useCallback(
+    (next: AcademyState) => {
+      if (!tokenRef.current) return;
+      if (saveTimerRef.current) window.clearTimeout(saveTimerRef.current);
+      setSyncStatus((previous) => ({
+        ...previous,
+        enabled: true,
+        phase: "saving",
+        message: "Saving to Saheedah’s cloud…",
+      }));
+      saveTimerRef.current = window.setTimeout(() => {
+        saveTimerRef.current = null;
+        void persistToCloud(next);
+      }, 700);
+    },
+    [persistToCloud],
+  );
+
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
-      setState(repository.load());
-      setLoaded(true);
+      const local = repository.load();
+      stateRef.current = local;
+      setState(local);
+      const token = resolveSyncToken();
+      tokenRef.current = token;
+      setSyncToken(token);
+      if (!token) {
+        setLoaded(true);
+        return;
+      }
+
+      setSyncStatus({
+        enabled: true,
+        phase: "connecting",
+        message: "Loading Saheedah’s cloud progress…",
+      });
+      void (async () => {
+        try {
+          const remote = await loadCloudProgress(token);
+          revisionRef.current = remote.revision;
+          const merged = remote.state
+            ? mergeAcademyStates(local, remote.state)
+            : local;
+          stateRef.current = merged;
+          repository.save(merged);
+          setState(merged);
+          if (
+            !remote.state ||
+            JSON.stringify(merged) !== JSON.stringify(remote.state)
+          )
+            await persistToCloud(merged);
+          else
+            setSyncStatus({
+              enabled: true,
+              phase: "synced",
+              lastSyncedAt: remote.updatedAt,
+              message: "Cloud progress loaded",
+            });
+        } catch {
+          setSyncStatus({
+            enabled: true,
+            phase: navigator.onLine ? "error" : "offline",
+            message: navigator.onLine
+              ? "Cloud sync will retry"
+              : "Offline — progress is safe on this device",
+          });
+        } finally {
+          setLoaded(true);
+        }
+      })();
     });
-    return () => cancelAnimationFrame(frame);
-  }, []);
+    return () => {
+      cancelAnimationFrame(frame);
+      if (saveTimerRef.current) window.clearTimeout(saveTimerRef.current);
+    };
+  }, [persistToCloud]);
+
+  useEffect(() => {
+    const retry = () => {
+      if (tokenRef.current) void persistToCloud(stateRef.current);
+    };
+    const flushWhenHidden = () => {
+      if (document.visibilityState === "hidden" && tokenRef.current)
+        void persistToCloud(stateRef.current);
+    };
+    window.addEventListener("online", retry);
+    document.addEventListener("visibilitychange", flushWhenHidden);
+    return () => {
+      window.removeEventListener("online", retry);
+      document.removeEventListener("visibilitychange", flushWhenHidden);
+    };
+  }, [persistToCloud]);
+
   const update = (fn: (prev: AcademyState) => AcademyState) =>
     setState((prev) => {
       const next = fn(prev);
+      stateRef.current = next;
       repository.save(next);
+      scheduleCloudSave(next);
       return next;
     });
-  return { state, update, loaded };
+  return { state, update, loaded, syncStatus, syncToken };
 }
 
 function Header({
   state,
+  syncStatus,
   onMenu,
 }: {
   state: AcademyState;
+  syncStatus: SyncStatus;
   onMenu: () => void;
 }) {
   const name = state.profile?.preferredName ?? "Saheedah";
@@ -233,6 +392,18 @@ function Header({
         <kbd>⌘ K</kbd>
       </Link>
       <div className="top-actions">
+        <span
+          className={`sync-pill ${syncStatus.phase}`}
+          aria-live="polite"
+          title={syncStatus.message}
+        >
+          {syncStatus.phase === "offline" || syncStatus.phase === "error" ? (
+            <CloudOff />
+          ) : (
+            <Cloud />
+          )}
+          <span>{syncStatus.message}</span>
+        </span>
         <span className="verified">
           Exam facts verified {examConfig.lastVerified}
         </span>
@@ -309,9 +480,11 @@ function Sidebar({ open, onClose }: { open: boolean; onClose: () => void }) {
 function Layout({
   children,
   state,
+  syncStatus,
 }: {
   children: React.ReactNode;
   state: AcademyState;
+  syncStatus: SyncStatus;
 }) {
   const [menu, setMenu] = useState(false);
   useEffect(() => {
@@ -322,7 +495,11 @@ function Layout({
   }, [state.settings]);
   return (
     <>
-      <Header state={state} onMenu={() => setMenu(true)} />
+      <Header
+        state={state}
+        syncStatus={syncStatus}
+        onMenu={() => setMenu(true)}
+      />
       <Sidebar open={menu} onClose={() => setMenu(false)} />
       <main id="main-content" className="app-main">
         {children}
@@ -566,7 +743,34 @@ function LoveCover() {
   );
 }
 
-function Welcome() {
+function Welcome({
+  state,
+  syncStatus,
+  syncToken,
+}: {
+  state: AcademyState;
+  syncStatus: SyncStatus;
+  syncToken: string | null;
+}) {
+  const [copied, setCopied] = useState(false);
+  const totalProgress = Math.min(
+    100,
+    Math.round((state.completedDays.length / studyDays.length) * 100),
+  );
+  const questionsAnswered = state.attempts.reduce(
+    (sum, attempt) => sum + attempt.total,
+    0,
+  );
+  const flashcardsReviewed = Object.keys(state.flashcardReviews).length;
+  const studyHours = Math.floor(state.studyMinutes / 60);
+  const studyRemainder = state.studyMinutes % 60;
+  const copySyncLink = async () => {
+    if (!syncToken) return;
+    await navigator.clipboard.writeText(buildSecretSyncLink(syncToken));
+    setCopied(true);
+    window.setTimeout(() => setCopied(false), 1800);
+  };
+
   return (
     <div className="welcome">
       <nav className="welcome-nav">
@@ -647,6 +851,83 @@ function Welcome() {
             “The index gets you into the neighborhood. The main section confirms
             the address.”
           </blockquote>
+        </div>
+      </section>
+      <section className="welcome-progress" aria-labelledby="progress-heading">
+        <div
+          className="progress-orbit"
+          style={
+            { "--progress": `${totalProgress * 3.6}deg` } as React.CSSProperties
+          }
+          aria-label={`${totalProgress}% of the 30-day plan complete`}
+        >
+          <div>
+            <strong>{totalProgress}%</strong>
+            <span>Total progress</span>
+          </div>
+        </div>
+        <div className="welcome-progress-copy">
+          <p className="eyebrow">SAHEEDAH’S LIVE PROGRESS</p>
+          <h2 id="progress-heading">
+            {totalProgress
+              ? "Every completed step is adding up."
+              : "Your progress will meet you on every device."}
+          </h2>
+          <p>
+            This summary updates automatically as lessons, practice, and study
+            days are completed.
+          </p>
+          <div className="welcome-progress-metrics">
+            <span>
+              <strong>{state.completedDays.length}/30</strong>
+              Study days
+            </span>
+            <span>
+              <strong>{state.completedLessons.length}/48</strong>
+              Lessons
+            </span>
+            <span>
+              <strong>{questionsAnswered}</strong>
+              Questions
+            </span>
+            <span>
+              <strong>{flashcardsReviewed}/384</strong>
+              Flashcards
+            </span>
+            <span>
+              <strong>
+                {studyHours}h {studyRemainder}m
+              </strong>
+              Study time
+            </span>
+          </div>
+          <div className={`welcome-sync-state ${syncStatus.phase}`}>
+            {syncStatus.phase === "offline" || syncStatus.phase === "error" ? (
+              <CloudOff />
+            ) : (
+              <Cloud />
+            )}
+            <div>
+              <strong>{syncStatus.message}</strong>
+              <small>
+                {syncStatus.lastSyncedAt
+                  ? `Last synced ${new Date(syncStatus.lastSyncedAt).toLocaleString()}`
+                  : syncStatus.enabled
+                    ? "Automatic saving is active"
+                    : "Use Saheedah’s private link to enable cross-device sync"}
+              </small>
+            </div>
+            {syncToken && (
+              <button
+                className="button secondary small"
+                type="button"
+                onClick={copySyncLink}
+              >
+                {copied ? <Check /> : <Copy />}
+                {copied ? "Copied" : "Copy private link"}
+              </button>
+            )}
+          </div>
         </div>
       </section>
       <section className="welcome-grid">
@@ -3761,7 +4042,7 @@ function SettingsPage({
       <PageTitle
         eyebrow="APPLICATION SETTINGS"
         title="Make the academy comfortable and portable."
-        description="Your learning data stays in this browser unless you export it."
+        description="Your secret Saheedah link automatically syncs progress across devices, while export remains available as a personal backup."
       />
       <div className="settings-list">
         <section>
@@ -3835,8 +4116,9 @@ function SettingsPage({
           <div>
             <h2>Progress data</h2>
             <p>
-              Export a complete JSON backup, import it on another device, or
-              delete local progress.
+              Progress saves locally first and syncs through the secret link.
+              You can also export a complete JSON backup or import an earlier
+              backup.
             </p>
           </div>
           <div className="setting-controls">
@@ -3889,7 +4171,7 @@ function InfoPage({ type }: { type: "privacy" | "disclaimers" }) {
         <PageTitle
           eyebrow="PRIVACY"
           title="Your first version does not need an account."
-          description="Progress stays in this browser's local storage. No advertising, analytics, or unnecessary tracking scripts are present."
+          description="Progress saves locally and syncs to a private cloud record protected by Saheedah’s secret link. No advertising, analytics, or unnecessary tracking scripts are present."
         />
         <div className="prose">
           <h2>What is stored</h2>
@@ -3900,13 +4182,21 @@ function InfoPage({ type }: { type: "privacy" | "disclaimers" }) {
           </p>
           <h2>Where it is stored</h2>
           <p>
-            On this device in browser local storage. Clearing browser data can
-            remove it.
+            On this device in browser local storage and, when the secret link is
+            used, in the academy’s cloud database. The database stores only a
+            one-way hash of the secret link key—not the key itself.
+          </p>
+          <h2>Keep the link private</h2>
+          <p>
+            Anyone who receives the complete secret link can open and update the
+            same progress record. Share it only with Saheedah and trusted family
+            members.
           </p>
           <h2>Your controls</h2>
           <p>
             Settings lets you export a readable JSON backup, import a valid
-            backup, or delete all progress after confirmation.
+            backup, or reset the copy saved on the current device after
+            confirmation.
           </p>
           <h2>What not to enter</h2>
           <p>
@@ -3953,9 +4243,12 @@ function InfoPage({ type }: { type: "privacy" | "disclaimers" }) {
 }
 
 export function AcademyApp({ path }: { path: string }) {
-  const { state, update, loaded } = useAcademyState();
+  const { state, update, loaded, syncStatus, syncToken } = useAcademyState();
   if (path === "/") return <LoveCover />;
-  if (path === "/welcome") return <Welcome />;
+  if (path === "/welcome")
+    return (
+      <Welcome state={state} syncStatus={syncStatus} syncToken={syncToken} />
+    );
   if (!loaded)
     return (
       <div className="loading">
@@ -4023,7 +4316,11 @@ export function AcademyApp({ path }: { path: string }) {
         label="Go to dashboard"
       />
     );
-  return <Layout state={state}>{page}</Layout>;
+  return (
+    <Layout state={state} syncStatus={syncStatus}>
+      {page}
+    </Layout>
+  );
 }
 
 function routeFromHash() {

@@ -1,4 +1,63 @@
 import { expect, test } from "@playwright/test";
+
+test("Saheedah’s secret link restores cloud progress on the main page", async ({
+  page,
+}) => {
+  const token = "s".repeat(43);
+  const cloudState = {
+    version: 1,
+    completedLessons: ["lesson-1", "lesson-2", "lesson-3"],
+    completedDays: [1, 2, 3, 4, 5, 6],
+    studyMinutes: 405,
+    attempts: [],
+    flashcardReviews: {},
+    errors: [],
+    bookmarks: [],
+    notes: {},
+    confidence: 3,
+    checkIns: [],
+    settings: {
+      theme: "system",
+      textScale: 1,
+      reducedMotion: false,
+      notifications: false,
+    },
+    admin: { questionReviews: {}, uploadReports: [], learnerReports: [] },
+  };
+  await page.route("**/api/sync/progress", async (route) => {
+    if (route.request().method() === "PUT") {
+      await route.fulfill({
+        status: 200,
+        contentType: "application/json",
+        body: JSON.stringify({
+          saved: true,
+          revision: 8,
+          updatedAt: "2026-08-05T18:01:00.000Z",
+        }),
+      });
+      return;
+    }
+    await route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({
+        found: true,
+        state: cloudState,
+        revision: 7,
+        updatedAt: "2026-08-05T18:00:00.000Z",
+      }),
+    });
+  });
+
+  await page.goto(`./?sync=${token}#/welcome`);
+  await expect(page.getByText("20%")).toBeVisible();
+  await expect(page.getByText("6/30")).toBeVisible();
+  await expect(page.getByText(/Cloud progress (loaded|saved)/)).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Copy private link" }),
+  ).toBeVisible();
+});
+
 test("welcome, onboarding, plan, lesson, flashcard, quiz, and persistence", async ({
   page,
 }) => {

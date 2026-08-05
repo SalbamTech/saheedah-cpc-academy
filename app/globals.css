@@ -208,6 +208,41 @@ svg {
   align-items: center;
   gap: 16px;
 }
+.sync-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  max-width: 210px;
+  padding: 7px 10px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--brand) 18%, var(--line));
+  border-radius: 99px;
+  background: var(--mint);
+  color: var(--brand);
+  font-size: 0.68rem;
+  font-weight: 750;
+  white-space: nowrap;
+}
+.sync-pill > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sync-pill.saving svg,
+.sync-pill.connecting svg {
+  animation: sync-pulse 1.2s ease-in-out infinite;
+}
+.sync-pill.offline,
+.sync-pill.error {
+  border-color: color-mix(in srgb, var(--danger) 25%, var(--line));
+  background: var(--coral);
+  color: var(--danger);
+}
+@keyframes sync-pulse {
+  50% {
+    opacity: 0.35;
+    transform: translateY(-1px);
+  }
+}
 .verified {
   font-size: 0.72rem;
   color: var(--muted);
@@ -875,6 +910,111 @@ textarea {
   font:
     italic 1.05rem Georgia,
     serif;
+}
+.welcome-progress {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: center;
+  max-width: 1160px;
+  margin: 0 auto 74px;
+  padding: clamp(28px, 5vw, 52px);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  background: color-mix(in srgb, var(--surface) 95%, transparent);
+  box-shadow: var(--shadow);
+}
+.progress-orbit {
+  display: grid;
+  place-items: center;
+  width: clamp(155px, 19vw, 220px);
+  aspect-ratio: 1;
+  padding: 13px;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--brand) 0 var(--progress),
+    var(--surface-2) var(--progress) 360deg
+  );
+}
+.progress-orbit > div {
+  display: grid;
+  place-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--surface);
+  text-align: center;
+}
+.progress-orbit strong {
+  color: var(--brand);
+  font:
+    700 clamp(2.3rem, 5vw, 4rem) / 1 Georgia,
+    serif;
+}
+.progress-orbit span {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.7rem;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.welcome-progress-copy h2 {
+  margin: 7px 0 8px;
+  font:
+    600 clamp(1.8rem, 4vw, 3rem) / 1.05 Georgia,
+    serif;
+  letter-spacing: -0.03em;
+}
+.welcome-progress-copy > p:not(.eyebrow) {
+  margin: 0;
+  color: var(--muted);
+}
+.welcome-progress-metrics {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin: 24px 0 18px;
+}
+.welcome-progress-metrics span {
+  display: grid;
+  gap: 2px;
+  padding: 12px;
+  border-radius: 11px;
+  background: var(--bg);
+  color: var(--muted);
+  font-size: 0.67rem;
+}
+.welcome-progress-metrics strong {
+  color: var(--ink);
+  font-size: 1rem;
+}
+.welcome-sync-state {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 14px;
+  border: 1px solid color-mix(in srgb, var(--brand) 18%, var(--line));
+  border-radius: 13px;
+  background: var(--mint);
+  color: var(--brand);
+}
+.welcome-sync-state > svg {
+  width: 24px;
+  height: 24px;
+}
+.welcome-sync-state > div {
+  display: grid;
+  margin-right: auto;
+}
+.welcome-sync-state small {
+  color: var(--muted);
+}
+.welcome-sync-state.offline,
+.welcome-sync-state.error {
+  border-color: color-mix(in srgb, var(--danger) 25%, var(--line));
+  background: var(--coral);
+  color: var(--danger);
 }
 .welcome-grid {
   display: grid;
@@ -2463,6 +2603,29 @@ th {
   }
   .welcome-grid {
     grid-template-columns: 1fr;
+  }
+  .welcome-progress {
+    grid-template-columns: 1fr;
+    margin-inline: 18px;
+    text-align: center;
+  }
+  .progress-orbit {
+    margin: auto;
+  }
+  .welcome-progress-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    text-align: left;
+  }
+  .welcome-progress-metrics span:last-child {
+    grid-column: 1/-1;
+  }
+  .welcome-sync-state {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    text-align: left;
+  }
+  .welcome-sync-state .button {
+    width: 100%;
   }
   .notice-strip {
     align-items: flex-start;
